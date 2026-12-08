@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: gold-quant-desk
+    runtime: python
+    plan: free
+    rootDir: .
+    buildCommand: pip install -r deploy/linux_vps/requirements-linux.txt
+    startCommand: python -u gold-fix/gold_ui_server.py
+    healthCheckPath: /api/healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: GOLD_DESK_SOURCE
+        value: biquote
+      - key: GOLD_DESK_HOST
+        value: 0.0.0.0
+      - key: GOLD_DESK_AUTH_USER
+        sync: false
+      - key: GOLD_DESK_AUTH_PASS
+        sync: false
+      - key: WHATSAPP_PROVIDER
+        value: auto
+      - key: WHATSAPP_CALLMEBOT_PHONE
+        sync: false
+      - key: WHATSAPP_CALLMEBOT_APIKEY
+        sync: false
+      - key: WHATSAPP_NOTIFY_SCENARIOS
+        value: "0"

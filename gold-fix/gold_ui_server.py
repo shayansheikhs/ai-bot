@@ -75,7 +75,7 @@ if sys.platform == "win32":
     except Exception:
         pass
 
-PORT = int(os.environ.get("GOLD_DESK_PORT", "5045"))
+PORT = int(os.environ.get("PORT") or os.environ.get("GOLD_DESK_PORT", "5045"))
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEB_DIR = os.path.join(HERE, "web")
 
@@ -1706,7 +1706,7 @@ class _DeskHTTPServer(ThreadingHTTPServer):
 def start_server():
     global PORT
     _load_dotenv_if_present()
-    PORT = int(os.environ.get("GOLD_DESK_PORT", str(PORT)))
+    PORT = int(os.environ.get("PORT") or os.environ.get("GOLD_DESK_PORT", str(PORT)))
     bind_host = os.environ.get("GOLD_DESK_HOST", "127.0.0.1").strip() or "127.0.0.1"
     auth_user = os.environ.get("GOLD_DESK_AUTH_USER", "").strip()
     auth_pass = os.environ.get("GOLD_DESK_AUTH_PASS", "")
