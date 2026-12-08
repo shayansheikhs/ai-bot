@@ -10,6 +10,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 
+import alerts_email as em
+import alerts_telegram as tg
 import alerts_whatsapp as wa
 import gold_ui_server as srv
 
@@ -58,6 +60,7 @@ def _make_fake_handler(method="GET", path="/api/status", headers=None, client_ip
 
 class TestSecurityAndWhatsApp(unittest.TestCase):
     def setUp(self):
+        em._SENT_CACHE.clear()
         wa._SENT_CACHE.clear()
         with srv._AUTH_LOCK:
             srv._AUTH_FAILURES.clear()
@@ -159,6 +162,51 @@ class TestSecurityAndWhatsApp(unittest.TestCase):
                 self.assertTrue(wa.notify_scenario(scen_ready))
                 self.assertFalse(wa.notify_scenario(scen_ready))  # deduplicated
                 m_send.assert_called_once()
+
+    def test_email_alerts_config_policy_smtp_and_telegram_fanout(self):
+        with mock.patch.dict(os.environ, {"SMTP_USER": "", "SMTP_APP_PASSWORD": "", "EMAIL_TO": ""}, clear=False):
+            self.assertFalse(em.is_configured())
+
+        # Strips spaces in Gmail App Password and falls back EMAIL_TO -> SMTP_USER
+        with mock.patch.dict(os.environ, {"SMTP_USER": "sender@example.com", "SMTP_APP_PASSWORD": "abcd efgh ijkl mnop", "EMAIL_TO": ""}, clear=False):
+            self.assertTrue(em.is_configured())
+            self.assertEqual(em._smtp_password(), "abcdefghijklmnop")
+            self.assertEqual(em.recipients(), ["sender@example.com"])
+
+        fake_track_a = {"approved": True, "strategy_id": "SMC_SWEEP_MSS", "side": "BUY", "grade": "GRADE A", "agent_4": {"entry": 3770.0, "sl": 3760.0, "tp1": 3785.0}}
+        fake_s1 = {"approved": True, "strategy_id": "S1_M5_DISP_ACTIVE", "key": "SCALPER_S1_BUY_EM_1", "side": "BUY", "grade": "V4_SCALPER", "agent_3": {"mss_reason": "M5 disp"}, "agent_4": {"entry": 3775.0, "sl": 3765.0, "tp1": 3785.0, "tp2": 3797.0, "sl_distance": 10.0, "lot": 0.01, "risk_usd": 10.0, "net_rr_tp1": 1.0}}
+
+        sent_msgs = []
+        class _FakeSMTP:
+            def __init__(self, host, port, timeout=15):
+                self.host = host
+                self.port = port
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+            def login(self, user, pw):
+                self.logged_in = (user, pw)
+            def send_message(self, msg):
+                sent_msgs.append(msg)
+
+        with mock.patch.dict(os.environ, {"SMTP_USER": "sender@example.com", "SMTP_APP_PASSWORD": "abcd efgh ijkl mnop", "EMAIL_TO": "target@example.com", "WHATSAPP_PROVIDER": "disabled"}, clear=False):
+            with mock.patch("smtplib.SMTP_SSL", side_effect=_FakeSMTP):
+                # Track A blocked by SCALPER_ONLY
+                self.assertFalse(em.notify_signal(fake_track_a))
+                self.assertEqual(len(sent_msgs), 0)
+                # S1 allowed
+                self.assertTrue(em.notify_signal(fake_s1))
+                self.assertFalse(em.notify_signal(fake_s1))  # dedup
+                self.assertEqual(len(sent_msgs), 1)
+                self.assertEqual(sent_msgs[0]["To"], "target@example.com")
+                self.assertIn("GOLD SIGNAL", sent_msgs[0]["Subject"])
+
+                # Telegram notify_outcome fans out to Email
+                with mock.patch("alerts_telegram.send_alert", return_value=True):
+                    tg.notify_outcome("SCALPER_S1_BUY_EM_1", "TP1_HIT", price=3785.0, r_mult=0.55)
+                self.assertEqual(len(sent_msgs), 2)
+                self.assertIn("TP1_HIT", sent_msgs[1]["Subject"])
 
 
 if __name__ == "__main__":

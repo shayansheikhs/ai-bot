@@ -1,4 +1,4 @@
-name: 24/7 Cloud Gold Scanner & Paper Trader (WhatsApp)
+name: 24/7 Cloud Gold Scanner & Paper Trader (Email + WhatsApp)
 
 on:
   schedule:
@@ -6,8 +6,8 @@ on:
     - cron: '*/5 * * * 1-5'
   workflow_dispatch:
     inputs:
-      send_test_whatsapp:
-        description: 'Send a test WhatsApp alert right now'
+      send_test_alerts:
+        description: 'Send a test Email / WhatsApp alert right now'
         required: false
         default: 'false'
 
@@ -42,9 +42,17 @@ jobs:
           restore-keys: |
             gold-paper-state-
 
-      - name: Send test WhatsApp alert (if manually requested)
-        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.send_test_whatsapp == 'true' }}
+      - name: Send test Email / WhatsApp alert (if manually requested)
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.send_test_alerts == 'true' }}
         env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_NOTIFY_SCENARIOS: ${{ secrets.EMAIL_NOTIFY_SCENARIOS }}
+          CLOUD_EXIT_POLICY: ${{ secrets.CLOUD_EXIT_POLICY }}
           WHATSAPP_PROVIDER: ${{ secrets.WHATSAPP_PROVIDER }}
           WHATSAPP_CALLMEBOT_PHONE: ${{ secrets.WHATSAPP_CALLMEBOT_PHONE }}
           WHATSAPP_CALLMEBOT_APIKEY: ${{ secrets.WHATSAPP_CALLMEBOT_APIKEY }}
@@ -57,9 +65,17 @@ jobs:
           TWILIO_WHATSAPP_TO: ${{ secrets.TWILIO_WHATSAPP_TO }}
         run: python -u gold-fix/cloud_scan_and_paper.py --send-test
 
-      - name: Run 5-minute Biquote Scan + Stateful Paper Trade + WhatsApp Alerts
+      - name: Run 5-minute Biquote Scan + Stateful Paper Trade + Email/WhatsApp Alerts
         env:
           GOLD_DESK_SOURCE: biquote
+          CLOUD_EXIT_POLICY: ${{ secrets.CLOUD_EXIT_POLICY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_NOTIFY_SCENARIOS: ${{ secrets.EMAIL_NOTIFY_SCENARIOS }}
           WHATSAPP_PROVIDER: ${{ secrets.WHATSAPP_PROVIDER }}
           WHATSAPP_CALLMEBOT_PHONE: ${{ secrets.WHATSAPP_CALLMEBOT_PHONE }}
           WHATSAPP_CALLMEBOT_APIKEY: ${{ secrets.WHATSAPP_CALLMEBOT_APIKEY }}

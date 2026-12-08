@@ -52,6 +52,12 @@ def notify_event(event_type, message, dedup_key=None, cooldown_sec=300):
             alerts_whatsapp.notify_event(et, message, dedup_key=f"WA:{key}", cooldown_sec=cooldown_sec)
     except Exception:
         pass
+    try:
+        import alerts_email
+        if alerts_email.is_configured():
+            alerts_email.notify_event(et, message, dedup_key=f"EM:{key}", cooldown_sec=cooldown_sec)
+    except Exception:
+        pass
     return send_alert(f"[{et}] {message}")
 
 
@@ -141,6 +147,12 @@ def notify_signal(result, chart_image_path=None, production_config=None):
             alerts_whatsapp.notify_signal(result, production_config=production_config)
     except Exception:
         pass
+    try:
+        import alerts_email
+        if alerts_email.is_configured():
+            alerts_email.notify_signal(result, production_config=production_config)
+    except Exception:
+        pass
     return send_alert(format_signal_alert(result), chart_image_path=chart_image_path)
 
 
@@ -151,6 +163,12 @@ def notify_outcome(signal_key, event, price=None, r_mult=None):
         import alerts_whatsapp
         if alerts_whatsapp.is_configured():
             alerts_whatsapp.notify_outcome(signal_key, event, price=price, r_mult=r_mult)
+    except Exception:
+        pass
+    try:
+        import alerts_email
+        if alerts_email.is_configured():
+            alerts_email.notify_outcome(signal_key, event, price=price, r_mult=r_mult)
     except Exception:
         pass
     return send_alert(f"GOLD SIGNAL UPDATE [{signal_key}]: {event}{px_txt}{r_txt}")
