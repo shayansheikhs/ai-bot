@@ -1,0 +1,140 @@
+{
+  "workflow_id": 1,
+  "detect": {
+    "trigger_code": "REPEATED_LOSS_AND_SIGNAL_FREQUENCY_GAP",
+    "detected_utc": "2026-12-04T17:35:47.438941+00:00",
+    "forward_run_status": "RUNNING",
+    "h4_bars": 185,
+    "sl_investigations_in_memory": 11
+  },
+  "investigate": {
+    "past_incidents_count": 3,
+    "m1_bars_archived": 749,
+    "recent_incidents": [
+      "H4_WARMUP_DEFICIT",
+      "RVOL_DROUGHT",
+      "H4_WARMUP_DEFICIT"
+    ]
+  },
+  "research": {
+    "qualified_from_IS_TRAIN": [
+      "S1_M5_DISP_ACTIVE",
+      "V2_M5_DISP_CONT_STRUCTURAL",
+      "V3_VOL_ADAPTIVE_ENTRY"
+    ],
+    "m1_archive_status": {
+      "exists": true,
+      "bars": 708,
+      "oldest_utc": "2026-12-03T17:33:00+00:00",
+      "newest_utc": "2026-12-04T16:52:00+00:00",
+      "span_hours": 23.32,
+      "avg_m1_range_usd": 2.749,
+      "typical_friction_vs_m1_range_pct": 18.6,
+      "multi_month_backtest_feasible": false,
+      "note": "Genuine M1 depth is 708 bars (23.32h); friction consumes ~18.6% of avg 1-min bar range. Multi-month validation pending."
+    },
+    "unseen_holdout_conc2": {
+      "signals_emitted": 36,
+      "filled_trades": 36,
+      "open_or_pending": 0,
+      "closed_trades": 36,
+      "expired_count": 0,
+      "invalidated_count": 0,
+      "ambiguous_count": 0,
+      "win_rate_pct": 50.0,
+      "sl_hit_rate_pct": 41.67,
+      "profit_factor": 1.829,
+      "profit_factor_label": "FINITE",
+      "expectancy_r": 0.3943,
+      "net_r": 14.1951,
+      "max_dd_r": 3.73,
+      "max_consecutive_losses": 3,
+      "total_cost_usd": 24.12,
+      "total_cost_r": 1.7085,
+      "avg_exposure_min": 136.81,
+      "max_concurrent_positions": 2,
+      "equity_curve_r": [
+        -1.1063,
+        -0.388,
+        -0.9779,
+        -1.6144,
+        -2.6464,
+        -0.704,
+        1.7432,
+        3.7022,
+        3.5484,
+        5.4797,
+        7.9169,
+        9.8476,
+        8.8148,
+        7.7814,
+        6.7362,
+        8.7024,
+        9.348,
+        8.2591,
+        7.2143,
+        9.1307,
+        8.0925,
+        10.5464,
+        12.4921,
+        13.0126,
+        11.9818,
+        13.9439,
+        16.4074,
+        15.3703,
+        14.346,
+        13.2794,
+        13.3764,
+        15.8301,
+        14.7728,
+        13.7259,
+        12.6774,
+        14.1951
+      ],
+      "active_minutes": 0.0,
+      "insufficient_data": false,
+      "signals_per_active_day": 2.57
+    }
+  },
+  "hypothesis": {
+    "engine_mode": "OLLAMA_LIVE",
+    "gen_tok_s": 13.94,
+    "hypothesis_text": "Based on the research provided, we can propose the following cautious, testable sandbox hypothesis without touching the frozen v4.1 SCALPER_ONLY production:\n\n**Hypothesis:**\n\"Reducing the number of bars in the M1 timeframe from 749 to 185 will improve the performance of the scalper strategy without ",
+    "auto_edit_prod": false
+  },
+  "experiment": {
+    "sandbox_file_written": true,
+    "sandbox_pytest_passed": true,
+    "output_tail": "ndbox_experiment.py::test_v2_structural_sleeve_keeps_strict_stop_bounds PASSED [ 50%]\nai_lab/sandbox_patches/test_target_rejection_formatter.py::test_scalper_only_does_not_overwrite_with_track_a_h4_block PASSED [100%]\n\n============================== 2 passed in 0.10s ==============================\n\n"
+  },
+  "qa": {
+    "qa_verdict": "APPROVED_FOR_HUMAN_REVIEW_ONLY",
+    "invariants": {
+      "strategy_version": "v4.1",
+      "strategy_version_frozen": true,
+      "production_config": "SCALPER_ONLY",
+      "real_money_disabled": true,
+      "replay_cache_valid": true
+    },
+    "sandbox_pytest_passed": true
+  },
+  "recommendation": {
+    "decision": "KEEP_V4_1_FROZEN_IN_PROD_CONTINUE_DATA_COLLECTION",
+    "reproducible_evidence": {
+      "is_qualified_sleeves": [
+        "S1_M5_DISP_ACTIVE",
+        "V2_M5_DISP_CONT_STRUCTURAL",
+        "V3_VOL_ADAPTIVE_ENTRY"
+      ],
+      "sandbox_experiment_passed": true,
+      "production_invariants_valid": true
+    },
+    "limitations": [
+      "Genuine Biquote M1 archive currently holds ~749 bars (< multi-month OOS minimum).",
+      "H4 rolling bars (185) < 200 for Track A EMA200 until ~15 more 4H bars accumulate.",
+      "Live forward-test closed trades remain 0 -> insufficient live statistical power to promote any shadow rule."
+    ],
+    "rollback_plan": "No production files modified; revert any experimental changes simply by removing ai_lab/sandbox_patches/test_sandbox_experiment.py and keeping PRODUCTION_CONFIG=SCALPER_ONLY.",
+    "requires_human_approval": true
+  }
+}

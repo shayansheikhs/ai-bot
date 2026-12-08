@@ -1,0 +1,589 @@
+{
+  "window_utc": [
+    "2026-01-05T00:00:00+00:00",
+    "2026-04-15T00:00:00+00:00"
+  ],
+  "profiles": {
+    "strict4h_ict_all": {
+      "steps_evaluated": 4177,
+      "steps_session_blocked": 5424,
+      "overall": {
+        "n": 31,
+        "win_rate_pct": 32.3,
+        "avg_R": 0.301,
+        "total_R": 9.33,
+        "total_usd": 227.72,
+        "profit_factor": 1.46,
+        "max_dd_R": 6.04,
+        "trade_sharpe": 0.16,
+        "sl_hits": 20,
+        "be_exits": 1,
+        "trail_exits": 1,
+        "tp1_hits": 11,
+        "tp2_hits": 7,
+        "timeouts": 2
+      },
+      "walk_forward": null,
+      "by_side": {
+        "BUY": {
+          "n": 24,
+          "win_rate_pct": 37.5,
+          "avg_R": 0.495,
+          "total_R": 11.89,
+          "total_usd": 368.42,
+          "profit_factor": 1.84,
+          "max_dd_R": 4.05,
+          "trade_sharpe": 0.25,
+          "sl_hits": 14,
+          "be_exits": 1,
+          "trail_exits": 1,
+          "tp1_hits": 10,
+          "tp2_hits": 6,
+          "timeouts": 2
+        },
+        "SELL": {
+          "n": 7,
+          "win_rate_pct": 14.3,
+          "avg_R": -0.365,
+          "total_R": -2.55,
+          "total_usd": -140.7,
+          "profit_factor": 0.58,
+          "max_dd_R": 6.04,
+          "trade_sharpe": -0.21,
+          "sl_hits": 6,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 1,
+          "tp2_hits": 1,
+          "timeouts": 0
+        }
+      },
+      "by_grade": {
+        "GRADE A": {
+          "n": 31,
+          "win_rate_pct": 32.3,
+          "avg_R": 0.301,
+          "total_R": 9.33,
+          "total_usd": 227.72,
+          "profit_factor": 1.46,
+          "max_dd_R": 6.04,
+          "trade_sharpe": 0.16,
+          "sl_hits": 20,
+          "be_exits": 1,
+          "trail_exits": 1,
+          "tp1_hits": 11,
+          "tp2_hits": 7,
+          "timeouts": 2
+        }
+      },
+      "by_plan": {
+        "SWING_1H": {
+          "n": 31,
+          "win_rate_pct": 32.3,
+          "avg_R": 0.301,
+          "total_R": 9.33,
+          "total_usd": 227.72,
+          "profit_factor": 1.46,
+          "max_dd_R": 6.04,
+          "trade_sharpe": 0.16,
+          "sl_hits": 20,
+          "be_exits": 1,
+          "trail_exits": 1,
+          "tp1_hits": 11,
+          "tp2_hits": 7,
+          "timeouts": 2
+        }
+      },
+      "by_session": {
+        "ASIAN": {
+          "n": 4,
+          "win_rate_pct": 25.0,
+          "avg_R": 0.367,
+          "total_R": 1.47,
+          "total_usd": 66.74,
+          "profit_factor": 1.73,
+          "max_dd_R": 2.02,
+          "trade_sharpe": 0.17,
+          "sl_hits": 2,
+          "be_exits": 1,
+          "trail_exits": 0,
+          "tp1_hits": 2,
+          "tp2_hits": 1,
+          "timeouts": 0
+        },
+        "LONDON": {
+          "n": 8,
+          "win_rate_pct": 37.5,
+          "avg_R": 0.257,
+          "total_R": 2.05,
+          "total_usd": 48.37,
+          "profit_factor": 1.41,
+          "max_dd_R": 3.02,
+          "trade_sharpe": 0.14,
+          "sl_hits": 5,
+          "be_exits": 0,
+          "trail_exits": 1,
+          "tp1_hits": 3,
+          "tp2_hits": 1,
+          "timeouts": 1
+        },
+        "LONDON CLOSE": {
+          "n": 7,
+          "win_rate_pct": 28.6,
+          "avg_R": 0.275,
+          "total_R": 1.92,
+          "total_usd": 61.51,
+          "profit_factor": 1.38,
+          "max_dd_R": 3.04,
+          "trade_sharpe": 0.13,
+          "sl_hits": 5,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 2,
+          "tp2_hits": 2,
+          "timeouts": 0
+        },
+        "NEW YORK AM": {
+          "n": 12,
+          "win_rate_pct": 33.3,
+          "avg_R": 0.324,
+          "total_R": 3.89,
+          "total_usd": 51.1,
+          "profit_factor": 1.48,
+          "max_dd_R": 5.04,
+          "trade_sharpe": 0.16,
+          "sl_hits": 8,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 4,
+          "tp2_hits": 3,
+          "timeouts": 1
+        }
+      },
+      "by_hour_utc": {
+        "01": {
+          "n": 3,
+          "win_rate_pct": 33.3,
+          "avg_R": 0.492,
+          "total_R": 1.48,
+          "total_usd": 67.06,
+          "profit_factor": 1.73,
+          "max_dd_R": 2.02,
+          "trade_sharpe": 0.19,
+          "sl_hits": 2,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 1,
+          "tp2_hits": 1,
+          "timeouts": 0
+        },
+        "03": {
+          "n": 1,
+          "win_rate_pct": 0.0,
+          "avg_R": -0.007,
+          "total_R": -0.01,
+          "total_usd": -0.32,
+          "profit_factor": 0.0,
+          "max_dd_R": 0.01,
+          "trade_sharpe": null,
+          "sl_hits": 0,
+          "be_exits": 1,
+          "trail_exits": 0,
+          "tp1_hits": 1,
+          "tp2_hits": 0,
+          "timeouts": 0
+        },
+        "06": {
+          "n": 2,
+          "win_rate_pct": 50.0,
+          "avg_R": 1.242,
+          "total_R": 2.48,
+          "total_usd": 59.06,
+          "profit_factor": 3.47,
+          "max_dd_R": 1.01,
+          "trade_sharpe": 0.39,
+          "sl_hits": 1,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 1,
+          "tp2_hits": 1,
+          "timeouts": 0
+        },
+        "07": {
+          "n": 4,
+          "win_rate_pct": 50.0,
+          "avg_R": 0.396,
+          "total_R": 1.59,
+          "total_usd": 63.48,
+          "profit_factor": 1.79,
+          "max_dd_R": 1.01,
+          "trade_sharpe": 0.23,
+          "sl_hits": 2,
+          "be_exits": 0,
+          "trail_exits": 1,
+          "tp1_hits": 2,
+          "tp2_hits": 0,
+          "timeouts": 1
+        },
+        "08": {
+          "n": 2,
+          "win_rate_pct": 0.0,
+          "avg_R": -1.008,
+          "total_R": -2.02,
+          "total_usd": -74.17,
+          "profit_factor": 0.0,
+          "max_dd_R": 2.02,
+          "trade_sharpe": -712.76,
+          "sl_hits": 2,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 0,
+          "tp2_hits": 0,
+          "timeouts": 0
+        },
+        "11": {
+          "n": 2,
+          "win_rate_pct": 0.0,
+          "avg_R": -1.008,
+          "total_R": -2.02,
+          "total_usd": -72.21,
+          "profit_factor": 0.0,
+          "max_dd_R": 2.02,
+          "trade_sharpe": -475.41,
+          "sl_hits": 2,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 0,
+          "tp2_hits": 0,
+          "timeouts": 0
+        },
+        "12": {
+          "n": 2,
+          "win_rate_pct": 50.0,
+          "avg_R": 0.913,
+          "total_R": 1.83,
+          "total_usd": 62.41,
+          "profit_factor": 2.81,
+          "max_dd_R": 1.01,
+          "trade_sharpe": 0.34,
+          "sl_hits": 1,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 1,
+          "tp2_hits": 1,
+          "timeouts": 0
+        },
+        "13": {
+          "n": 4,
+          "win_rate_pct": 0.0,
+          "avg_R": -1.01,
+          "total_R": -4.04,
+          "total_usd": -125.4,
+          "profit_factor": 0.0,
+          "max_dd_R": 4.04,
+          "trade_sharpe": -295.84,
+          "sl_hits": 4,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 0,
+          "tp2_hits": 0,
+          "timeouts": 0
+        },
+        "14": {
+          "n": 4,
+          "win_rate_pct": 75.0,
+          "avg_R": 2.03,
+          "total_R": 8.12,
+          "total_usd": 186.3,
+          "profit_factor": 9.07,
+          "max_dd_R": 1.01,
+          "trade_sharpe": 0.96,
+          "sl_hits": 1,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 3,
+          "tp2_hits": 2,
+          "timeouts": 1
+        },
+        "15": {
+          "n": 4,
+          "win_rate_pct": 50.0,
+          "avg_R": 1.238,
+          "total_R": 4.95,
+          "total_usd": 155.69,
+          "profit_factor": 3.44,
+          "max_dd_R": 2.03,
+          "trade_sharpe": 0.48,
+          "sl_hits": 2,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 2,
+          "tp2_hits": 2,
+          "timeouts": 0
+        },
+        "16": {
+          "n": 3,
+          "win_rate_pct": 0.0,
+          "avg_R": -1.01,
+          "total_R": -3.03,
+          "total_usd": -94.18,
+          "profit_factor": 0.0,
+          "max_dd_R": 3.03,
+          "trade_sharpe": -314.3,
+          "sl_hits": 3,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 0,
+          "tp2_hits": 0,
+          "timeouts": 0
+        }
+      },
+      "by_trend_bypassed": {
+        "False": {
+          "n": 31,
+          "win_rate_pct": 32.3,
+          "avg_R": 0.301,
+          "total_R": 9.33,
+          "total_usd": 227.72,
+          "profit_factor": 1.46,
+          "max_dd_R": 6.04,
+          "trade_sharpe": 0.16,
+          "sl_hits": 20,
+          "be_exits": 1,
+          "trail_exits": 1,
+          "tp1_hits": 11,
+          "tp2_hits": 7,
+          "timeouts": 2
+        }
+      },
+      "by_tag_spurious": {
+        "False": {
+          "n": 1,
+          "win_rate_pct": 100.0,
+          "avg_R": 3.49,
+          "total_R": 3.49,
+          "total_usd": 104.91,
+          "profit_factor": null,
+          "max_dd_R": 0.0,
+          "trade_sharpe": null,
+          "sl_hits": 0,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 1,
+          "tp2_hits": 1,
+          "timeouts": 0
+        },
+        "no_tag": {
+          "n": 30,
+          "win_rate_pct": 30.0,
+          "avg_R": 0.195,
+          "total_R": 5.84,
+          "total_usd": 122.81,
+          "profit_factor": 1.29,
+          "max_dd_R": 6.04,
+          "trade_sharpe": 0.1,
+          "sl_hits": 20,
+          "be_exits": 1,
+          "trail_exits": 1,
+          "tp1_hits": 10,
+          "tp2_hits": 6,
+          "timeouts": 2
+        }
+      },
+      "by_over_budget": {
+        "False": {
+          "n": 21,
+          "win_rate_pct": 38.1,
+          "avg_R": 0.489,
+          "total_R": 10.28,
+          "total_usd": 285.57,
+          "profit_factor": 1.78,
+          "max_dd_R": 4.06,
+          "trade_sharpe": 0.24,
+          "sl_hits": 13,
+          "be_exits": 0,
+          "trail_exits": 1,
+          "tp1_hits": 8,
+          "tp2_hits": 6,
+          "timeouts": 1
+        },
+        "True": {
+          "n": 10,
+          "win_rate_pct": 20.0,
+          "avg_R": -0.095,
+          "total_R": -0.95,
+          "total_usd": -57.85,
+          "profit_factor": 0.87,
+          "max_dd_R": 6.05,
+          "trade_sharpe": -0.06,
+          "sl_hits": 7,
+          "be_exits": 1,
+          "trail_exits": 0,
+          "tp1_hits": 3,
+          "tp2_hits": 1,
+          "timeouts": 1
+        }
+      },
+      "by_d1_bias_agrees": {
+        "False": {
+          "n": 7,
+          "win_rate_pct": 14.3,
+          "avg_R": -0.367,
+          "total_R": -2.57,
+          "total_usd": -125.0,
+          "profit_factor": 0.58,
+          "max_dd_R": 5.04,
+          "trade_sharpe": -0.22,
+          "sl_hits": 6,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 1,
+          "tp2_hits": 1,
+          "timeouts": 0
+        },
+        "True": {
+          "n": 24,
+          "win_rate_pct": 37.5,
+          "avg_R": 0.496,
+          "total_R": 11.9,
+          "total_usd": 352.72,
+          "profit_factor": 1.84,
+          "max_dd_R": 4.05,
+          "trade_sharpe": 0.25,
+          "sl_hits": 14,
+          "be_exits": 1,
+          "trail_exits": 1,
+          "tp1_hits": 10,
+          "tp2_hits": 6,
+          "timeouts": 2
+        }
+      },
+      "by_sl_in_atr": {
+        "<=1.0": {
+          "n": 5,
+          "win_rate_pct": 40.0,
+          "avg_R": 0.159,
+          "total_R": 0.8,
+          "total_usd": 14.44,
+          "profit_factor": 1.26,
+          "max_dd_R": 3.03,
+          "trade_sharpe": 0.09,
+          "sl_hits": 3,
+          "be_exits": 0,
+          "trail_exits": 1,
+          "tp1_hits": 2,
+          "tp2_hits": 1,
+          "timeouts": 0
+        },
+        "<=1.5": {
+          "n": 16,
+          "win_rate_pct": 25.0,
+          "avg_R": 0.115,
+          "total_R": 1.84,
+          "total_usd": 48.75,
+          "profit_factor": 1.15,
+          "max_dd_R": 4.05,
+          "trade_sharpe": 0.06,
+          "sl_hits": 12,
+          "be_exits": 0,
+          "trail_exits": 0,
+          "tp1_hits": 4,
+          "tp2_hits": 4,
+          "timeouts": 0
+        },
+        ">1.5": {
+          "n": 10,
+          "win_rate_pct": 40.0,
+          "avg_R": 0.669,
+          "total_R": 6.69,
+          "total_usd": 164.53,
+          "profit_factor": 2.33,
+          "max_dd_R": 3.03,
+          "trade_sharpe": 0.33,
+          "sl_hits": 5,
+          "be_exits": 1,
+          "trail_exits": 0,
+          "tp1_hits": 5,
+          "tp2_hits": 2,
+          "timeouts": 2
+        }
+      },
+      "losers_that_reached_1R_first": 3,
+      "losers_total": 21,
+      "winners_with_mae_over_0.7R": 2,
+      "winners_total": 10,
+      "top_blockers": [
+        {
+          "side": "SELL",
+          "reason": "Confluence Score #/# < #",
+          "count": 4086
+        },
+        {
+          "side": "BUY",
+          "reason": "Confluence Score #/# < #",
+          "count": 3899
+        },
+        {
+          "side": "SELL",
+          "reason": "VWAP alignment failed ($# vs VWAP $#)",
+          "count": 2525
+        },
+        {
+          "side": "SELL",
+          "reason": "4H trend BULL - SELL ke mutabiq nahi",
+          "count": 2106
+        },
+        {
+          "side": "BUY",
+          "reason": "Pichli # closed 15m candles mein liquidity sweep+reclaim nahi",
+          "count": 2043
+        },
+        {
+          "side": "SELL",
+          "reason": "CHoCH / MSS abhi nahi: # ke neeche close chahiye",
+          "count": 1891
+        },
+        {
+          "side": "SELL",
+          "reason": "Pichli # closed 15m candles mein liquidity sweep+reclaim nahi",
+          "count": 1731
+        },
+        {
+          "side": "BUY",
+          "reason": "VWAP alignment failed ($# vs VWAP $#)",
+          "count": 1652
+        },
+        {
+          "side": "BUY",
+          "reason": "CHoCH / MSS abhi nahi: # ke upar close chahiye",
+          "count": 1563
+        },
+        {
+          "side": "BUY",
+          "reason": "4H trend NEUTRAL - BUY ke mutabiq nahi",
+          "count": 1543
+        },
+        {
+          "side": "SELL",
+          "reason": "4H trend NEUTRAL - SELL ke mutabiq nahi",
+          "count": 1543
+        },
+        {
+          "side": "BUY",
+          "reason": "4H trend BEAR - BUY ke mutabiq nahi",
+          "count": 528
+        },
+        {
+          "side": "SELL",
+          "reason": "CHoCH / MSS purana ho chuka hai (# candles = # min pehle). Fresh setup ka wait karein.",
+          "count": 92
+        },
+        {
+          "side": "BUY",
+          "reason": "CHoCH / MSS purana ho chuka hai (# candles = # min pehle). Fresh setup ka wait karein.",
+          "count": 71
+        }
+      ]
+    }
+  }
+}

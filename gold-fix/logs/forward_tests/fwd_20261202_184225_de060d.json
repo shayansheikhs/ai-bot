@@ -1,0 +1,19 @@
+{
+  "run_id": "fwd_20261202_184225_de060d",
+  "started_utc": "2026-12-02T18:42:25Z",
+  "started_pkt": "2026-12-02 23:42:25 PKT",
+  "ended_utc": "2026-12-02T18:42:28Z",
+  "ended_pkt": "2026-12-02 23:42:28 PKT",
+  "source_class": "SIMULATED_DRY_RUN",
+  "duration_min": 1,
+  "signals_count": 0,
+  "trades_count": 0,
+  "wins": 0,
+  "losses": 0,
+  "breakevens": 0,
+  "unresolved_count": 0,
+  "connection_gaps": 0,
+  "net_r": 0,
+  "status": "COMPLETED",
+  "signals": []
+}

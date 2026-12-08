@@ -1,0 +1,22 @@
+# Caddy HTTPS Reverse Proxy for Gold Desk (Replace gold.yourdomain.com with your domain or Tailscale hostname)
+# Automatic Let's Encrypt TLS + Security Headers -> proxies cleanly to 127.0.0.1:5045
+
+gold.yourdomain.com {
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "SAMEORIGIN"
+        Referrer-Policy "no-referrer"
+    }
+
+    reverse_proxy 127.0.0.1:5045 {
+        header_up X-Forwarded-Host {host}
+        header_up X-Real-IP {remote_host}
+    }
+}
+
+# If you have NO domain name, use Tailscale (recommended):
+#   1. Keep GOLD_DESK_HOST=127.0.0.1 in gold-fix/.env (never open port 5045 publicly!)
+#   2. Install Tailscale on VPS + Phone/PC and run:
+#        sudo tailscale serve --bg 5045
+#      You get a private HTTPS URL reachable ONLY on your devices.

@@ -1,0 +1,424 @@
+{
+  "generated_utc": "2026-12-04T00:02:36.442801+00:00",
+  "cost_model": {
+    "spread_active_usd": 0.3,
+    "spread_asian_usd": 0.6,
+    "slippage_per_side_usd": 0.15,
+    "commission_usd": 0.07,
+    "intrabar_rule": "SL_BEFORE_TP_CONSERVATIVE"
+  },
+  "HISTORICAL_18M_IS_OOS": {
+    "split_date_utc": "2026-02-06",
+    "is_active_days": 241,
+    "oos_active_days": 241,
+    "IS": {
+      "S1_M5_DISP_ACTIVE": {
+        "baseline": {
+          "trades": 177,
+          "signals_per_active_day": 0.73,
+          "win_rate_pct": 44.07,
+          "profit_factor": 1.301,
+          "expectancy_r": 0.1521,
+          "net_r": 26.93,
+          "max_dd_r": 13.79,
+          "max_losing_streak": 7
+        },
+        "latency_plus_1_bar": {
+          "trades": 177,
+          "signals_per_active_day": 0.73,
+          "win_rate_pct": 41.24,
+          "profit_factor": 0.984,
+          "expectancy_r": -0.0085,
+          "net_r": -1.5,
+          "max_dd_r": 19.84,
+          "max_losing_streak": 9
+        }
+      },
+      "S2_M5_EMA_PULLBACK": {
+        "baseline": {
+          "trades": 718,
+          "signals_per_active_day": 2.98,
+          "win_rate_pct": 34.68,
+          "profit_factor": 0.849,
+          "expectancy_r": -0.1121,
+          "net_r": -80.46,
+          "max_dd_r": 85.52,
+          "max_losing_streak": 13
+        },
+        "latency_plus_1_bar": {
+          "trades": 661,
+          "signals_per_active_day": 2.74,
+          "win_rate_pct": 37.07,
+          "profit_factor": 0.897,
+          "expectancy_r": -0.0747,
+          "net_r": -49.36,
+          "max_dd_r": 57.35,
+          "max_losing_streak": 11
+        }
+      },
+      "S3_M5_RANGE_MEAN_REV": {
+        "baseline": {
+          "trades": 423,
+          "signals_per_active_day": 1.76,
+          "win_rate_pct": 36.88,
+          "profit_factor": 0.776,
+          "expectancy_r": -0.1697,
+          "net_r": -71.79,
+          "max_dd_r": 88.65,
+          "max_losing_streak": 13
+        },
+        "latency_plus_1_bar": {
+          "trades": 371,
+          "signals_per_active_day": 1.54,
+          "win_rate_pct": 41.78,
+          "profit_factor": 0.78,
+          "expectancy_r": -0.157,
+          "net_r": -58.25,
+          "max_dd_r": 89.65,
+          "max_losing_streak": 10
+        }
+      },
+      "S4_M15_SESSION_BREAK_RETEST": {
+        "baseline": {
+          "trades": 158,
+          "signals_per_active_day": 0.66,
+          "win_rate_pct": 40.51,
+          "profit_factor": 1.065,
+          "expectancy_r": 0.0432,
+          "net_r": 6.82,
+          "max_dd_r": 17.01,
+          "max_losing_streak": 6
+        },
+        "latency_plus_1_bar": {
+          "trades": 148,
+          "signals_per_active_day": 0.61,
+          "win_rate_pct": 41.89,
+          "profit_factor": 1.23,
+          "expectancy_r": 0.1499,
+          "net_r": 22.19,
+          "max_dd_r": 19.47,
+          "max_losing_streak": 6
+        }
+      },
+      "S5_M5_SWEEP_RECLAIM_SCALP": {
+        "baseline": {
+          "trades": 116,
+          "signals_per_active_day": 0.48,
+          "win_rate_pct": 36.21,
+          "profit_factor": 0.936,
+          "expectancy_r": -0.0436,
+          "net_r": -5.06,
+          "max_dd_r": 13.05,
+          "max_losing_streak": 10
+        },
+        "latency_plus_1_bar": {
+          "trades": 111,
+          "signals_per_active_day": 0.46,
+          "win_rate_pct": 37.84,
+          "profit_factor": 1.034,
+          "expectancy_r": 0.0238,
+          "net_r": 2.64,
+          "max_dd_r": 17.56,
+          "max_losing_streak": 6
+        }
+      },
+      "PORTFOLIO_A_ACTIVE_SESSION_4SLEEVE": {
+        "trades": 1169,
+        "signals_per_active_day": 4.85,
+        "win_rate_pct": 37.04,
+        "profit_factor": 0.936,
+        "expectancy_r": -0.0443,
+        "net_r": -51.77,
+        "max_dd_r": 76.83,
+        "max_losing_streak": 18
+      },
+      "PORTFOLIO_B_ALL_5_SLEEVES": {
+        "trades": 1592,
+        "signals_per_active_day": 6.61,
+        "win_rate_pct": 37.0,
+        "profit_factor": 0.89,
+        "expectancy_r": -0.0776,
+        "net_r": -123.56,
+        "max_dd_r": 144.24,
+        "max_losing_streak": 18
+      }
+    },
+    "OOS": {
+      "S1_M5_DISP_ACTIVE": {
+        "baseline": {
+          "trades": 263,
+          "signals_per_active_day": 1.09,
+          "win_rate_pct": 38.4,
+          "profit_factor": 1.04,
+          "expectancy_r": 0.0234,
+          "net_r": 6.16,
+          "max_dd_r": 18.38,
+          "max_losing_streak": 9
+        },
+        "latency_plus_1_bar": {
+          "trades": 263,
+          "signals_per_active_day": 1.09,
+          "win_rate_pct": 36.88,
+          "profit_factor": 0.968,
+          "expectancy_r": -0.0189,
+          "net_r": -4.97,
+          "max_dd_r": 18.94,
+          "max_losing_streak": 9
+        }
+      },
+      "S2_M5_EMA_PULLBACK": {
+        "baseline": {
+          "trades": 681,
+          "signals_per_active_day": 2.83,
+          "win_rate_pct": 34.65,
+          "profit_factor": 0.914,
+          "expectancy_r": -0.0611,
+          "net_r": -41.62,
+          "max_dd_r": 49.02,
+          "max_losing_streak": 9
+        },
+        "latency_plus_1_bar": {
+          "trades": 649,
+          "signals_per_active_day": 2.69,
+          "win_rate_pct": 36.52,
+          "profit_factor": 0.889,
+          "expectancy_r": -0.0784,
+          "net_r": -50.9,
+          "max_dd_r": 61.07,
+          "max_losing_streak": 9
+        }
+      },
+      "S3_M5_RANGE_MEAN_REV": {
+        "baseline": {
+          "trades": 473,
+          "signals_per_active_day": 1.96,
+          "win_rate_pct": 37.0,
+          "profit_factor": 0.855,
+          "expectancy_r": -0.1033,
+          "net_r": -48.85,
+          "max_dd_r": 61.51,
+          "max_losing_streak": 15
+        },
+        "latency_plus_1_bar": {
+          "trades": 432,
+          "signals_per_active_day": 1.79,
+          "win_rate_pct": 39.12,
+          "profit_factor": 0.844,
+          "expectancy_r": -0.1105,
+          "net_r": -47.71,
+          "max_dd_r": 51.92,
+          "max_losing_streak": 13
+        }
+      },
+      "S4_M15_SESSION_BREAK_RETEST": {
+        "baseline": {
+          "trades": 144,
+          "signals_per_active_day": 0.6,
+          "win_rate_pct": 36.81,
+          "profit_factor": 0.975,
+          "expectancy_r": -0.017,
+          "net_r": -2.44,
+          "max_dd_r": 17.52,
+          "max_losing_streak": 9
+        },
+        "latency_plus_1_bar": {
+          "trades": 137,
+          "signals_per_active_day": 0.57,
+          "win_rate_pct": 37.23,
+          "profit_factor": 0.986,
+          "expectancy_r": -0.0093,
+          "net_r": -1.27,
+          "max_dd_r": 17.3,
+          "max_losing_streak": 8
+        }
+      },
+      "S5_M5_SWEEP_RECLAIM_SCALP": {
+        "baseline": {
+          "trades": 184,
+          "signals_per_active_day": 0.76,
+          "win_rate_pct": 32.61,
+          "profit_factor": 0.817,
+          "expectancy_r": -0.1326,
+          "net_r": -24.39,
+          "max_dd_r": 26.2,
+          "max_losing_streak": 9
+        },
+        "latency_plus_1_bar": {
+          "trades": 171,
+          "signals_per_active_day": 0.71,
+          "win_rate_pct": 34.5,
+          "profit_factor": 0.867,
+          "expectancy_r": -0.0945,
+          "net_r": -16.17,
+          "max_dd_r": 18.42,
+          "max_losing_streak": 8
+        }
+      },
+      "PORTFOLIO_A_ACTIVE_SESSION_4SLEEVE": {
+        "trades": 1272,
+        "signals_per_active_day": 5.28,
+        "win_rate_pct": 35.38,
+        "profit_factor": 0.928,
+        "expectancy_r": -0.049,
+        "net_r": -62.3,
+        "max_dd_r": 83.81,
+        "max_losing_streak": 13
+      },
+      "PORTFOLIO_B_ALL_5_SLEEVES": {
+        "trades": 1745,
+        "signals_per_active_day": 7.24,
+        "win_rate_pct": 35.82,
+        "profit_factor": 0.908,
+        "expectancy_r": -0.0637,
+        "net_r": -111.15,
+        "max_dd_r": 122.8,
+        "max_losing_streak": 14
+      }
+    }
+  },
+  "RECENT_40D": {
+    "active_trading_days": 105,
+    "results": {
+      "S1_M5_DISP_ACTIVE": {
+        "baseline": {
+          "trades": 118,
+          "signals_per_active_day": 1.12,
+          "win_rate_pct": 44.07,
+          "profit_factor": 1.334,
+          "expectancy_r": 0.178,
+          "net_r": 21.01,
+          "max_dd_r": 8.0,
+          "max_losing_streak": 5
+        },
+        "latency_plus_1_bar": {
+          "trades": 118,
+          "signals_per_active_day": 1.12,
+          "win_rate_pct": 42.37,
+          "profit_factor": 1.051,
+          "expectancy_r": 0.0274,
+          "net_r": 3.23,
+          "max_dd_r": 15.15,
+          "max_losing_streak": 8
+        }
+      },
+      "S2_M5_EMA_PULLBACK": {
+        "baseline": {
+          "trades": 296,
+          "signals_per_active_day": 2.82,
+          "win_rate_pct": 36.15,
+          "profit_factor": 0.956,
+          "expectancy_r": -0.0312,
+          "net_r": -9.25,
+          "max_dd_r": 28.85,
+          "max_losing_streak": 8
+        },
+        "latency_plus_1_bar": {
+          "trades": 273,
+          "signals_per_active_day": 2.6,
+          "win_rate_pct": 40.29,
+          "profit_factor": 0.993,
+          "expectancy_r": -0.0048,
+          "net_r": -1.32,
+          "max_dd_r": 26.26,
+          "max_losing_streak": 7
+        }
+      },
+      "S3_M5_RANGE_MEAN_REV": {
+        "baseline": {
+          "trades": 178,
+          "signals_per_active_day": 1.7,
+          "win_rate_pct": 33.15,
+          "profit_factor": 0.712,
+          "expectancy_r": -0.2216,
+          "net_r": -39.45,
+          "max_dd_r": 47.35,
+          "max_losing_streak": 15
+        },
+        "latency_plus_1_bar": {
+          "trades": 159,
+          "signals_per_active_day": 1.51,
+          "win_rate_pct": 34.59,
+          "profit_factor": 0.728,
+          "expectancy_r": -0.2092,
+          "net_r": -33.26,
+          "max_dd_r": 42.55,
+          "max_losing_streak": 13
+        }
+      },
+      "S4_M15_SESSION_BREAK_RETEST": {
+        "baseline": {
+          "trades": 58,
+          "signals_per_active_day": 0.55,
+          "win_rate_pct": 39.66,
+          "profit_factor": 1.093,
+          "expectancy_r": 0.0615,
+          "net_r": 3.57,
+          "max_dd_r": 10.06,
+          "max_losing_streak": 9
+        },
+        "latency_plus_1_bar": {
+          "trades": 55,
+          "signals_per_active_day": 0.52,
+          "win_rate_pct": 40.0,
+          "profit_factor": 1.197,
+          "expectancy_r": 0.1308,
+          "net_r": 7.19,
+          "max_dd_r": 9.03,
+          "max_losing_streak": 8
+        }
+      },
+      "S5_M5_SWEEP_RECLAIM_SCALP": {
+        "baseline": {
+          "trades": 78,
+          "signals_per_active_day": 0.74,
+          "win_rate_pct": 35.9,
+          "profit_factor": 0.925,
+          "expectancy_r": -0.0517,
+          "net_r": -4.03,
+          "max_dd_r": 16.68,
+          "max_losing_streak": 7
+        },
+        "latency_plus_1_bar": {
+          "trades": 74,
+          "signals_per_active_day": 0.7,
+          "win_rate_pct": 37.84,
+          "profit_factor": 0.816,
+          "expectancy_r": -0.1254,
+          "net_r": -9.28,
+          "max_dd_r": 20.29,
+          "max_losing_streak": 7
+        }
+      },
+      "PORTFOLIO_A_ACTIVE_SESSION_4SLEEVE": {
+        "trades": 550,
+        "signals_per_active_day": 5.24,
+        "win_rate_pct": 38.18,
+        "profit_factor": 1.031,
+        "expectancy_r": 0.0205,
+        "net_r": 11.29,
+        "max_dd_r": 38.26,
+        "max_losing_streak": 13
+      },
+      "PORTFOLIO_B_ALL_5_SLEEVES": {
+        "trades": 728,
+        "signals_per_active_day": 6.93,
+        "win_rate_pct": 36.95,
+        "profit_factor": 0.944,
+        "expectancy_r": -0.0387,
+        "net_r": -28.16,
+        "max_dd_r": 62.87,
+        "max_losing_streak": 14
+      }
+    }
+  },
+  "feasibility_verdict": {
+    "baseline_s1_oos_signals_per_day": 1.09,
+    "baseline_s1_oos_pf": 1.04,
+    "all_5_sleeves_oos_signals_per_day": 7.24,
+    "all_5_sleeves_oos_pf": 0.908,
+    "all_5_sleeves_oos_expectancy_r": -0.0637,
+    "all_5_sleeves_recent40d_signals_per_day": 6.93,
+    "all_5_sleeves_recent40d_pf": 0.944,
+    "target_8_to_12_daily_signals_empirically_safe_now": false
+  }
+}

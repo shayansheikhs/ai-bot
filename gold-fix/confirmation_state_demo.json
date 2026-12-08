@@ -1,0 +1,106 @@
+{
+  "XAUUSD:BUY:SWEEP_MSS_FVG_RETEST": {
+    "setup_id": "XAUUSD:BUY:SWEEP_MSS_FVG_RETEST:1796332500",
+    "state": "IDLE",
+    "previous_state": "IDLE",
+    "scan_count": 1047,
+    "created_at_ts": 1796333425,
+    "retest_at_ts": 1796333425,
+    "confirmed_at_ts": null,
+    "transition_legal": true,
+    "duplicate_blocked": false,
+    "transition_history": [
+      "IDLE",
+      "EXPIRED",
+      "IDLE"
+    ],
+    "stages_completed": [],
+    "blockers": [
+      "NO_HTF_BIAS"
+    ],
+    "updated_utc": "2026-12-03T21:46:36Z"
+  },
+  "XAUUSD:SELL:SWEEP_MSS_FVG_RETEST": {
+    "setup_id": "XAUUSD:SELL:SWEEP_MSS_FVG_RETEST:NONE",
+    "state": "EXPIRED",
+    "previous_state": "EXPIRED",
+    "scan_count": 1046,
+    "created_at_ts": 1796318107,
+    "retest_at_ts": 1796319981,
+    "confirmed_at_ts": null,
+    "transition_legal": false,
+    "duplicate_blocked": false,
+    "transition_history": [
+      "ENTRY_CONFIRMED",
+      "RETEST_PENDING",
+      "ENTRY_CONFIRMED",
+      "RETEST_PENDING",
+      "ENTRY_CONFIRMED",
+      "RETEST_PENDING",
+      "ENTRY_CONFIRMED",
+      "IDLE",
+      "EXPIRED"
+    ],
+    "stages_completed": [],
+    "blockers": [
+      "TERMINAL_EXPIRED_CANNOT_RESURRECT"
+    ],
+    "updated_utc": "2026-12-03T21:46:22Z"
+  },
+  "XAUUSD-DEMO:BUY:SWEEP_MSS_FVG_RETEST": {
+    "setup_id": "XAUUSD-DEMO:BUY:SWEEP_MSS_FVG_RETEST:1796607000",
+    "state": "RETEST_PENDING",
+    "previous_state": "ENTRY_CONFIRMED",
+    "scan_count": 224,
+    "created_at_ts": 1796666904,
+    "retest_at_ts": 1796666904,
+    "confirmed_at_ts": null,
+    "transition_legal": true,
+    "duplicate_blocked": false,
+    "transition_history": [
+      "ENTRY_CONFIRMED",
+      "EXPIRED",
+      "SETUP_DETECTED",
+      "ENTRY_CONFIRMED",
+      "EXPIRED",
+      "SETUP_DETECTED",
+      "ENTRY_CONFIRMED",
+      "EXPIRED",
+      "ENTRY_CONFIRMED",
+      "SETUP_DETECTED",
+      "ENTRY_CONFIRMED",
+      "RETEST_PENDING"
+    ],
+    "stages_completed": [
+      "SETUP_DETECTED",
+      "LIQUIDITY_EVENT_CONFIRMED",
+      "STRUCTURE_CONFIRMED",
+      "DISPLACEMENT_CONFIRMED",
+      "RETEST_PENDING"
+    ],
+    "blockers": [
+      "INSUFFICIENT_LIQUIDITY_RUNWAY"
+    ],
+    "updated_utc": "2026-12-07T18:08:24Z"
+  },
+  "XAUUSD-DEMO:SELL:SWEEP_MSS_FVG_RETEST": {
+    "setup_id": "XAUUSD-DEMO:SELL:SWEEP_MSS_FVG_RETEST:NONE",
+    "state": "EXPIRED",
+    "previous_state": "EXPIRED",
+    "scan_count": 48,
+    "created_at_ts": 1796257251,
+    "retest_at_ts": null,
+    "confirmed_at_ts": null,
+    "transition_legal": false,
+    "duplicate_blocked": false,
+    "transition_history": [
+      "IDLE",
+      "EXPIRED"
+    ],
+    "stages_completed": [],
+    "blockers": [
+      "TERMINAL_EXPIRED_CANNOT_RESURRECT"
+    ],
+    "updated_utc": "2026-12-07T18:08:24Z"
+  }
+}

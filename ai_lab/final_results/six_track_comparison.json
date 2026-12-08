@@ -1,0 +1,4491 @@
+{
+  "refined_extra_families": {
+    "F05_M5_MOMENTUM_SCALP": {
+      "splits": {
+        "IS_TRAIN": {
+          "raw_signals": 144,
+          "filled_trades": 118,
+          "fill_rate_pct": 81.94,
+          "expired_count": 26,
+          "missed_winners": 13,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 61,
+          "losses": 57,
+          "win_rate_pct": 51.69,
+          "wilson_ci95_wr": [
+            42.77,
+            60.51
+          ],
+          "sl_hit_rate_pct": 47.46,
+          "profit_factor": 0.99,
+          "pf_label": "FINITE",
+          "net_r": -0.5334,
+          "expectancy_r": -0.0045,
+          "boot_ci95_exp": [
+            -0.1703,
+            0.187
+          ],
+          "max_dd_r": 15.6605,
+          "max_consec_losses": 8,
+          "total_cost_usd": 79.06,
+          "total_cost_r": 9.5513,
+          "signals_per_day": 0.6,
+          "filled_per_day": 0.49,
+          "active_days": 241,
+          "avg_risk_usd": 11.28
+        },
+        "OOS_WALK_1": {
+          "raw_signals": 111,
+          "filled_trades": 96,
+          "fill_rate_pct": 86.49,
+          "expired_count": 15,
+          "missed_winners": 11,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 46,
+          "losses": 50,
+          "win_rate_pct": 47.92,
+          "wilson_ci95_wr": [
+            38.2,
+            57.8
+          ],
+          "sl_hit_rate_pct": 51.04,
+          "profit_factor": 1.05,
+          "pf_label": "FINITE",
+          "net_r": 2.434,
+          "expectancy_r": 0.0254,
+          "boot_ci95_exp": [
+            -0.203,
+            0.2558
+          ],
+          "max_dd_r": 8.839,
+          "max_consec_losses": 6,
+          "total_cost_usd": 64.32,
+          "total_cost_r": 4.7435,
+          "signals_per_day": 0.74,
+          "filled_per_day": 0.64,
+          "active_days": 150,
+          "avg_risk_usd": 16.7
+        },
+        "OOS_WALK_2": {
+          "raw_signals": 77,
+          "filled_trades": 57,
+          "fill_rate_pct": 74.03,
+          "expired_count": 20,
+          "missed_winners": 12,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 30,
+          "losses": 27,
+          "win_rate_pct": 52.63,
+          "wilson_ci95_wr": [
+            39.92,
+            65.01
+          ],
+          "sl_hit_rate_pct": 45.61,
+          "profit_factor": 1.093,
+          "pf_label": "FINITE",
+          "net_r": 2.3183,
+          "expectancy_r": 0.0407,
+          "boot_ci95_exp": [
+            -0.2247,
+            0.3153
+          ],
+          "max_dd_r": 9.1484,
+          "max_consec_losses": 6,
+          "total_cost_usd": 38.19,
+          "total_cost_r": 3.7469,
+          "signals_per_day": 0.85,
+          "filled_per_day": 0.63,
+          "active_days": 91,
+          "avg_risk_usd": 10.94
+        },
+        "FROZEN_UNSEEN": {
+          "raw_signals": 10,
+          "filled_trades": 10,
+          "fill_rate_pct": 100.0,
+          "expired_count": 0,
+          "missed_winners": 0,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 6,
+          "losses": 4,
+          "win_rate_pct": 60.0,
+          "wilson_ci95_wr": [
+            31.27,
+            83.18
+          ],
+          "sl_hit_rate_pct": 40.0,
+          "profit_factor": 1.912,
+          "pf_label": "FINITE",
+          "net_r": 3.8038,
+          "expectancy_r": 0.3804,
+          "boot_ci95_exp": [
+            -0.3776,
+            1.1394
+          ],
+          "max_dd_r": 2.0785,
+          "max_consec_losses": 2,
+          "total_cost_usd": 6.7,
+          "total_cost_r": 0.4528,
+          "signals_per_day": 0.71,
+          "filled_per_day": 0.71,
+          "active_days": 14,
+          "avg_risk_usd": 15.56
+        },
+        "POOLED_OOS": {
+          "raw_signals": 198,
+          "filled_trades": 163,
+          "fill_rate_pct": 82.32,
+          "expired_count": 35,
+          "missed_winners": 23,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 82,
+          "losses": 81,
+          "win_rate_pct": 50.31,
+          "wilson_ci95_wr": [
+            42.71,
+            57.89
+          ],
+          "sl_hit_rate_pct": 48.47,
+          "profit_factor": 1.109,
+          "pf_label": "FINITE",
+          "net_r": 8.5561,
+          "expectancy_r": 0.0525,
+          "boot_ci95_exp": [
+            -0.1133,
+            0.2155
+          ],
+          "max_dd_r": 11.8619,
+          "max_consec_losses": 6,
+          "total_cost_usd": 109.21,
+          "total_cost_r": 8.9432,
+          "signals_per_day": 0.78,
+          "filled_per_day": 0.64,
+          "active_days": 255,
+          "avg_risk_usd": 14.62
+        },
+        "PROSPECTIVE_BIQUOTE": {
+          "raw_signals": 0,
+          "filled_trades": 0,
+          "fill_rate_pct": null,
+          "expired_count": 0,
+          "missed_winners": 0,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 0,
+          "losses": 0,
+          "win_rate_pct": null,
+          "wilson_ci95_wr": null,
+          "sl_hit_rate_pct": null,
+          "profit_factor": null,
+          "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+          "net_r": 0.0,
+          "expectancy_r": null,
+          "boot_ci95_exp": null,
+          "max_dd_r": 0.0,
+          "max_consec_losses": 0,
+          "total_cost_usd": 0.0,
+          "total_cost_r": 0.0,
+          "signals_per_day": 0.0,
+          "filled_per_day": 0.0,
+          "active_days": 2,
+          "avg_risk_usd": null
+        },
+        "MONTE_CARLO_POOLED_OOS": {
+          "paths": 1000,
+          "dd_50_r": 11.81,
+          "dd_95_r": 23.81,
+          "dd_99_r": 30.79,
+          "prob_neg_end_pct": 25.6
+        },
+        "SESSION_BREAKDOWN_OOS": {
+          "LONDON": {
+            "n": 58,
+            "wr_pct": 44.83,
+            "pf": 0.911,
+            "net_r": -2.5501,
+            "dd_r": 9.64
+          },
+          "NY_LATE": {
+            "n": 1,
+            "wr_pct": 0.0,
+            "pf": 0.0,
+            "net_r": -1.0698,
+            "dd_r": 1.0698
+          },
+          "OVERLAP": {
+            "n": 104,
+            "wr_pct": 53.85,
+            "pf": 1.252,
+            "net_r": 12.176,
+            "dd_r": 8.6878
+          }
+        },
+        "REGIME_BREAKDOWN_OOS": {
+          "CHOP": {
+            "n": 22,
+            "wr_pct": 50.0,
+            "pf": 1.134,
+            "net_r": 1.4839,
+            "dd_r": 5.8847
+          },
+          "RANGE": {
+            "n": 53,
+            "wr_pct": 45.28,
+            "pf": 0.758,
+            "net_r": -6.952,
+            "dd_r": 14.5658
+          },
+          "TREND": {
+            "n": 88,
+            "wr_pct": 53.41,
+            "pf": 1.366,
+            "net_r": 14.0242,
+            "dd_r": 6.4324
+          }
+        }
+      },
+      "qualified": false
+    },
+    "F04_FVG_OB_RETEST": {
+      "splits": {
+        "IS_TRAIN": {
+          "raw_signals": 242,
+          "filled_trades": 229,
+          "fill_rate_pct": 94.63,
+          "expired_count": 13,
+          "missed_winners": 7,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 120,
+          "losses": 109,
+          "win_rate_pct": 52.4,
+          "wilson_ci95_wr": [
+            45.95,
+            58.78
+          ],
+          "sl_hit_rate_pct": 46.29,
+          "profit_factor": 1.013,
+          "pf_label": "FINITE",
+          "net_r": 1.2876,
+          "expectancy_r": 0.0056,
+          "boot_ci95_exp": [
+            -0.128,
+            0.1182
+          ],
+          "max_dd_r": 9.5747,
+          "max_consec_losses": 5,
+          "total_cost_usd": 153.43,
+          "total_cost_r": 16.9535,
+          "signals_per_day": 1.0,
+          "filled_per_day": 0.95,
+          "active_days": 241,
+          "avg_risk_usd": 11.87
+        },
+        "OOS_WALK_1": {
+          "raw_signals": 172,
+          "filled_trades": 159,
+          "fill_rate_pct": 92.44,
+          "expired_count": 13,
+          "missed_winners": 8,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 76,
+          "losses": 83,
+          "win_rate_pct": 47.8,
+          "wilson_ci95_wr": [
+            40.18,
+            55.52
+          ],
+          "sl_hit_rate_pct": 49.06,
+          "profit_factor": 1.092,
+          "pf_label": "FINITE",
+          "net_r": 6.2174,
+          "expectancy_r": 0.0391,
+          "boot_ci95_exp": [
+            -0.1137,
+            0.1954
+          ],
+          "max_dd_r": 9.4097,
+          "max_consec_losses": 5,
+          "total_cost_usd": 106.53,
+          "total_cost_r": 7.5232,
+          "signals_per_day": 1.15,
+          "filled_per_day": 1.06,
+          "active_days": 150,
+          "avg_risk_usd": 16.81
+        },
+        "OOS_WALK_2": {
+          "raw_signals": 119,
+          "filled_trades": 103,
+          "fill_rate_pct": 86.55,
+          "expired_count": 16,
+          "missed_winners": 12,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 54,
+          "losses": 49,
+          "win_rate_pct": 52.43,
+          "wilson_ci95_wr": [
+            42.87,
+            61.81
+          ],
+          "sl_hit_rate_pct": 46.6,
+          "profit_factor": 1.221,
+          "pf_label": "FINITE",
+          "net_r": 9.7234,
+          "expectancy_r": 0.0944,
+          "boot_ci95_exp": [
+            -0.1077,
+            0.3035
+          ],
+          "max_dd_r": 8.2886,
+          "max_consec_losses": 6,
+          "total_cost_usd": 69.01,
+          "total_cost_r": 6.7255,
+          "signals_per_day": 1.31,
+          "filled_per_day": 1.13,
+          "active_days": 91,
+          "avg_risk_usd": 11.85
+        },
+        "FROZEN_UNSEEN": {
+          "raw_signals": 13,
+          "filled_trades": 12,
+          "fill_rate_pct": 92.31,
+          "expired_count": 1,
+          "missed_winners": 1,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 9,
+          "losses": 3,
+          "win_rate_pct": 75.0,
+          "wilson_ci95_wr": [
+            46.77,
+            91.11
+          ],
+          "sl_hit_rate_pct": 25.0,
+          "profit_factor": 2.613,
+          "pf_label": "FINITE",
+          "net_r": 5.0429,
+          "expectancy_r": 0.4202,
+          "boot_ci95_exp": [
+            -0.1055,
+            0.9671
+          ],
+          "max_dd_r": 1.0499,
+          "max_consec_losses": 1,
+          "total_cost_usd": 8.04,
+          "total_cost_r": 0.586,
+          "signals_per_day": 0.93,
+          "filled_per_day": 0.86,
+          "active_days": 14,
+          "avg_risk_usd": 14.59
+        },
+        "POOLED_OOS": {
+          "raw_signals": 304,
+          "filled_trades": 274,
+          "fill_rate_pct": 90.13,
+          "expired_count": 30,
+          "missed_winners": 21,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 139,
+          "losses": 135,
+          "win_rate_pct": 50.73,
+          "wilson_ci95_wr": [
+            44.84,
+            56.6
+          ],
+          "sl_hit_rate_pct": 47.08,
+          "profit_factor": 1.183,
+          "pf_label": "FINITE",
+          "net_r": 20.9837,
+          "expectancy_r": 0.0766,
+          "boot_ci95_exp": [
+            -0.042,
+            0.1998
+          ],
+          "max_dd_r": 14.4312,
+          "max_consec_losses": 6,
+          "total_cost_usd": 183.58,
+          "total_cost_r": 14.8347,
+          "signals_per_day": 1.19,
+          "filled_per_day": 1.07,
+          "active_days": 255,
+          "avg_risk_usd": 14.85
+        },
+        "PROSPECTIVE_BIQUOTE": {
+          "raw_signals": 3,
+          "filled_trades": 3,
+          "fill_rate_pct": 100.0,
+          "expired_count": 0,
+          "missed_winners": 0,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 2,
+          "losses": 1,
+          "win_rate_pct": 66.67,
+          "wilson_ci95_wr": [
+            20.77,
+            93.85
+          ],
+          "sl_hit_rate_pct": 33.33,
+          "profit_factor": 2.884,
+          "pf_label": "FINITE",
+          "net_r": 1.9618,
+          "expectancy_r": 0.6539,
+          "boot_ci95_exp": null,
+          "max_dd_r": 1.0414,
+          "max_consec_losses": 1,
+          "total_cost_usd": 2.01,
+          "total_cost_r": 0.1182,
+          "signals_per_day": 1.5,
+          "filled_per_day": 1.5,
+          "active_days": 2,
+          "avg_risk_usd": 17.05
+        },
+        "MONTE_CARLO_POOLED_OOS": {
+          "paths": 1000,
+          "dd_50_r": 12.23,
+          "dd_95_r": 23.92,
+          "dd_99_r": 30.65,
+          "prob_neg_end_pct": 11.4
+        },
+        "SESSION_BREAKDOWN_OOS": {
+          "LONDON": {
+            "n": 128,
+            "wr_pct": 46.88,
+            "pf": 0.938,
+            "net_r": -3.8088,
+            "dd_r": 12.5489
+          },
+          "NY_LATE": {
+            "n": 9,
+            "wr_pct": 22.22,
+            "pf": 0.31,
+            "net_r": -4.4187,
+            "dd_r": 6.4
+          },
+          "OVERLAP": {
+            "n": 137,
+            "wr_pct": 56.2,
+            "pf": 1.619,
+            "net_r": 29.2112,
+            "dd_r": 5.5009
+          }
+        },
+        "REGIME_BREAKDOWN_OOS": {
+          "CHOP": {
+            "n": 55,
+            "wr_pct": 56.36,
+            "pf": 1.391,
+            "net_r": 8.3506,
+            "dd_r": 4.1782
+          },
+          "RANGE": {
+            "n": 92,
+            "wr_pct": 43.48,
+            "pf": 0.816,
+            "net_r": -7.9474,
+            "dd_r": 11.8405
+          },
+          "TREND": {
+            "n": 127,
+            "wr_pct": 53.54,
+            "pf": 1.41,
+            "net_r": 20.5805,
+            "dd_r": 11.9999
+          }
+        }
+      },
+      "qualified": false
+    },
+    "F06_BREAKOUT_RETEST": {
+      "splits": {
+        "IS_TRAIN": {
+          "raw_signals": 77,
+          "filled_trades": 69,
+          "fill_rate_pct": 89.61,
+          "expired_count": 8,
+          "missed_winners": 5,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 30,
+          "losses": 39,
+          "win_rate_pct": 43.48,
+          "wilson_ci95_wr": [
+            32.43,
+            55.21
+          ],
+          "sl_hit_rate_pct": 56.52,
+          "profit_factor": 0.604,
+          "pf_label": "FINITE",
+          "net_r": -16.7176,
+          "expectancy_r": -0.2423,
+          "boot_ci95_exp": [
+            -0.479,
+            0.013
+          ],
+          "max_dd_r": 23.5701,
+          "max_consec_losses": 5,
+          "total_cost_usd": 46.23,
+          "total_cost_r": 8.1114,
+          "signals_per_day": 0.32,
+          "filled_per_day": 0.29,
+          "active_days": 241,
+          "avg_risk_usd": 8.1
+        },
+        "OOS_WALK_1": {
+          "raw_signals": 51,
+          "filled_trades": 47,
+          "fill_rate_pct": 92.16,
+          "expired_count": 4,
+          "missed_winners": 3,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 29,
+          "losses": 18,
+          "win_rate_pct": 61.7,
+          "wilson_ci95_wr": [
+            47.43,
+            74.21
+          ],
+          "sl_hit_rate_pct": 38.3,
+          "profit_factor": 1.54,
+          "pf_label": "FINITE",
+          "net_r": 9.2055,
+          "expectancy_r": 0.1959,
+          "boot_ci95_exp": [
+            -0.0924,
+            0.4814
+          ],
+          "max_dd_r": 3.5748,
+          "max_consec_losses": 3,
+          "total_cost_usd": 31.49,
+          "total_cost_r": 2.8752,
+          "signals_per_day": 0.34,
+          "filled_per_day": 0.31,
+          "active_days": 150,
+          "avg_risk_usd": 13.13
+        },
+        "OOS_WALK_2": {
+          "raw_signals": 35,
+          "filled_trades": 32,
+          "fill_rate_pct": 91.43,
+          "expired_count": 3,
+          "missed_winners": 2,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 14,
+          "losses": 18,
+          "win_rate_pct": 43.75,
+          "wilson_ci95_wr": [
+            28.17,
+            60.67
+          ],
+          "sl_hit_rate_pct": 56.25,
+          "profit_factor": 0.723,
+          "pf_label": "FINITE",
+          "net_r": -4.8113,
+          "expectancy_r": -0.1504,
+          "boot_ci95_exp": [
+            -0.5201,
+            0.2216
+          ],
+          "max_dd_r": 10.4549,
+          "max_consec_losses": 7,
+          "total_cost_usd": 21.44,
+          "total_cost_r": 2.6475,
+          "signals_per_day": 0.38,
+          "filled_per_day": 0.35,
+          "active_days": 91,
+          "avg_risk_usd": 8.65
+        },
+        "FROZEN_UNSEEN": {
+          "raw_signals": 4,
+          "filled_trades": 3,
+          "fill_rate_pct": 75.0,
+          "expired_count": 1,
+          "missed_winners": 1,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 2,
+          "losses": 1,
+          "win_rate_pct": 66.67,
+          "wilson_ci95_wr": [
+            20.77,
+            93.85
+          ],
+          "sl_hit_rate_pct": 33.33,
+          "profit_factor": 2.662,
+          "pf_label": "FINITE",
+          "net_r": 1.8439,
+          "expectancy_r": 0.6146,
+          "boot_ci95_exp": null,
+          "max_dd_r": 1.1093,
+          "max_consec_losses": 1,
+          "total_cost_usd": 2.01,
+          "total_cost_r": 0.2361,
+          "signals_per_day": 0.29,
+          "filled_per_day": 0.21,
+          "active_days": 14,
+          "avg_risk_usd": 9.18
+        },
+        "POOLED_OOS": {
+          "raw_signals": 90,
+          "filled_trades": 82,
+          "fill_rate_pct": 91.11,
+          "expired_count": 8,
+          "missed_winners": 6,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 45,
+          "losses": 37,
+          "win_rate_pct": 54.88,
+          "wilson_ci95_wr": [
+            44.13,
+            65.19
+          ],
+          "sl_hit_rate_pct": 45.12,
+          "profit_factor": 1.176,
+          "pf_label": "FINITE",
+          "net_r": 6.2381,
+          "expectancy_r": 0.0761,
+          "boot_ci95_exp": [
+            -0.1399,
+            0.3002
+          ],
+          "max_dd_r": 10.4549,
+          "max_consec_losses": 7,
+          "total_cost_usd": 54.94,
+          "total_cost_r": 5.7588,
+          "signals_per_day": 0.35,
+          "filled_per_day": 0.32,
+          "active_days": 255,
+          "avg_risk_usd": 11.24
+        },
+        "PROSPECTIVE_BIQUOTE": {
+          "raw_signals": 2,
+          "filled_trades": 2,
+          "fill_rate_pct": 100.0,
+          "expired_count": 0,
+          "missed_winners": 0,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 2,
+          "losses": 0,
+          "win_rate_pct": 100.0,
+          "wilson_ci95_wr": [
+            34.24,
+            100.0
+          ],
+          "sl_hit_rate_pct": 0.0,
+          "profit_factor": null,
+          "pf_label": "INFINITE_ZERO_LOSSES",
+          "net_r": 2.9864,
+          "expectancy_r": 1.4932,
+          "boot_ci95_exp": null,
+          "max_dd_r": 0.0,
+          "max_consec_losses": 0,
+          "total_cost_usd": 1.34,
+          "total_cost_r": 0.0937,
+          "signals_per_day": 1.0,
+          "filled_per_day": 1.0,
+          "active_days": 2,
+          "avg_risk_usd": 14.44
+        },
+        "MONTE_CARLO_POOLED_OOS": {
+          "paths": 1000,
+          "dd_50_r": 7.56,
+          "dd_95_r": 15.73,
+          "dd_99_r": 21.4,
+          "prob_neg_end_pct": 26.7
+        },
+        "SESSION_BREAKDOWN_OOS": {
+          "LONDON": {
+            "n": 44,
+            "wr_pct": 54.55,
+            "pf": 0.991,
+            "net_r": -0.1873,
+            "dd_r": 7.8767
+          },
+          "NY_LATE": {
+            "n": 2,
+            "wr_pct": 100.0,
+            "pf": null,
+            "net_r": 1.0241,
+            "dd_r": 0.0
+          },
+          "OVERLAP": {
+            "n": 36,
+            "wr_pct": 52.78,
+            "pf": 1.362,
+            "net_r": 5.4013,
+            "dd_r": 4.255
+          }
+        },
+        "REGIME_BREAKDOWN_OOS": {
+          "CHOP": {
+            "n": 16,
+            "wr_pct": 62.5,
+            "pf": 2.7,
+            "net_r": 7.4524,
+            "dd_r": 2.2009
+          },
+          "RANGE": {
+            "n": 28,
+            "wr_pct": 46.43,
+            "pf": 0.863,
+            "net_r": -1.9175,
+            "dd_r": 4.4518
+          },
+          "TREND": {
+            "n": 38,
+            "wr_pct": 57.89,
+            "pf": 1.041,
+            "net_r": 0.7032,
+            "dd_r": 7.3148
+          }
+        }
+      },
+      "qualified": false
+    },
+    "F02_SMC_ICT_BOS_CHOCH": {
+      "splits": {
+        "IS_TRAIN": {
+          "raw_signals": 72,
+          "filled_trades": 63,
+          "fill_rate_pct": 87.5,
+          "expired_count": 9,
+          "missed_winners": 6,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 29,
+          "losses": 34,
+          "win_rate_pct": 46.03,
+          "wilson_ci95_wr": [
+            34.31,
+            58.21
+          ],
+          "sl_hit_rate_pct": 53.97,
+          "profit_factor": 0.691,
+          "pf_label": "FINITE",
+          "net_r": -10.3754,
+          "expectancy_r": -0.1647,
+          "boot_ci95_exp": [
+            -0.3884,
+            0.0724
+          ],
+          "max_dd_r": 15.9654,
+          "max_consec_losses": 8,
+          "total_cost_usd": 42.21,
+          "total_cost_r": 4.3183,
+          "signals_per_day": 0.3,
+          "filled_per_day": 0.26,
+          "active_days": 241,
+          "avg_risk_usd": 12.69
+        },
+        "OOS_WALK_1": {
+          "raw_signals": 54,
+          "filled_trades": 49,
+          "fill_rate_pct": 90.74,
+          "expired_count": 5,
+          "missed_winners": 2,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 21,
+          "losses": 28,
+          "win_rate_pct": 42.86,
+          "wilson_ci95_wr": [
+            30.02,
+            56.73
+          ],
+          "sl_hit_rate_pct": 55.1,
+          "profit_factor": 0.868,
+          "pf_label": "FINITE",
+          "net_r": -3.5047,
+          "expectancy_r": -0.0715,
+          "boot_ci95_exp": [
+            -0.3692,
+            0.2526
+          ],
+          "max_dd_r": 8.0387,
+          "max_consec_losses": 5,
+          "total_cost_usd": 32.83,
+          "total_cost_r": 2.2215,
+          "signals_per_day": 0.36,
+          "filled_per_day": 0.33,
+          "active_days": 150,
+          "avg_risk_usd": 16.78
+        },
+        "OOS_WALK_2": {
+          "raw_signals": 33,
+          "filled_trades": 24,
+          "fill_rate_pct": 72.73,
+          "expired_count": 9,
+          "missed_winners": 6,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 13,
+          "losses": 11,
+          "win_rate_pct": 54.17,
+          "wilson_ci95_wr": [
+            35.07,
+            72.11
+          ],
+          "sl_hit_rate_pct": 45.83,
+          "profit_factor": 1.041,
+          "pf_label": "FINITE",
+          "net_r": 0.3903,
+          "expectancy_r": 0.0163,
+          "boot_ci95_exp": [
+            -0.3445,
+            0.377
+          ],
+          "max_dd_r": 5.9428,
+          "max_consec_losses": 6,
+          "total_cost_usd": 16.08,
+          "total_cost_r": 1.2708,
+          "signals_per_day": 0.36,
+          "filled_per_day": 0.26,
+          "active_days": 91,
+          "avg_risk_usd": 13.4
+        },
+        "FROZEN_UNSEEN": {
+          "raw_signals": 5,
+          "filled_trades": 4,
+          "fill_rate_pct": 80.0,
+          "expired_count": 1,
+          "missed_winners": 1,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 3,
+          "losses": 1,
+          "win_rate_pct": 75.0,
+          "wilson_ci95_wr": [
+            30.06,
+            95.44
+          ],
+          "sl_hit_rate_pct": 0.0,
+          "profit_factor": 11.337,
+          "pf_label": "FINITE",
+          "net_r": 4.077,
+          "expectancy_r": 1.0192,
+          "boot_ci95_exp": null,
+          "max_dd_r": 0.3944,
+          "max_consec_losses": 1,
+          "total_cost_usd": 2.68,
+          "total_cost_r": 0.1773,
+          "signals_per_day": 0.36,
+          "filled_per_day": 0.29,
+          "active_days": 14,
+          "avg_risk_usd": 16.79
+        },
+        "POOLED_OOS": {
+          "raw_signals": 92,
+          "filled_trades": 77,
+          "fill_rate_pct": 83.7,
+          "expired_count": 15,
+          "missed_winners": 9,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 37,
+          "losses": 40,
+          "win_rate_pct": 48.05,
+          "wilson_ci95_wr": [
+            37.25,
+            59.04
+          ],
+          "sl_hit_rate_pct": 49.35,
+          "profit_factor": 1.026,
+          "pf_label": "FINITE",
+          "net_r": 0.9626,
+          "expectancy_r": 0.0125,
+          "boot_ci95_exp": [
+            -0.225,
+            0.2428
+          ],
+          "max_dd_r": 9.9803,
+          "max_consec_losses": 6,
+          "total_cost_usd": 51.59,
+          "total_cost_r": 3.6696,
+          "signals_per_day": 0.36,
+          "filled_per_day": 0.3,
+          "active_days": 255,
+          "avg_risk_usd": 15.73
+        },
+        "PROSPECTIVE_BIQUOTE": {
+          "raw_signals": 1,
+          "filled_trades": 1,
+          "fill_rate_pct": 100.0,
+          "expired_count": 0,
+          "missed_winners": 0,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 1,
+          "losses": 0,
+          "win_rate_pct": 100.0,
+          "wilson_ci95_wr": [
+            20.65,
+            100.0
+          ],
+          "sl_hit_rate_pct": 0.0,
+          "profit_factor": null,
+          "pf_label": "INFINITE_ZERO_LOSSES",
+          "net_r": 1.5138,
+          "expectancy_r": 1.5138,
+          "boot_ci95_exp": null,
+          "max_dd_r": 0.0,
+          "max_consec_losses": 0,
+          "total_cost_usd": 0.67,
+          "total_cost_r": 0.0262,
+          "signals_per_day": 0.5,
+          "filled_per_day": 0.5,
+          "active_days": 2,
+          "avg_risk_usd": 25.54
+        },
+        "MONTE_CARLO_POOLED_OOS": {
+          "paths": 1000,
+          "dd_50_r": 9.17,
+          "dd_95_r": 18.82,
+          "dd_99_r": 22.97,
+          "prob_neg_end_pct": 44.6
+        },
+        "SESSION_BREAKDOWN_OOS": {
+          "LONDON": {
+            "n": 24,
+            "wr_pct": 41.67,
+            "pf": 0.697,
+            "net_r": -3.8572,
+            "dd_r": 6.4836
+          },
+          "NY_LATE": {
+            "n": 1,
+            "wr_pct": 0.0,
+            "pf": 0.0,
+            "net_r": -1.0214,
+            "dd_r": 1.0214
+          },
+          "OVERLAP": {
+            "n": 52,
+            "wr_pct": 51.92,
+            "pf": 1.258,
+            "net_r": 5.8412,
+            "dd_r": 4.7514
+          }
+        },
+        "REGIME_BREAKDOWN_OOS": {
+          "CHOP": {
+            "n": 21,
+            "wr_pct": 57.14,
+            "pf": 1.623,
+            "net_r": 5.9203,
+            "dd_r": 3.1199
+          },
+          "RANGE": {
+            "n": 22,
+            "wr_pct": 59.09,
+            "pf": 0.913,
+            "net_r": -0.7159,
+            "dd_r": 4.6385
+          },
+          "TREND": {
+            "n": 34,
+            "wr_pct": 35.29,
+            "pf": 0.772,
+            "net_r": -4.2418,
+            "dd_r": 9.6675
+          }
+        }
+      },
+      "qualified": false
+    },
+    "F07_LONDON_NY_SESSION": {
+      "splits": {
+        "IS_TRAIN": {
+          "raw_signals": 423,
+          "filled_trades": 370,
+          "fill_rate_pct": 87.47,
+          "expired_count": 53,
+          "missed_winners": 38,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 165,
+          "losses": 205,
+          "win_rate_pct": 44.59,
+          "wilson_ci95_wr": [
+            39.61,
+            49.69
+          ],
+          "sl_hit_rate_pct": 54.86,
+          "profit_factor": 0.73,
+          "pf_label": "FINITE",
+          "net_r": -55.6195,
+          "expectancy_r": -0.1503,
+          "boot_ci95_exp": [
+            -0.258,
+            -0.0419
+          ],
+          "max_dd_r": 80.1117,
+          "max_consec_losses": 11,
+          "total_cost_usd": 247.9,
+          "total_cost_r": 39.0478,
+          "signals_per_day": 1.76,
+          "filled_per_day": 1.54,
+          "active_days": 241,
+          "avg_risk_usd": 8.59
+        },
+        "OOS_WALK_1": {
+          "raw_signals": 263,
+          "filled_trades": 217,
+          "fill_rate_pct": 82.51,
+          "expired_count": 46,
+          "missed_winners": 37,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 107,
+          "losses": 110,
+          "win_rate_pct": 49.31,
+          "wilson_ci95_wr": [
+            42.73,
+            55.91
+          ],
+          "sl_hit_rate_pct": 50.23,
+          "profit_factor": 1.047,
+          "pf_label": "FINITE",
+          "net_r": 4.963,
+          "expectancy_r": 0.0229,
+          "boot_ci95_exp": [
+            -0.1115,
+            0.1685
+          ],
+          "max_dd_r": 14.5059,
+          "max_consec_losses": 6,
+          "total_cost_usd": 145.39,
+          "total_cost_r": 14.1536,
+          "signals_per_day": 1.75,
+          "filled_per_day": 1.45,
+          "active_days": 150,
+          "avg_risk_usd": 12.01
+        },
+        "OOS_WALK_2": {
+          "raw_signals": 161,
+          "filled_trades": 134,
+          "fill_rate_pct": 83.23,
+          "expired_count": 27,
+          "missed_winners": 23,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 72,
+          "losses": 62,
+          "win_rate_pct": 53.73,
+          "wilson_ci95_wr": [
+            45.3,
+            61.95
+          ],
+          "sl_hit_rate_pct": 46.27,
+          "profit_factor": 1.12,
+          "pf_label": "FINITE",
+          "net_r": 7.0051,
+          "expectancy_r": 0.0523,
+          "boot_ci95_exp": [
+            -0.1214,
+            0.2231
+          ],
+          "max_dd_r": 8.9399,
+          "max_consec_losses": 4,
+          "total_cost_usd": 89.78,
+          "total_cost_r": 10.2902,
+          "signals_per_day": 1.77,
+          "filled_per_day": 1.47,
+          "active_days": 91,
+          "avg_risk_usd": 9.57
+        },
+        "FROZEN_UNSEEN": {
+          "raw_signals": 28,
+          "filled_trades": 25,
+          "fill_rate_pct": 89.29,
+          "expired_count": 3,
+          "missed_winners": 3,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 14,
+          "losses": 11,
+          "win_rate_pct": 56.0,
+          "wilson_ci95_wr": [
+            37.07,
+            73.33
+          ],
+          "sl_hit_rate_pct": 44.0,
+          "profit_factor": 1.218,
+          "pf_label": "FINITE",
+          "net_r": 2.1047,
+          "expectancy_r": 0.0842,
+          "boot_ci95_exp": [
+            -0.3015,
+            0.455
+          ],
+          "max_dd_r": 5.3354,
+          "max_consec_losses": 6,
+          "total_cost_usd": 16.75,
+          "total_cost_r": 1.7611,
+          "signals_per_day": 2.0,
+          "filled_per_day": 1.79,
+          "active_days": 14,
+          "avg_risk_usd": 10.17
+        },
+        "POOLED_OOS": {
+          "raw_signals": 452,
+          "filled_trades": 376,
+          "fill_rate_pct": 83.19,
+          "expired_count": 76,
+          "missed_winners": 63,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 193,
+          "losses": 183,
+          "win_rate_pct": 51.33,
+          "wilson_ci95_wr": [
+            46.29,
+            56.34
+          ],
+          "sl_hit_rate_pct": 48.4,
+          "profit_factor": 1.081,
+          "pf_label": "FINITE",
+          "net_r": 14.0728,
+          "expectancy_r": 0.0374,
+          "boot_ci95_exp": [
+            -0.0733,
+            0.1511
+          ],
+          "max_dd_r": 14.5059,
+          "max_consec_losses": 6,
+          "total_cost_usd": 251.92,
+          "total_cost_r": 26.2049,
+          "signals_per_day": 1.77,
+          "filled_per_day": 1.47,
+          "active_days": 255,
+          "avg_risk_usd": 11.01
+        },
+        "PROSPECTIVE_BIQUOTE": {
+          "raw_signals": 3,
+          "filled_trades": 2,
+          "fill_rate_pct": 66.67,
+          "expired_count": 1,
+          "missed_winners": 1,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 1,
+          "losses": 1,
+          "win_rate_pct": 50.0,
+          "wilson_ci95_wr": [
+            9.45,
+            90.55
+          ],
+          "sl_hit_rate_pct": 50.0,
+          "profit_factor": 0.491,
+          "pf_label": "FINITE",
+          "net_r": -0.5315,
+          "expectancy_r": -0.2657,
+          "boot_ci95_exp": null,
+          "max_dd_r": 1.045,
+          "max_consec_losses": 1,
+          "total_cost_usd": 1.34,
+          "total_cost_r": 0.0908,
+          "signals_per_day": 1.5,
+          "filled_per_day": 1.0,
+          "active_days": 2,
+          "avg_risk_usd": 14.76
+        },
+        "MONTE_CARLO_POOLED_OOS": {
+          "paths": 1000,
+          "dd_50_r": 17.62,
+          "dd_95_r": 35.94,
+          "dd_99_r": 45.63,
+          "prob_neg_end_pct": 24.7
+        },
+        "SESSION_BREAKDOWN_OOS": {
+          "LONDON": {
+            "n": 48,
+            "wr_pct": 52.08,
+            "pf": 0.983,
+            "net_r": -0.3676,
+            "dd_r": 8.1692
+          },
+          "OVERLAP": {
+            "n": 328,
+            "wr_pct": 51.22,
+            "pf": 1.095,
+            "net_r": 14.4404,
+            "dd_r": 19.4751
+          }
+        },
+        "REGIME_BREAKDOWN_OOS": {
+          "CHOP": {
+            "n": 117,
+            "wr_pct": 51.28,
+            "pf": 1.154,
+            "net_r": 8.7901,
+            "dd_r": 13.7061
+          },
+          "RANGE": {
+            "n": 17,
+            "wr_pct": 41.18,
+            "pf": 0.812,
+            "net_r": -1.8661,
+            "dd_r": 4.9709
+          },
+          "TREND": {
+            "n": 242,
+            "wr_pct": 52.07,
+            "pf": 1.067,
+            "net_r": 7.1488,
+            "dd_r": 19.9454
+          }
+        }
+      },
+      "qualified": false
+    },
+    "F09_RANGE_REVERSAL": {
+      "splits": {
+        "IS_TRAIN": {
+          "raw_signals": 33,
+          "filled_trades": 30,
+          "fill_rate_pct": 90.91,
+          "expired_count": 3,
+          "missed_winners": 3,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 15,
+          "losses": 15,
+          "win_rate_pct": 50.0,
+          "wilson_ci95_wr": [
+            33.15,
+            66.85
+          ],
+          "sl_hit_rate_pct": 50.0,
+          "profit_factor": 0.96,
+          "pf_label": "FINITE",
+          "net_r": -0.5191,
+          "expectancy_r": -0.0173,
+          "boot_ci95_exp": [
+            -0.3525,
+            0.3157
+          ],
+          "max_dd_r": 5.5234,
+          "max_consec_losses": 5,
+          "total_cost_usd": 20.1,
+          "total_cost_r": 4.1533,
+          "signals_per_day": 0.14,
+          "filled_per_day": 0.12,
+          "active_days": 241,
+          "avg_risk_usd": 5.7
+        },
+        "OOS_WALK_1": {
+          "raw_signals": 13,
+          "filled_trades": 9,
+          "fill_rate_pct": 69.23,
+          "expired_count": 4,
+          "missed_winners": 4,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 6,
+          "losses": 3,
+          "win_rate_pct": 66.67,
+          "wilson_ci95_wr": [
+            35.42,
+            87.94
+          ],
+          "sl_hit_rate_pct": 33.33,
+          "profit_factor": 1.831,
+          "pf_label": "FINITE",
+          "net_r": 2.6832,
+          "expectancy_r": 0.2981,
+          "boot_ci95_exp": null,
+          "max_dd_r": 3.2296,
+          "max_consec_losses": 3,
+          "total_cost_usd": 6.03,
+          "total_cost_r": 0.6305,
+          "signals_per_day": 0.09,
+          "filled_per_day": 0.06,
+          "active_days": 150,
+          "avg_risk_usd": 9.76
+        },
+        "OOS_WALK_2": {
+          "raw_signals": 11,
+          "filled_trades": 8,
+          "fill_rate_pct": 72.73,
+          "expired_count": 3,
+          "missed_winners": 3,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 3,
+          "losses": 5,
+          "win_rate_pct": 37.5,
+          "wilson_ci95_wr": [
+            13.68,
+            69.43
+          ],
+          "sl_hit_rate_pct": 62.5,
+          "profit_factor": 0.676,
+          "pf_label": "FINITE",
+          "net_r": -1.4401,
+          "expectancy_r": -0.18,
+          "boot_ci95_exp": null,
+          "max_dd_r": 3.3833,
+          "max_consec_losses": 4,
+          "total_cost_usd": 5.36,
+          "total_cost_r": 0.7369,
+          "signals_per_day": 0.12,
+          "filled_per_day": 0.09,
+          "active_days": 91,
+          "avg_risk_usd": 7.84
+        },
+        "FROZEN_UNSEEN": {
+          "raw_signals": 1,
+          "filled_trades": 1,
+          "fill_rate_pct": 100.0,
+          "expired_count": 0,
+          "missed_winners": 0,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 0,
+          "losses": 1,
+          "win_rate_pct": 0.0,
+          "wilson_ci95_wr": [
+            0.0,
+            79.35
+          ],
+          "sl_hit_rate_pct": 100.0,
+          "profit_factor": 0.0,
+          "pf_label": "FINITE",
+          "net_r": -1.1667,
+          "expectancy_r": -1.1667,
+          "boot_ci95_exp": null,
+          "max_dd_r": 1.1667,
+          "max_consec_losses": 1,
+          "total_cost_usd": 0.67,
+          "total_cost_r": 0.1667,
+          "signals_per_day": 0.07,
+          "filled_per_day": 0.07,
+          "active_days": 14,
+          "avg_risk_usd": 4.02
+        },
+        "POOLED_OOS": {
+          "raw_signals": 25,
+          "filled_trades": 18,
+          "fill_rate_pct": 72.0,
+          "expired_count": 7,
+          "missed_winners": 7,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 9,
+          "losses": 9,
+          "win_rate_pct": 50.0,
+          "wilson_ci95_wr": [
+            29.03,
+            70.97
+          ],
+          "sl_hit_rate_pct": 50.0,
+          "profit_factor": 1.009,
+          "pf_label": "FINITE",
+          "net_r": 0.0764,
+          "expectancy_r": 0.0042,
+          "boot_ci95_exp": [
+            -0.4975,
+            0.5206
+          ],
+          "max_dd_r": 4.55,
+          "max_consec_losses": 5,
+          "total_cost_usd": 12.06,
+          "total_cost_r": 1.5341,
+          "signals_per_day": 0.1,
+          "filled_per_day": 0.07,
+          "active_days": 255,
+          "avg_risk_usd": 8.59
+        },
+        "PROSPECTIVE_BIQUOTE": {
+          "raw_signals": 0,
+          "filled_trades": 0,
+          "fill_rate_pct": null,
+          "expired_count": 0,
+          "missed_winners": 0,
+          "wrongly_rejected_winners": 0,
+          "prevented_losers": 0,
+          "wins": 0,
+          "losses": 0,
+          "win_rate_pct": null,
+          "wilson_ci95_wr": null,
+          "sl_hit_rate_pct": null,
+          "profit_factor": null,
+          "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+          "net_r": 0.0,
+          "expectancy_r": null,
+          "boot_ci95_exp": null,
+          "max_dd_r": 0.0,
+          "max_consec_losses": 0,
+          "total_cost_usd": 0.0,
+          "total_cost_r": 0.0,
+          "signals_per_day": 0.0,
+          "filled_per_day": 0.0,
+          "active_days": 2,
+          "avg_risk_usd": null
+        },
+        "MONTE_CARLO_POOLED_OOS": {
+          "paths": 1000,
+          "dd_50_r": 4.38,
+          "dd_95_r": 9.0,
+          "dd_99_r": 11.16,
+          "prob_neg_end_pct": 49.3
+        },
+        "SESSION_BREAKDOWN_OOS": {
+          "LONDON": {
+            "n": 8,
+            "wr_pct": 37.5,
+            "pf": 0.45,
+            "net_r": -2.9884,
+            "dd_r": 3.4752
+          },
+          "NY_LATE": {
+            "n": 2,
+            "wr_pct": 50.0,
+            "pf": 0.398,
+            "net_r": -0.702,
+            "dd_r": 1.1667
+          },
+          "OVERLAP": {
+            "n": 8,
+            "wr_pct": 62.5,
+            "pf": 2.686,
+            "net_r": 3.7668,
+            "dd_r": 1.1762
+          }
+        },
+        "REGIME_BREAKDOWN_OOS": {
+          "RANGE": {
+            "n": 18,
+            "wr_pct": 50.0,
+            "pf": 1.009,
+            "net_r": 0.0764,
+            "dd_r": 4.55
+          }
+        }
+      },
+      "qualified": false
+    }
+  },
+  "track_e_selected": "F05_M5_MOMENTUM_SCALP",
+  "track_e_status": "RESEARCH_UNQUALIFIED_NO_NON_S1_PASSED_IS_GATE",
+  "frequency_buckets": {
+    "TIER_0_PRECISION_~0.6D": {
+      "IS_TRAIN": {
+        "raw_signals": 109,
+        "filled_trades": 95,
+        "fill_rate_pct": 87.16,
+        "expired_count": 14,
+        "missed_winners": 6,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 54,
+        "losses": 41,
+        "win_rate_pct": 56.84,
+        "wilson_ci95_wr": [
+          46.81,
+          66.34
+        ],
+        "sl_hit_rate_pct": 38.95,
+        "profit_factor": 1.314,
+        "pf_label": "FINITE",
+        "net_r": 11.5526,
+        "expectancy_r": 0.1216,
+        "boot_ci95_exp": [
+          -0.0629,
+          0.3238
+        ],
+        "max_dd_r": 8.5232,
+        "max_consec_losses": 5,
+        "total_cost_usd": 63.65,
+        "total_cost_r": 4.2049,
+        "signals_per_day": 0.45,
+        "filled_per_day": 0.39,
+        "active_days": 241,
+        "avg_risk_usd": 20.9
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 99,
+        "filled_trades": 84,
+        "fill_rate_pct": 84.85,
+        "expired_count": 15,
+        "missed_winners": 9,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 36,
+        "losses": 48,
+        "win_rate_pct": 42.86,
+        "wilson_ci95_wr": [
+          32.82,
+          53.52
+        ],
+        "sl_hit_rate_pct": 54.76,
+        "profit_factor": 0.776,
+        "pf_label": "FINITE",
+        "net_r": -9.8328,
+        "expectancy_r": -0.1171,
+        "boot_ci95_exp": [
+          -0.3381,
+          0.0978
+        ],
+        "max_dd_r": 15.2023,
+        "max_consec_losses": 5,
+        "total_cost_usd": 56.28,
+        "total_cost_r": 2.9094,
+        "signals_per_day": 0.66,
+        "filled_per_day": 0.56,
+        "active_days": 150,
+        "avg_risk_usd": 22.49
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 67,
+        "filled_trades": 52,
+        "fill_rate_pct": 77.61,
+        "expired_count": 15,
+        "missed_winners": 8,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 34,
+        "losses": 18,
+        "win_rate_pct": 65.38,
+        "wilson_ci95_wr": [
+          51.8,
+          76.85
+        ],
+        "sl_hit_rate_pct": 34.62,
+        "profit_factor": 2.021,
+        "pf_label": "FINITE",
+        "net_r": 16.0887,
+        "expectancy_r": 0.3094,
+        "boot_ci95_exp": [
+          0.0554,
+          0.5617
+        ],
+        "max_dd_r": 3.8397,
+        "max_consec_losses": 4,
+        "total_cost_usd": 34.84,
+        "total_cost_r": 2.3525,
+        "signals_per_day": 0.74,
+        "filled_per_day": 0.57,
+        "active_days": 91,
+        "avg_risk_usd": 16.1
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 6,
+        "filled_trades": 6,
+        "fill_rate_pct": 100.0,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 4,
+        "losses": 2,
+        "win_rate_pct": 66.67,
+        "wilson_ci95_wr": [
+          30.0,
+          90.32
+        ],
+        "sl_hit_rate_pct": 33.33,
+        "profit_factor": 2.882,
+        "pf_label": "FINITE",
+        "net_r": 3.9126,
+        "expectancy_r": 0.6521,
+        "boot_ci95_exp": null,
+        "max_dd_r": 1.0435,
+        "max_consec_losses": 1,
+        "total_cost_usd": 4.02,
+        "total_cost_r": 0.2475,
+        "signals_per_day": 0.43,
+        "filled_per_day": 0.43,
+        "active_days": 14,
+        "avg_risk_usd": 16.5
+      },
+      "POOLED_OOS": {
+        "raw_signals": 172,
+        "filled_trades": 142,
+        "fill_rate_pct": 82.56,
+        "expired_count": 30,
+        "missed_winners": 17,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 74,
+        "losses": 68,
+        "win_rate_pct": 52.11,
+        "wilson_ci95_wr": [
+          43.95,
+          60.16
+        ],
+        "sl_hit_rate_pct": 46.48,
+        "profit_factor": 1.165,
+        "pf_label": "FINITE",
+        "net_r": 10.1685,
+        "expectancy_r": 0.0716,
+        "boot_ci95_exp": [
+          -0.0997,
+          0.2365
+        ],
+        "max_dd_r": 15.2023,
+        "max_consec_losses": 5,
+        "total_cost_usd": 95.14,
+        "total_cost_r": 5.5094,
+        "signals_per_day": 0.67,
+        "filled_per_day": 0.56,
+        "active_days": 255,
+        "avg_risk_usd": 19.9
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 0,
+        "filled_trades": 0,
+        "fill_rate_pct": null,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": null,
+        "wilson_ci95_wr": null,
+        "sl_hit_rate_pct": null,
+        "profit_factor": null,
+        "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+        "net_r": 0.0,
+        "expectancy_r": null,
+        "boot_ci95_exp": null,
+        "max_dd_r": 0.0,
+        "max_consec_losses": 0,
+        "total_cost_usd": 0.0,
+        "total_cost_r": 0.0,
+        "signals_per_day": 0.0,
+        "filled_per_day": 0.0,
+        "active_days": 2,
+        "avg_risk_usd": null
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 9.86,
+        "dd_95_r": 20.27,
+        "dd_99_r": 24.92,
+        "prob_neg_end_pct": 21.9
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 50,
+          "wr_pct": 46.0,
+          "pf": 0.891,
+          "net_r": -2.745,
+          "dd_r": 12.7015
+        },
+        "NY_LATE": {
+          "n": 7,
+          "wr_pct": 42.86,
+          "pf": 0.619,
+          "net_r": -1.5611,
+          "dd_r": 3.0622
+        },
+        "OVERLAP": {
+          "n": 85,
+          "wr_pct": 56.47,
+          "pf": 1.446,
+          "net_r": 14.4746,
+          "dd_r": 6.1512
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 28,
+          "wr_pct": 60.71,
+          "pf": 1.521,
+          "net_r": 5.6988,
+          "dd_r": 4.9077
+        },
+        "RANGE": {
+          "n": 42,
+          "wr_pct": 47.62,
+          "pf": 0.819,
+          "net_r": -3.5708,
+          "dd_r": 10.8762
+        },
+        "TREND": {
+          "n": 72,
+          "wr_pct": 51.39,
+          "pf": 1.26,
+          "net_r": 8.0405,
+          "dd_r": 6.7672
+        }
+      }
+    },
+    "TIER_1_1_TO_3_PER_DAY": {
+      "IS_TRAIN": {
+        "raw_signals": 318,
+        "filled_trades": 268,
+        "fill_rate_pct": 84.28,
+        "expired_count": 50,
+        "missed_winners": 23,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 132,
+        "losses": 136,
+        "win_rate_pct": 49.25,
+        "wilson_ci95_wr": [
+          43.32,
+          55.21
+        ],
+        "sl_hit_rate_pct": 45.15,
+        "profit_factor": 0.984,
+        "pf_label": "FINITE",
+        "net_r": -1.981,
+        "expectancy_r": -0.0074,
+        "boot_ci95_exp": [
+          -0.1292,
+          0.1127
+        ],
+        "max_dd_r": 23.8321,
+        "max_consec_losses": 8,
+        "total_cost_usd": 179.56,
+        "total_cost_r": 15.2281,
+        "signals_per_day": 1.32,
+        "filled_per_day": 1.11,
+        "active_days": 241,
+        "avg_risk_usd": 16.45
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 240,
+        "filled_trades": 201,
+        "fill_rate_pct": 83.75,
+        "expired_count": 39,
+        "missed_winners": 23,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 95,
+        "losses": 106,
+        "win_rate_pct": 47.26,
+        "wilson_ci95_wr": [
+          40.48,
+          54.15
+        ],
+        "sl_hit_rate_pct": 48.76,
+        "profit_factor": 0.949,
+        "pf_label": "FINITE",
+        "net_r": -4.8511,
+        "expectancy_r": -0.0241,
+        "boot_ci95_exp": [
+          -0.1624,
+          0.1165
+        ],
+        "max_dd_r": 15.7432,
+        "max_consec_losses": 6,
+        "total_cost_usd": 134.67,
+        "total_cost_r": 7.4278,
+        "signals_per_day": 1.6,
+        "filled_per_day": 1.34,
+        "active_days": 150,
+        "avg_risk_usd": 22.13
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 163,
+        "filled_trades": 139,
+        "fill_rate_pct": 85.28,
+        "expired_count": 24,
+        "missed_winners": 10,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 72,
+        "losses": 67,
+        "win_rate_pct": 51.8,
+        "wilson_ci95_wr": [
+          43.56,
+          59.94
+        ],
+        "sl_hit_rate_pct": 44.6,
+        "profit_factor": 1.107,
+        "pf_label": "FINITE",
+        "net_r": 6.529,
+        "expectancy_r": 0.047,
+        "boot_ci95_exp": [
+          -0.1302,
+          0.2032
+        ],
+        "max_dd_r": 11.081,
+        "max_consec_losses": 6,
+        "total_cost_usd": 93.13,
+        "total_cost_r": 6.424,
+        "signals_per_day": 1.79,
+        "filled_per_day": 1.53,
+        "active_days": 91,
+        "avg_risk_usd": 16.48
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 25,
+        "filled_trades": 21,
+        "fill_rate_pct": 84.0,
+        "expired_count": 4,
+        "missed_winners": 2,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 14,
+        "losses": 7,
+        "win_rate_pct": 66.67,
+        "wilson_ci95_wr": [
+          45.37,
+          82.81
+        ],
+        "sl_hit_rate_pct": 28.57,
+        "profit_factor": 2.535,
+        "pf_label": "FINITE",
+        "net_r": 9.5245,
+        "expectancy_r": 0.4535,
+        "boot_ci95_exp": [
+          -0.0035,
+          0.8872
+        ],
+        "max_dd_r": 2.0715,
+        "max_consec_losses": 2,
+        "total_cost_usd": 14.07,
+        "total_cost_r": 0.8086,
+        "signals_per_day": 1.79,
+        "filled_per_day": 1.5,
+        "active_days": 14,
+        "avg_risk_usd": 18.85
+      },
+      "POOLED_OOS": {
+        "raw_signals": 428,
+        "filled_trades": 361,
+        "fill_rate_pct": 84.35,
+        "expired_count": 67,
+        "missed_winners": 35,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 181,
+        "losses": 180,
+        "win_rate_pct": 50.14,
+        "wilson_ci95_wr": [
+          45.01,
+          55.27
+        ],
+        "sl_hit_rate_pct": 45.98,
+        "profit_factor": 1.069,
+        "pf_label": "FINITE",
+        "net_r": 11.2024,
+        "expectancy_r": 0.031,
+        "boot_ci95_exp": [
+          -0.0744,
+          0.1336
+        ],
+        "max_dd_r": 16.3993,
+        "max_consec_losses": 6,
+        "total_cost_usd": 241.87,
+        "total_cost_r": 14.6604,
+        "signals_per_day": 1.68,
+        "filled_per_day": 1.42,
+        "active_days": 255,
+        "avg_risk_usd": 19.77
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 2,
+        "filled_trades": 2,
+        "fill_rate_pct": 100.0,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 2,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "wilson_ci95_wr": [
+          34.24,
+          100.0
+        ],
+        "sl_hit_rate_pct": 0.0,
+        "profit_factor": null,
+        "pf_label": "INFINITE_ZERO_LOSSES",
+        "net_r": 2.0425,
+        "expectancy_r": 1.0212,
+        "boot_ci95_exp": null,
+        "max_dd_r": 0.0,
+        "max_consec_losses": 0,
+        "total_cost_usd": 1.34,
+        "total_cost_r": 0.0533,
+        "signals_per_day": 1.0,
+        "filled_per_day": 1.0,
+        "active_days": 2,
+        "avg_risk_usd": 25.31
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 17.83,
+        "dd_95_r": 35.85,
+        "dd_99_r": 49.3,
+        "prob_neg_end_pct": 30.2
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 153,
+          "wr_pct": 47.71,
+          "pf": 0.938,
+          "net_r": -4.5671,
+          "dd_r": 15.9118
+        },
+        "NY_LATE": {
+          "n": 11,
+          "wr_pct": 36.36,
+          "pf": 0.652,
+          "net_r": -2.1565,
+          "dd_r": 4.8474
+        },
+        "OVERLAP": {
+          "n": 197,
+          "wr_pct": 52.79,
+          "pf": 1.218,
+          "net_r": 17.926,
+          "dd_r": 14.8342
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 77,
+          "wr_pct": 57.14,
+          "pf": 1.453,
+          "net_r": 13.3058,
+          "dd_r": 9.0672
+        },
+        "RANGE": {
+          "n": 105,
+          "wr_pct": 44.76,
+          "pf": 0.751,
+          "net_r": -13.8343,
+          "dd_r": 27.4939
+        },
+        "TREND": {
+          "n": 179,
+          "wr_pct": 50.28,
+          "pf": 1.152,
+          "net_r": 11.7309,
+          "dd_r": 10.9485
+        }
+      }
+    },
+    "TIER_2_3_TO_5_PER_DAY": {
+      "IS_TRAIN": {
+        "raw_signals": 570,
+        "filled_trades": 498,
+        "fill_rate_pct": 87.37,
+        "expired_count": 72,
+        "missed_winners": 35,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 248,
+        "losses": 250,
+        "win_rate_pct": 49.8,
+        "wilson_ci95_wr": [
+          45.43,
+          54.18
+        ],
+        "sl_hit_rate_pct": 45.58,
+        "profit_factor": 0.997,
+        "pf_label": "FINITE",
+        "net_r": -0.7602,
+        "expectancy_r": -0.0015,
+        "boot_ci95_exp": [
+          -0.0865,
+          0.0812
+        ],
+        "max_dd_r": 27.2325,
+        "max_consec_losses": 11,
+        "total_cost_usd": 333.66,
+        "total_cost_r": 30.3231,
+        "signals_per_day": 2.37,
+        "filled_per_day": 2.07,
+        "active_days": 241,
+        "avg_risk_usd": 15.84
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 423,
+        "filled_trades": 370,
+        "fill_rate_pct": 87.47,
+        "expired_count": 53,
+        "missed_winners": 31,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 182,
+        "losses": 188,
+        "win_rate_pct": 49.19,
+        "wilson_ci95_wr": [
+          44.13,
+          54.27
+        ],
+        "sl_hit_rate_pct": 47.57,
+        "profit_factor": 1.037,
+        "pf_label": "FINITE",
+        "net_r": 6.3632,
+        "expectancy_r": 0.0172,
+        "boot_ci95_exp": [
+          -0.0914,
+          0.1155
+        ],
+        "max_dd_r": 14.2697,
+        "max_consec_losses": 10,
+        "total_cost_usd": 247.9,
+        "total_cost_r": 14.1325,
+        "signals_per_day": 2.82,
+        "filled_per_day": 2.47,
+        "active_days": 150,
+        "avg_risk_usd": 21.18
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 291,
+        "filled_trades": 242,
+        "fill_rate_pct": 83.16,
+        "expired_count": 49,
+        "missed_winners": 25,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 119,
+        "losses": 123,
+        "win_rate_pct": 49.17,
+        "wilson_ci95_wr": [
+          42.94,
+          55.44
+        ],
+        "sl_hit_rate_pct": 46.69,
+        "profit_factor": 1.011,
+        "pf_label": "FINITE",
+        "net_r": 1.2196,
+        "expectancy_r": 0.005,
+        "boot_ci95_exp": [
+          -0.119,
+          0.1346
+        ],
+        "max_dd_r": 20.5568,
+        "max_consec_losses": 11,
+        "total_cost_usd": 162.14,
+        "total_cost_r": 11.5992,
+        "signals_per_day": 3.2,
+        "filled_per_day": 2.66,
+        "active_days": 91,
+        "avg_risk_usd": 15.75
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 42,
+        "filled_trades": 35,
+        "fill_rate_pct": 83.33,
+        "expired_count": 7,
+        "missed_winners": 4,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 21,
+        "losses": 14,
+        "win_rate_pct": 60.0,
+        "wilson_ci95_wr": [
+          43.57,
+          74.45
+        ],
+        "sl_hit_rate_pct": 34.29,
+        "profit_factor": 1.879,
+        "pf_label": "FINITE",
+        "net_r": 10.4346,
+        "expectancy_r": 0.2981,
+        "boot_ci95_exp": [
+          -0.0257,
+          0.6429
+        ],
+        "max_dd_r": 3.529,
+        "max_consec_losses": 5,
+        "total_cost_usd": 23.45,
+        "total_cost_r": 1.3872,
+        "signals_per_day": 3.0,
+        "filled_per_day": 2.5,
+        "active_days": 14,
+        "avg_risk_usd": 18.99
+      },
+      "POOLED_OOS": {
+        "raw_signals": 756,
+        "filled_trades": 647,
+        "fill_rate_pct": 85.58,
+        "expired_count": 109,
+        "missed_winners": 60,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 322,
+        "losses": 325,
+        "win_rate_pct": 49.77,
+        "wilson_ci95_wr": [
+          45.93,
+          53.61
+        ],
+        "sl_hit_rate_pct": 46.52,
+        "profit_factor": 1.061,
+        "pf_label": "FINITE",
+        "net_r": 18.0174,
+        "expectancy_r": 0.0278,
+        "boot_ci95_exp": [
+          -0.0523,
+          0.104
+        ],
+        "max_dd_r": 20.5568,
+        "max_consec_losses": 11,
+        "total_cost_usd": 433.49,
+        "total_cost_r": 27.1189,
+        "signals_per_day": 2.96,
+        "filled_per_day": 2.54,
+        "active_days": 255,
+        "avg_risk_usd": 19.03
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 5,
+        "filled_trades": 5,
+        "fill_rate_pct": 100.0,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 4,
+        "losses": 1,
+        "win_rate_pct": 80.0,
+        "wilson_ci95_wr": [
+          37.55,
+          96.38
+        ],
+        "sl_hit_rate_pct": 20.0,
+        "profit_factor": 3.862,
+        "pf_label": "FINITE",
+        "net_r": 2.9672,
+        "expectancy_r": 0.5934,
+        "boot_ci95_exp": null,
+        "max_dd_r": 1.0366,
+        "max_consec_losses": 1,
+        "total_cost_usd": 3.35,
+        "total_cost_r": 0.145,
+        "signals_per_day": 2.5,
+        "filled_per_day": 2.5,
+        "active_days": 2,
+        "avg_risk_usd": 23.58
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 23.23,
+        "dd_95_r": 44.87,
+        "dd_99_r": 56.48,
+        "prob_neg_end_pct": 25.0
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 270,
+          "wr_pct": 47.04,
+          "pf": 0.917,
+          "net_r": -10.86,
+          "dd_r": 21.7133
+        },
+        "NY_LATE": {
+          "n": 17,
+          "wr_pct": 58.82,
+          "pf": 1.631,
+          "net_r": 3.9094,
+          "dd_r": 2.5366
+        },
+        "OVERLAP": {
+          "n": 360,
+          "wr_pct": 51.39,
+          "pf": 1.16,
+          "net_r": 24.968,
+          "dd_r": 19.257
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 146,
+          "wr_pct": 54.11,
+          "pf": 1.266,
+          "net_r": 16.2955,
+          "dd_r": 10.7777
+        },
+        "RANGE": {
+          "n": 182,
+          "wr_pct": 45.05,
+          "pf": 0.766,
+          "net_r": -22.5698,
+          "dd_r": 36.8119
+        },
+        "TREND": {
+          "n": 319,
+          "wr_pct": 50.47,
+          "pf": 1.179,
+          "net_r": 24.2917,
+          "dd_r": 19.3617
+        }
+      }
+    },
+    "TIER_3_5_TO_8_PER_DAY": {
+      "IS_TRAIN": {
+        "raw_signals": 831,
+        "filled_trades": 737,
+        "fill_rate_pct": 88.69,
+        "expired_count": 94,
+        "missed_winners": 49,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 373,
+        "losses": 364,
+        "win_rate_pct": 50.61,
+        "wilson_ci95_wr": [
+          47.01,
+          54.21
+        ],
+        "sl_hit_rate_pct": 45.59,
+        "profit_factor": 0.989,
+        "pf_label": "FINITE",
+        "net_r": -3.6553,
+        "expectancy_r": -0.005,
+        "boot_ci95_exp": [
+          -0.0741,
+          0.0637
+        ],
+        "max_dd_r": 29.8704,
+        "max_consec_losses": 12,
+        "total_cost_usd": 493.79,
+        "total_cost_r": 48.4332,
+        "signals_per_day": 3.45,
+        "filled_per_day": 3.06,
+        "active_days": 241,
+        "avg_risk_usd": 14.65
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 585,
+        "filled_trades": 525,
+        "fill_rate_pct": 89.74,
+        "expired_count": 60,
+        "missed_winners": 37,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 256,
+        "losses": 269,
+        "win_rate_pct": 48.76,
+        "wilson_ci95_wr": [
+          44.51,
+          53.03
+        ],
+        "sl_hit_rate_pct": 48.0,
+        "profit_factor": 1.018,
+        "pf_label": "FINITE",
+        "net_r": 4.2402,
+        "expectancy_r": 0.0081,
+        "boot_ci95_exp": [
+          -0.0832,
+          0.0945
+        ],
+        "max_dd_r": 18.8631,
+        "max_consec_losses": 11,
+        "total_cost_usd": 351.75,
+        "total_cost_r": 21.4249,
+        "signals_per_day": 3.9,
+        "filled_per_day": 3.5,
+        "active_days": 150,
+        "avg_risk_usd": 20.44
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 384,
+        "filled_trades": 328,
+        "fill_rate_pct": 85.42,
+        "expired_count": 56,
+        "missed_winners": 33,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 159,
+        "losses": 169,
+        "win_rate_pct": 48.48,
+        "wilson_ci95_wr": [
+          43.12,
+          53.87
+        ],
+        "sl_hit_rate_pct": 47.56,
+        "profit_factor": 0.987,
+        "pf_label": "FINITE",
+        "net_r": -2.0548,
+        "expectancy_r": -0.0063,
+        "boot_ci95_exp": [
+          -0.1057,
+          0.1043
+        ],
+        "max_dd_r": 24.287,
+        "max_consec_losses": 12,
+        "total_cost_usd": 219.76,
+        "total_cost_r": 17.0647,
+        "signals_per_day": 4.22,
+        "filled_per_day": 3.6,
+        "active_days": 91,
+        "avg_risk_usd": 15.27
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 55,
+        "filled_trades": 49,
+        "fill_rate_pct": 89.09,
+        "expired_count": 6,
+        "missed_winners": 4,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 29,
+        "losses": 20,
+        "win_rate_pct": 59.18,
+        "wilson_ci95_wr": [
+          45.25,
+          71.78
+        ],
+        "sl_hit_rate_pct": 34.69,
+        "profit_factor": 1.657,
+        "pf_label": "FINITE",
+        "net_r": 11.7408,
+        "expectancy_r": 0.2396,
+        "boot_ci95_exp": [
+          -0.0457,
+          0.5238
+        ],
+        "max_dd_r": 4.2566,
+        "max_consec_losses": 6,
+        "total_cost_usd": 32.83,
+        "total_cost_r": 2.0581,
+        "signals_per_day": 3.93,
+        "filled_per_day": 3.5,
+        "active_days": 14,
+        "avg_risk_usd": 18.7
+      },
+      "POOLED_OOS": {
+        "raw_signals": 1024,
+        "filled_trades": 902,
+        "fill_rate_pct": 88.09,
+        "expired_count": 122,
+        "missed_winners": 74,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 444,
+        "losses": 458,
+        "win_rate_pct": 49.22,
+        "wilson_ci95_wr": [
+          45.97,
+          52.48
+        ],
+        "sl_hit_rate_pct": 47.12,
+        "profit_factor": 1.034,
+        "pf_label": "FINITE",
+        "net_r": 13.9262,
+        "expectancy_r": 0.0154,
+        "boot_ci95_exp": [
+          -0.0514,
+          0.0816
+        ],
+        "max_dd_r": 29.7316,
+        "max_consec_losses": 12,
+        "total_cost_usd": 604.34,
+        "total_cost_r": 40.5477,
+        "signals_per_day": 4.02,
+        "filled_per_day": 3.54,
+        "active_days": 255,
+        "avg_risk_usd": 18.46
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 7,
+        "filled_trades": 6,
+        "fill_rate_pct": 85.71,
+        "expired_count": 1,
+        "missed_winners": 1,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 4,
+        "losses": 2,
+        "win_rate_pct": 66.67,
+        "wilson_ci95_wr": [
+          30.0,
+          90.32
+        ],
+        "sl_hit_rate_pct": 33.33,
+        "profit_factor": 2.247,
+        "pf_label": "FINITE",
+        "net_r": 2.5904,
+        "expectancy_r": 0.4317,
+        "boot_ci95_exp": null,
+        "max_dd_r": 1.0414,
+        "max_consec_losses": 1,
+        "total_cost_usd": 4.02,
+        "total_cost_r": 0.1803,
+        "signals_per_day": 3.5,
+        "filled_per_day": 3.0,
+        "active_days": 2,
+        "avg_risk_usd": 26.8
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 29.8,
+        "dd_95_r": 58.18,
+        "dd_99_r": 73.28,
+        "prob_neg_end_pct": 34.6
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 429,
+          "wr_pct": 46.62,
+          "pf": 0.885,
+          "net_r": -24.3755,
+          "dd_r": 32.6924
+        },
+        "NY_LATE": {
+          "n": 21,
+          "wr_pct": 38.1,
+          "pf": 0.717,
+          "net_r": -3.556,
+          "dd_r": 7.6906
+        },
+        "OVERLAP": {
+          "n": 452,
+          "wr_pct": 52.21,
+          "pf": 1.222,
+          "net_r": 41.8577,
+          "dd_r": 17.8614
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 188,
+          "wr_pct": 53.72,
+          "pf": 1.265,
+          "net_r": 20.8859,
+          "dd_r": 11.4478
+        },
+        "RANGE": {
+          "n": 274,
+          "wr_pct": 45.26,
+          "pf": 0.799,
+          "net_r": -28.5131,
+          "dd_r": 47.233
+        },
+        "TREND": {
+          "n": 440,
+          "wr_pct": 49.77,
+          "pf": 1.112,
+          "net_r": 21.5534,
+          "dd_r": 19.1455
+        }
+      }
+    },
+    "TIER_4_8_TO_12_PER_DAY": {
+      "IS_TRAIN": {
+        "raw_signals": 1358,
+        "filled_trades": 1207,
+        "fill_rate_pct": 88.88,
+        "expired_count": 151,
+        "missed_winners": 88,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 600,
+        "losses": 607,
+        "win_rate_pct": 49.71,
+        "wilson_ci95_wr": [
+          46.89,
+          52.53
+        ],
+        "sl_hit_rate_pct": 47.47,
+        "profit_factor": 0.925,
+        "pf_label": "FINITE",
+        "net_r": -43.2926,
+        "expectancy_r": -0.0359,
+        "boot_ci95_exp": [
+          -0.0946,
+          0.0236
+        ],
+        "max_dd_r": 106.1977,
+        "max_consec_losses": 15,
+        "total_cost_usd": 808.69,
+        "total_cost_r": 98.4505,
+        "signals_per_day": 5.63,
+        "filled_per_day": 5.01,
+        "active_days": 241,
+        "avg_risk_usd": 12.4
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 884,
+        "filled_trades": 779,
+        "fill_rate_pct": 88.12,
+        "expired_count": 105,
+        "missed_winners": 69,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 382,
+        "losses": 397,
+        "win_rate_pct": 49.04,
+        "wilson_ci95_wr": [
+          45.54,
+          52.54
+        ],
+        "sl_hit_rate_pct": 48.65,
+        "profit_factor": 1.024,
+        "pf_label": "FINITE",
+        "net_r": 8.6639,
+        "expectancy_r": 0.0111,
+        "boot_ci95_exp": [
+          -0.062,
+          0.0832
+        ],
+        "max_dd_r": 25.3927,
+        "max_consec_losses": 12,
+        "total_cost_usd": 521.93,
+        "total_cost_r": 36.3297,
+        "signals_per_day": 5.89,
+        "filled_per_day": 5.19,
+        "active_days": 150,
+        "avg_risk_usd": 18.3
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 590,
+        "filled_trades": 509,
+        "fill_rate_pct": 86.27,
+        "expired_count": 81,
+        "missed_winners": 53,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 252,
+        "losses": 257,
+        "win_rate_pct": 49.51,
+        "wilson_ci95_wr": [
+          45.19,
+          53.84
+        ],
+        "sl_hit_rate_pct": 47.74,
+        "profit_factor": 0.986,
+        "pf_label": "FINITE",
+        "net_r": -3.4067,
+        "expectancy_r": -0.0067,
+        "boot_ci95_exp": [
+          -0.0952,
+          0.0802
+        ],
+        "max_dd_r": 30.4571,
+        "max_consec_losses": 12,
+        "total_cost_usd": 341.03,
+        "total_cost_r": 30.4449,
+        "signals_per_day": 6.48,
+        "filled_per_day": 5.59,
+        "active_days": 91,
+        "avg_risk_usd": 13.56
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 95,
+        "filled_trades": 83,
+        "fill_rate_pct": 87.37,
+        "expired_count": 12,
+        "missed_winners": 8,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 46,
+        "losses": 37,
+        "win_rate_pct": 55.42,
+        "wilson_ci95_wr": [
+          44.72,
+          65.64
+        ],
+        "sl_hit_rate_pct": 42.17,
+        "profit_factor": 1.349,
+        "pf_label": "FINITE",
+        "net_r": 11.3708,
+        "expectancy_r": 0.137,
+        "boot_ci95_exp": [
+          -0.0813,
+          0.3536
+        ],
+        "max_dd_r": 10.8978,
+        "max_consec_losses": 8,
+        "total_cost_usd": 55.61,
+        "total_cost_r": 4.3452,
+        "signals_per_day": 6.79,
+        "filled_per_day": 5.93,
+        "active_days": 14,
+        "avg_risk_usd": 15.79
+      },
+      "POOLED_OOS": {
+        "raw_signals": 1569,
+        "filled_trades": 1371,
+        "fill_rate_pct": 87.38,
+        "expired_count": 198,
+        "missed_winners": 130,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 680,
+        "losses": 691,
+        "win_rate_pct": 49.6,
+        "wilson_ci95_wr": [
+          46.96,
+          52.24
+        ],
+        "sl_hit_rate_pct": 47.92,
+        "profit_factor": 1.026,
+        "pf_label": "FINITE",
+        "net_r": 16.628,
+        "expectancy_r": 0.0121,
+        "boot_ci95_exp": [
+          -0.0387,
+          0.0679
+        ],
+        "max_dd_r": 37.234,
+        "max_consec_losses": 12,
+        "total_cost_usd": 918.57,
+        "total_cost_r": 71.1198,
+        "signals_per_day": 6.15,
+        "filled_per_day": 5.38,
+        "active_days": 255,
+        "avg_risk_usd": 16.39
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 14,
+        "filled_trades": 11,
+        "fill_rate_pct": 78.57,
+        "expired_count": 3,
+        "missed_winners": 3,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 7,
+        "losses": 4,
+        "win_rate_pct": 63.64,
+        "wilson_ci95_wr": [
+          35.38,
+          84.83
+        ],
+        "sl_hit_rate_pct": 36.36,
+        "profit_factor": 1.826,
+        "pf_label": "FINITE",
+        "net_r": 3.4395,
+        "expectancy_r": 0.3127,
+        "boot_ci95_exp": [
+          -0.3827,
+          1.0062
+        ],
+        "max_dd_r": 2.0864,
+        "max_consec_losses": 2,
+        "total_cost_usd": 7.37,
+        "total_cost_r": 0.3917,
+        "signals_per_day": 7.0,
+        "filled_per_day": 5.5,
+        "active_days": 2,
+        "avg_risk_usd": 19.94
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 37.22,
+        "dd_95_r": 68.83,
+        "dd_99_r": 90.22,
+        "prob_neg_end_pct": 32.3
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 549,
+          "wr_pct": 46.81,
+          "pf": 0.9,
+          "net_r": -26.7743,
+          "dd_r": 37.8195
+        },
+        "NY_LATE": {
+          "n": 34,
+          "wr_pct": 50.0,
+          "pf": 1.183,
+          "net_r": 2.7057,
+          "dd_r": 4.2041
+        },
+        "OVERLAP": {
+          "n": 788,
+          "wr_pct": 51.52,
+          "pf": 1.118,
+          "net_r": 40.6966,
+          "dd_r": 33.207
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 312,
+          "wr_pct": 51.28,
+          "pf": 1.083,
+          "net_r": 12.0144,
+          "dd_r": 20.3701
+        },
+        "RANGE": {
+          "n": 363,
+          "wr_pct": 44.08,
+          "pf": 0.759,
+          "net_r": -46.2253,
+          "dd_r": 64.6622
+        },
+        "TREND": {
+          "n": 696,
+          "wr_pct": 51.72,
+          "pf": 1.174,
+          "net_r": 50.8389,
+          "dd_r": 14.8843
+        }
+      }
+    }
+  },
+  "tracks": {
+    "Track_A_Frozen_v41": {
+      "IS_TRAIN": {
+        "raw_signals": 328,
+        "filled_trades": 222,
+        "fill_rate_pct": 67.68,
+        "expired_count": 106,
+        "missed_winners": 59,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 98,
+        "losses": 124,
+        "win_rate_pct": 44.14,
+        "wilson_ci95_wr": [
+          37.77,
+          50.72
+        ],
+        "sl_hit_rate_pct": 45.95,
+        "profit_factor": 1.27,
+        "pf_label": "FINITE",
+        "net_r": 31.4543,
+        "expectancy_r": 0.1417,
+        "boot_ci95_exp": [
+          -0.0538,
+          0.3059
+        ],
+        "max_dd_r": 17.2447,
+        "max_consec_losses": 9,
+        "total_cost_usd": 148.74,
+        "total_cost_r": 11.0792,
+        "signals_per_day": 1.36,
+        "filled_per_day": 0.92,
+        "active_days": 241,
+        "avg_risk_usd": 16.48
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 313,
+        "filled_trades": 229,
+        "fill_rate_pct": 73.16,
+        "expired_count": 84,
+        "missed_winners": 46,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 80,
+        "losses": 149,
+        "win_rate_pct": 34.93,
+        "wilson_ci95_wr": [
+          29.05,
+          41.31
+        ],
+        "sl_hit_rate_pct": 59.39,
+        "profit_factor": 0.868,
+        "pf_label": "FINITE",
+        "net_r": -19.116,
+        "expectancy_r": -0.0835,
+        "boot_ci95_exp": [
+          -0.2433,
+          0.0874
+        ],
+        "max_dd_r": 25.3783,
+        "max_consec_losses": 11,
+        "total_cost_usd": 153.43,
+        "total_cost_r": 8.5739,
+        "signals_per_day": 2.09,
+        "filled_per_day": 1.53,
+        "active_days": 150,
+        "avg_risk_usd": 20.93
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 204,
+        "filled_trades": 145,
+        "fill_rate_pct": 71.08,
+        "expired_count": 59,
+        "missed_winners": 38,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 51,
+        "losses": 94,
+        "win_rate_pct": 35.17,
+        "wilson_ci95_wr": [
+          27.87,
+          43.24
+        ],
+        "sl_hit_rate_pct": 58.62,
+        "profit_factor": 0.84,
+        "pf_label": "FINITE",
+        "net_r": -14.8693,
+        "expectancy_r": -0.1025,
+        "boot_ci95_exp": [
+          -0.308,
+          0.12
+        ],
+        "max_dd_r": 28.4101,
+        "max_consec_losses": 8,
+        "total_cost_usd": 97.15,
+        "total_cost_r": 6.6744,
+        "signals_per_day": 2.24,
+        "filled_per_day": 1.59,
+        "active_days": 91,
+        "avg_risk_usd": 15.99
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 40,
+        "filled_trades": 28,
+        "fill_rate_pct": 70.0,
+        "expired_count": 12,
+        "missed_winners": 8,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 13,
+        "losses": 15,
+        "win_rate_pct": 46.43,
+        "wilson_ci95_wr": [
+          29.53,
+          64.19
+        ],
+        "sl_hit_rate_pct": 46.43,
+        "profit_factor": 1.686,
+        "pf_label": "FINITE",
+        "net_r": 9.7833,
+        "expectancy_r": 0.3494,
+        "boot_ci95_exp": [
+          -0.1831,
+          0.9433
+        ],
+        "max_dd_r": 5.8569,
+        "max_consec_losses": 4,
+        "total_cost_usd": 18.76,
+        "total_cost_r": 1.136,
+        "signals_per_day": 2.86,
+        "filled_per_day": 2.0,
+        "active_days": 14,
+        "avg_risk_usd": 17.89
+      },
+      "POOLED_OOS": {
+        "raw_signals": 557,
+        "filled_trades": 402,
+        "fill_rate_pct": 72.17,
+        "expired_count": 155,
+        "missed_winners": 92,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 144,
+        "losses": 258,
+        "win_rate_pct": 35.82,
+        "wilson_ci95_wr": [
+          31.29,
+          40.62
+        ],
+        "sl_hit_rate_pct": 58.21,
+        "profit_factor": 0.904,
+        "pf_label": "FINITE",
+        "net_r": -24.202,
+        "expectancy_r": -0.0602,
+        "boot_ci95_exp": [
+          -0.1861,
+          0.0669
+        ],
+        "max_dd_r": 50.0934,
+        "max_consec_losses": 11,
+        "total_cost_usd": 269.34,
+        "total_cost_r": 16.3843,
+        "signals_per_day": 2.18,
+        "filled_per_day": 1.58,
+        "active_days": 255,
+        "avg_risk_usd": 18.94
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 6,
+        "filled_trades": 4,
+        "fill_rate_pct": 66.67,
+        "expired_count": 2,
+        "missed_winners": 2,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 3,
+        "losses": 1,
+        "win_rate_pct": 75.0,
+        "wilson_ci95_wr": [
+          30.06,
+          95.44
+        ],
+        "sl_hit_rate_pct": 25.0,
+        "profit_factor": 4.73,
+        "pf_label": "FINITE",
+        "net_r": 3.8746,
+        "expectancy_r": 0.9686,
+        "boot_ci95_exp": null,
+        "max_dd_r": 1.0387,
+        "max_consec_losses": 1,
+        "total_cost_usd": 2.68,
+        "total_cost_r": 0.125,
+        "signals_per_day": 3.0,
+        "filled_per_day": 2.0,
+        "active_days": 2,
+        "avg_risk_usd": 21.86
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 43.68,
+        "dd_95_r": 78.08,
+        "dd_99_r": 101.52,
+        "prob_neg_end_pct": 80.0
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 159,
+          "wr_pct": 30.82,
+          "pf": 0.817,
+          "net_r": -20.2102,
+          "dd_r": 26.1626
+        },
+        "NY_LATE": {
+          "n": 16,
+          "wr_pct": 25.0,
+          "pf": 0.458,
+          "net_r": -6.7315,
+          "dd_r": 8.2801
+        },
+        "OVERLAP": {
+          "n": 227,
+          "wr_pct": 40.09,
+          "pf": 1.021,
+          "net_r": 2.7397,
+          "dd_r": 33.6025
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 89,
+          "wr_pct": 41.57,
+          "pf": 1.23,
+          "net_r": 11.5769,
+          "dd_r": 13.2235
+        },
+        "RANGE": {
+          "n": 106,
+          "wr_pct": 33.02,
+          "pf": 0.699,
+          "net_r": -20.9714,
+          "dd_r": 29.7355
+        },
+        "TREND": {
+          "n": 207,
+          "wr_pct": 34.78,
+          "pf": 0.887,
+          "net_r": -14.8075,
+          "dd_r": 31.1081
+        }
+      },
+      "COST_STRESS_POOLED_OOS": {
+        "1.0x": {
+          "n": 402,
+          "wr_pct": 35.82,
+          "pf": 0.904,
+          "net_r": -24.202,
+          "max_dd_r": 50.0934
+        },
+        "1.5x": {
+          "n": 402,
+          "wr_pct": 35.57,
+          "pf": 0.874,
+          "net_r": -32.3923,
+          "max_dd_r": 55.0774
+        },
+        "2.0x": {
+          "n": 402,
+          "wr_pct": 35.07,
+          "pf": 0.845,
+          "net_r": -40.5855,
+          "max_dd_r": 60.0886
+        }
+      }
+    },
+    "Track_B_Improved_Det_R5": {
+      "IS_TRAIN": {
+        "raw_signals": 125,
+        "filled_trades": 86,
+        "fill_rate_pct": 68.8,
+        "expired_count": 39,
+        "missed_winners": 20,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 51,
+        "losses": 35,
+        "win_rate_pct": 59.3,
+        "wilson_ci95_wr": [
+          48.74,
+          69.07
+        ],
+        "sl_hit_rate_pct": 39.53,
+        "profit_factor": 1.368,
+        "pf_label": "FINITE",
+        "net_r": 12.1061,
+        "expectancy_r": 0.1408,
+        "boot_ci95_exp": [
+          -0.0788,
+          0.346
+        ],
+        "max_dd_r": 6.0059,
+        "max_consec_losses": 5,
+        "total_cost_usd": 57.62,
+        "total_cost_r": 4.2661,
+        "signals_per_day": 0.52,
+        "filled_per_day": 0.36,
+        "active_days": 241,
+        "avg_risk_usd": 17.12
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 110,
+        "filled_trades": 79,
+        "fill_rate_pct": 71.82,
+        "expired_count": 31,
+        "missed_winners": 14,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 36,
+        "losses": 43,
+        "win_rate_pct": 45.57,
+        "wilson_ci95_wr": [
+          35.05,
+          56.5
+        ],
+        "sl_hit_rate_pct": 53.16,
+        "profit_factor": 0.898,
+        "pf_label": "FINITE",
+        "net_r": -4.0938,
+        "expectancy_r": -0.0518,
+        "boot_ci95_exp": [
+          -0.2721,
+          0.1858
+        ],
+        "max_dd_r": 14.2836,
+        "max_consec_losses": 5,
+        "total_cost_usd": 52.93,
+        "total_cost_r": 3.0423,
+        "signals_per_day": 0.73,
+        "filled_per_day": 0.53,
+        "active_days": 150,
+        "avg_risk_usd": 20.16
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 77,
+        "filled_trades": 50,
+        "fill_rate_pct": 64.94,
+        "expired_count": 27,
+        "missed_winners": 17,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 33,
+        "losses": 17,
+        "win_rate_pct": 66.0,
+        "wilson_ci95_wr": [
+          52.15,
+          77.56
+        ],
+        "sl_hit_rate_pct": 34.0,
+        "profit_factor": 2.076,
+        "pf_label": "FINITE",
+        "net_r": 16.9895,
+        "expectancy_r": 0.3398,
+        "boot_ci95_exp": [
+          0.0496,
+          0.6124
+        ],
+        "max_dd_r": 3.1469,
+        "max_consec_losses": 3,
+        "total_cost_usd": 33.5,
+        "total_cost_r": 2.4403,
+        "signals_per_day": 0.85,
+        "filled_per_day": 0.55,
+        "active_days": 91,
+        "avg_risk_usd": 15.0
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 8,
+        "filled_trades": 7,
+        "fill_rate_pct": 87.5,
+        "expired_count": 1,
+        "missed_winners": 1,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 5,
+        "losses": 2,
+        "win_rate_pct": 71.43,
+        "wilson_ci95_wr": [
+          35.89,
+          91.78
+        ],
+        "sl_hit_rate_pct": 28.57,
+        "profit_factor": 3.584,
+        "pf_label": "FINITE",
+        "net_r": 5.3888,
+        "expectancy_r": 0.7698,
+        "boot_ci95_exp": null,
+        "max_dd_r": 1.0469,
+        "max_consec_losses": 1,
+        "total_cost_usd": 4.69,
+        "total_cost_r": 0.3112,
+        "signals_per_day": 0.57,
+        "filled_per_day": 0.5,
+        "active_days": 14,
+        "avg_risk_usd": 15.29
+      },
+      "POOLED_OOS": {
+        "raw_signals": 195,
+        "filled_trades": 136,
+        "fill_rate_pct": 69.74,
+        "expired_count": 59,
+        "missed_winners": 32,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 74,
+        "losses": 62,
+        "win_rate_pct": 54.41,
+        "wilson_ci95_wr": [
+          46.03,
+          62.55
+        ],
+        "sl_hit_rate_pct": 44.85,
+        "profit_factor": 1.314,
+        "pf_label": "FINITE",
+        "net_r": 18.2845,
+        "expectancy_r": 0.1344,
+        "boot_ci95_exp": [
+          -0.0387,
+          0.3245
+        ],
+        "max_dd_r": 14.2836,
+        "max_consec_losses": 5,
+        "total_cost_usd": 91.12,
+        "total_cost_r": 5.7938,
+        "signals_per_day": 0.76,
+        "filled_per_day": 0.53,
+        "active_days": 255,
+        "avg_risk_usd": 18.01
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 0,
+        "filled_trades": 0,
+        "fill_rate_pct": null,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": null,
+        "wilson_ci95_wr": null,
+        "sl_hit_rate_pct": null,
+        "profit_factor": null,
+        "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+        "net_r": 0.0,
+        "expectancy_r": null,
+        "boot_ci95_exp": null,
+        "max_dd_r": 0.0,
+        "max_consec_losses": 0,
+        "total_cost_usd": 0.0,
+        "total_cost_r": 0.0,
+        "signals_per_day": 0.0,
+        "filled_per_day": 0.0,
+        "active_days": 2,
+        "avg_risk_usd": null
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 8.2,
+        "dd_95_r": 16.25,
+        "dd_99_r": 20.78,
+        "prob_neg_end_pct": 7.6
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 48,
+          "wr_pct": 52.08,
+          "pf": 1.152,
+          "net_r": 3.5152,
+          "dd_r": 11.6258
+        },
+        "NY_LATE": {
+          "n": 7,
+          "wr_pct": 42.86,
+          "pf": 0.758,
+          "net_r": -0.9966,
+          "dd_r": 3.0675
+        },
+        "OVERLAP": {
+          "n": 81,
+          "wr_pct": 56.79,
+          "pf": 1.508,
+          "net_r": 15.7659,
+          "dd_r": 5.6339
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 27,
+          "wr_pct": 51.85,
+          "pf": 1.236,
+          "net_r": 2.729,
+          "dd_r": 5.7844
+        },
+        "RANGE": {
+          "n": 38,
+          "wr_pct": 57.89,
+          "pf": 1.349,
+          "net_r": 5.8147,
+          "dd_r": 5.2077
+        },
+        "TREND": {
+          "n": 71,
+          "wr_pct": 53.52,
+          "pf": 1.325,
+          "net_r": 9.7408,
+          "dd_r": 8.6544
+        }
+      },
+      "COST_STRESS_POOLED_OOS": {
+        "1.0x": {
+          "n": 136,
+          "wr_pct": 54.41,
+          "pf": 1.314,
+          "net_r": 18.2845,
+          "max_dd_r": 14.2836
+        },
+        "1.5x": {
+          "n": 136,
+          "wr_pct": 54.41,
+          "pf": 1.259,
+          "net_r": 15.3876,
+          "max_dd_r": 15.3027
+        },
+        "2.0x": {
+          "n": 136,
+          "wr_pct": 54.41,
+          "pf": 1.206,
+          "net_r": 12.491,
+          "max_dd_r": 16.3218
+        }
+      }
+    },
+    "Track_C_Improved_Entry_E4": {
+      "IS_TRAIN": {
+        "raw_signals": 125,
+        "filled_trades": 109,
+        "fill_rate_pct": 87.2,
+        "expired_count": 16,
+        "missed_winners": 8,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 63,
+        "losses": 46,
+        "win_rate_pct": 57.8,
+        "wilson_ci95_wr": [
+          48.42,
+          66.65
+        ],
+        "sl_hit_rate_pct": 38.53,
+        "profit_factor": 1.376,
+        "pf_label": "FINITE",
+        "net_r": 15.4055,
+        "expectancy_r": 0.1413,
+        "boot_ci95_exp": [
+          -0.0383,
+          0.3191
+        ],
+        "max_dd_r": 8.5232,
+        "max_consec_losses": 5,
+        "total_cost_usd": 73.03,
+        "total_cost_r": 4.7114,
+        "signals_per_day": 0.52,
+        "filled_per_day": 0.45,
+        "active_days": 241,
+        "avg_risk_usd": 21.09
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 110,
+        "filled_trades": 93,
+        "fill_rate_pct": 84.55,
+        "expired_count": 17,
+        "missed_winners": 10,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 42,
+        "losses": 51,
+        "win_rate_pct": 45.16,
+        "wilson_ci95_wr": [
+          35.44,
+          55.27
+        ],
+        "sl_hit_rate_pct": 52.69,
+        "profit_factor": 0.874,
+        "pf_label": "FINITE",
+        "net_r": -5.8979,
+        "expectancy_r": -0.0634,
+        "boot_ci95_exp": [
+          -0.2629,
+          0.1519
+        ],
+        "max_dd_r": 11.3781,
+        "max_consec_losses": 5,
+        "total_cost_usd": 62.31,
+        "total_cost_r": 3.2009,
+        "signals_per_day": 0.73,
+        "filled_per_day": 0.62,
+        "active_days": 150,
+        "avg_risk_usd": 22.43
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 77,
+        "filled_trades": 59,
+        "fill_rate_pct": 76.62,
+        "expired_count": 18,
+        "missed_winners": 8,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 39,
+        "losses": 20,
+        "win_rate_pct": 66.1,
+        "wilson_ci95_wr": [
+          53.37,
+          76.86
+        ],
+        "sl_hit_rate_pct": 32.2,
+        "profit_factor": 2.139,
+        "pf_label": "FINITE",
+        "net_r": 19.4551,
+        "expectancy_r": 0.3297,
+        "boot_ci95_exp": [
+          0.0959,
+          0.5777
+        ],
+        "max_dd_r": 3.2062,
+        "max_consec_losses": 4,
+        "total_cost_usd": 39.53,
+        "total_cost_r": 2.6467,
+        "signals_per_day": 0.85,
+        "filled_per_day": 0.65,
+        "active_days": 91,
+        "avg_risk_usd": 16.14
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 8,
+        "filled_trades": 7,
+        "fill_rate_pct": 87.5,
+        "expired_count": 1,
+        "missed_winners": 1,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 5,
+        "losses": 2,
+        "win_rate_pct": 71.43,
+        "wilson_ci95_wr": [
+          35.89,
+          91.78
+        ],
+        "sl_hit_rate_pct": 28.57,
+        "profit_factor": 3.603,
+        "pf_label": "FINITE",
+        "net_r": 5.4127,
+        "expectancy_r": 0.7732,
+        "boot_ci95_exp": null,
+        "max_dd_r": 1.0435,
+        "max_consec_losses": 1,
+        "total_cost_usd": 4.69,
+        "total_cost_r": 0.2874,
+        "signals_per_day": 0.57,
+        "filled_per_day": 0.5,
+        "active_days": 14,
+        "avg_risk_usd": 16.54
+      },
+      "POOLED_OOS": {
+        "raw_signals": 195,
+        "filled_trades": 159,
+        "fill_rate_pct": 81.54,
+        "expired_count": 36,
+        "missed_winners": 19,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 86,
+        "losses": 73,
+        "win_rate_pct": 54.09,
+        "wilson_ci95_wr": [
+          46.34,
+          61.65
+        ],
+        "sl_hit_rate_pct": 44.03,
+        "profit_factor": 1.287,
+        "pf_label": "FINITE",
+        "net_r": 18.9699,
+        "expectancy_r": 0.1193,
+        "boot_ci95_exp": [
+          -0.0206,
+          0.2867
+        ],
+        "max_dd_r": 11.3781,
+        "max_consec_losses": 5,
+        "total_cost_usd": 106.53,
+        "total_cost_r": 6.135,
+        "signals_per_day": 0.76,
+        "filled_per_day": 0.62,
+        "active_days": 255,
+        "avg_risk_usd": 19.84
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 0,
+        "filled_trades": 0,
+        "fill_rate_pct": null,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": null,
+        "wilson_ci95_wr": null,
+        "sl_hit_rate_pct": null,
+        "profit_factor": null,
+        "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+        "net_r": 0.0,
+        "expectancy_r": null,
+        "boot_ci95_exp": null,
+        "max_dd_r": 0.0,
+        "max_consec_losses": 0,
+        "total_cost_usd": 0.0,
+        "total_cost_r": 0.0,
+        "signals_per_day": 0.0,
+        "filled_per_day": 0.0,
+        "active_days": 2,
+        "avg_risk_usd": null
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 8.86,
+        "dd_95_r": 16.88,
+        "dd_99_r": 22.13,
+        "prob_neg_end_pct": 7.8
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 55,
+          "wr_pct": 50.91,
+          "pf": 1.111,
+          "net_r": 2.797,
+          "dd_r": 11.2055
+        },
+        "NY_LATE": {
+          "n": 7,
+          "wr_pct": 42.86,
+          "pf": 0.619,
+          "net_r": -1.5611,
+          "dd_r": 3.0622
+        },
+        "OVERLAP": {
+          "n": 97,
+          "wr_pct": 56.7,
+          "pf": 1.48,
+          "net_r": 17.734,
+          "dd_r": 5.09
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 32,
+          "wr_pct": 62.5,
+          "pf": 1.672,
+          "net_r": 8.0517,
+          "dd_r": 5.1839
+        },
+        "RANGE": {
+          "n": 44,
+          "wr_pct": 50.0,
+          "pf": 0.93,
+          "net_r": -1.3904,
+          "dd_r": 9.362
+        },
+        "TREND": {
+          "n": 83,
+          "wr_pct": 53.01,
+          "pf": 1.358,
+          "net_r": 12.3086,
+          "dd_r": 7.3213
+        }
+      },
+      "COST_STRESS_POOLED_OOS": {
+        "1.0x": {
+          "n": 159,
+          "wr_pct": 54.09,
+          "pf": 1.287,
+          "net_r": 18.9699,
+          "max_dd_r": 11.3781
+        },
+        "1.5x": {
+          "n": 159,
+          "wr_pct": 53.46,
+          "pf": 1.236,
+          "net_r": 15.9028,
+          "max_dd_r": 12.5375
+        },
+        "2.0x": {
+          "n": 159,
+          "wr_pct": 53.46,
+          "pf": 1.186,
+          "net_r": 12.8355,
+          "max_dd_r": 13.8233
+        }
+      }
+    },
+    "Track_D_AI_Assisted": {
+      "IS_TRAIN": {
+        "raw_signals": 73,
+        "filled_trades": 62,
+        "fill_rate_pct": 84.93,
+        "expired_count": 11,
+        "missed_winners": 5,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 37,
+        "losses": 25,
+        "win_rate_pct": 59.68,
+        "wilson_ci95_wr": [
+          47.25,
+          70.98
+        ],
+        "sl_hit_rate_pct": 35.48,
+        "profit_factor": 1.572,
+        "pf_label": "FINITE",
+        "net_r": 11.8686,
+        "expectancy_r": 0.1914,
+        "boot_ci95_exp": [
+          -0.0447,
+          0.4179
+        ],
+        "max_dd_r": 4.0125,
+        "max_consec_losses": 4,
+        "total_cost_usd": 41.54,
+        "total_cost_r": 2.6953,
+        "signals_per_day": 0.3,
+        "filled_per_day": 0.26,
+        "active_days": 241,
+        "avg_risk_usd": 20.45
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 63,
+        "filled_trades": 54,
+        "fill_rate_pct": 85.71,
+        "expired_count": 9,
+        "missed_winners": 2,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 25,
+        "losses": 29,
+        "win_rate_pct": 46.3,
+        "wilson_ci95_wr": [
+          33.69,
+          59.39
+        ],
+        "sl_hit_rate_pct": 50.0,
+        "profit_factor": 0.921,
+        "pf_label": "FINITE",
+        "net_r": -1.9938,
+        "expectancy_r": -0.0369,
+        "boot_ci95_exp": [
+          -0.291,
+          0.2538
+        ],
+        "max_dd_r": 6.7416,
+        "max_consec_losses": 4,
+        "total_cost_usd": 36.18,
+        "total_cost_r": 1.7451,
+        "signals_per_day": 0.42,
+        "filled_per_day": 0.36,
+        "active_days": 150,
+        "avg_risk_usd": 24.69
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 43,
+        "filled_trades": 34,
+        "fill_rate_pct": 79.07,
+        "expired_count": 9,
+        "missed_winners": 3,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 23,
+        "losses": 11,
+        "win_rate_pct": 67.65,
+        "wilson_ci95_wr": [
+          50.84,
+          80.87
+        ],
+        "sl_hit_rate_pct": 29.41,
+        "profit_factor": 2.663,
+        "pf_label": "FINITE",
+        "net_r": 14.4136,
+        "expectancy_r": 0.4239,
+        "boot_ci95_exp": [
+          0.0669,
+          0.7488
+        ],
+        "max_dd_r": 2.9171,
+        "max_consec_losses": 3,
+        "total_cost_usd": 22.78,
+        "total_cost_r": 1.4643,
+        "signals_per_day": 0.47,
+        "filled_per_day": 0.37,
+        "active_days": 91,
+        "avg_risk_usd": 16.7
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 7,
+        "filled_trades": 6,
+        "fill_rate_pct": 85.71,
+        "expired_count": 1,
+        "missed_winners": 1,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 5,
+        "losses": 1,
+        "win_rate_pct": 83.33,
+        "wilson_ci95_wr": [
+          43.65,
+          96.99
+        ],
+        "sl_hit_rate_pct": 16.67,
+        "profit_factor": 7.18,
+        "pf_label": "FINITE",
+        "net_r": 6.4487,
+        "expectancy_r": 1.0748,
+        "boot_ci95_exp": null,
+        "max_dd_r": 1.0435,
+        "max_consec_losses": 1,
+        "total_cost_usd": 4.02,
+        "total_cost_r": 0.2514,
+        "signals_per_day": 0.5,
+        "filled_per_day": 0.43,
+        "active_days": 14,
+        "avg_risk_usd": 16.2
+      },
+      "POOLED_OOS": {
+        "raw_signals": 113,
+        "filled_trades": 94,
+        "fill_rate_pct": 83.19,
+        "expired_count": 19,
+        "missed_winners": 6,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 53,
+        "losses": 41,
+        "win_rate_pct": 56.38,
+        "wilson_ci95_wr": [
+          46.3,
+          65.96
+        ],
+        "sl_hit_rate_pct": 40.43,
+        "profit_factor": 1.542,
+        "pf_label": "FINITE",
+        "net_r": 18.8685,
+        "expectancy_r": 0.2007,
+        "boot_ci95_exp": [
+          -0.0089,
+          0.4207
+        ],
+        "max_dd_r": 6.7416,
+        "max_consec_losses": 4,
+        "total_cost_usd": 62.98,
+        "total_cost_r": 3.4608,
+        "signals_per_day": 0.44,
+        "filled_per_day": 0.37,
+        "active_days": 255,
+        "avg_risk_usd": 21.26
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 0,
+        "filled_trades": 0,
+        "fill_rate_pct": null,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": null,
+        "wilson_ci95_wr": null,
+        "sl_hit_rate_pct": null,
+        "profit_factor": null,
+        "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+        "net_r": 0.0,
+        "expectancy_r": null,
+        "boot_ci95_exp": null,
+        "max_dd_r": 0.0,
+        "max_consec_losses": 0,
+        "total_cost_usd": 0.0,
+        "total_cost_r": 0.0,
+        "signals_per_day": 0.0,
+        "filled_per_day": 0.0,
+        "active_days": 2,
+        "avg_risk_usd": null
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 5.81,
+        "dd_95_r": 11.05,
+        "dd_99_r": 15.27,
+        "prob_neg_end_pct": 2.9
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 31,
+          "wr_pct": 48.39,
+          "pf": 1.091,
+          "net_r": 1.2324,
+          "dd_r": 3.5758
+        },
+        "NY_LATE": {
+          "n": 2,
+          "wr_pct": 0.0,
+          "pf": 0.0,
+          "net_r": -2.0424,
+          "dd_r": 2.0424
+        },
+        "OVERLAP": {
+          "n": 61,
+          "wr_pct": 62.3,
+          "pf": 2.025,
+          "net_r": 19.6785,
+          "dd_r": 5.7895
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 10,
+          "wr_pct": 80.0,
+          "pf": 5.425,
+          "net_r": 6.8915,
+          "dd_r": 1.0435
+        },
+        "RANGE": {
+          "n": 22,
+          "wr_pct": 59.09,
+          "pf": 1.499,
+          "net_r": 4.1447,
+          "dd_r": 3.591
+        },
+        "TREND": {
+          "n": 62,
+          "wr_pct": 51.61,
+          "pf": 1.314,
+          "net_r": 7.8323,
+          "dd_r": 7.857
+        }
+      },
+      "COST_STRESS_POOLED_OOS": {
+        "1.0x": {
+          "n": 94,
+          "wr_pct": 56.38,
+          "pf": 1.542,
+          "net_r": 18.8685,
+          "max_dd_r": 6.7416
+        },
+        "1.5x": {
+          "n": 94,
+          "wr_pct": 56.38,
+          "pf": 1.482,
+          "net_r": 17.1381,
+          "max_dd_r": 7.2249
+        },
+        "2.0x": {
+          "n": 94,
+          "wr_pct": 56.38,
+          "pf": 1.425,
+          "net_r": 15.408,
+          "max_dd_r": 7.8268
+        }
+      }
+    },
+    "Track_E_Extra_Sleeve": {
+      "IS_TRAIN": {
+        "raw_signals": 144,
+        "filled_trades": 118,
+        "fill_rate_pct": 81.94,
+        "expired_count": 26,
+        "missed_winners": 13,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 61,
+        "losses": 57,
+        "win_rate_pct": 51.69,
+        "wilson_ci95_wr": [
+          42.77,
+          60.51
+        ],
+        "sl_hit_rate_pct": 47.46,
+        "profit_factor": 0.99,
+        "pf_label": "FINITE",
+        "net_r": -0.5334,
+        "expectancy_r": -0.0045,
+        "boot_ci95_exp": [
+          -0.1703,
+          0.187
+        ],
+        "max_dd_r": 15.6605,
+        "max_consec_losses": 8,
+        "total_cost_usd": 79.06,
+        "total_cost_r": 9.5513,
+        "signals_per_day": 0.6,
+        "filled_per_day": 0.49,
+        "active_days": 241,
+        "avg_risk_usd": 11.28
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 111,
+        "filled_trades": 96,
+        "fill_rate_pct": 86.49,
+        "expired_count": 15,
+        "missed_winners": 11,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 46,
+        "losses": 50,
+        "win_rate_pct": 47.92,
+        "wilson_ci95_wr": [
+          38.2,
+          57.8
+        ],
+        "sl_hit_rate_pct": 51.04,
+        "profit_factor": 1.05,
+        "pf_label": "FINITE",
+        "net_r": 2.434,
+        "expectancy_r": 0.0254,
+        "boot_ci95_exp": [
+          -0.203,
+          0.2558
+        ],
+        "max_dd_r": 8.839,
+        "max_consec_losses": 6,
+        "total_cost_usd": 64.32,
+        "total_cost_r": 4.7435,
+        "signals_per_day": 0.74,
+        "filled_per_day": 0.64,
+        "active_days": 150,
+        "avg_risk_usd": 16.7
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 77,
+        "filled_trades": 57,
+        "fill_rate_pct": 74.03,
+        "expired_count": 20,
+        "missed_winners": 12,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 30,
+        "losses": 27,
+        "win_rate_pct": 52.63,
+        "wilson_ci95_wr": [
+          39.92,
+          65.01
+        ],
+        "sl_hit_rate_pct": 45.61,
+        "profit_factor": 1.093,
+        "pf_label": "FINITE",
+        "net_r": 2.3183,
+        "expectancy_r": 0.0407,
+        "boot_ci95_exp": [
+          -0.2247,
+          0.3153
+        ],
+        "max_dd_r": 9.1484,
+        "max_consec_losses": 6,
+        "total_cost_usd": 38.19,
+        "total_cost_r": 3.7469,
+        "signals_per_day": 0.85,
+        "filled_per_day": 0.63,
+        "active_days": 91,
+        "avg_risk_usd": 10.94
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 10,
+        "filled_trades": 10,
+        "fill_rate_pct": 100.0,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 6,
+        "losses": 4,
+        "win_rate_pct": 60.0,
+        "wilson_ci95_wr": [
+          31.27,
+          83.18
+        ],
+        "sl_hit_rate_pct": 40.0,
+        "profit_factor": 1.912,
+        "pf_label": "FINITE",
+        "net_r": 3.8038,
+        "expectancy_r": 0.3804,
+        "boot_ci95_exp": [
+          -0.3776,
+          1.1394
+        ],
+        "max_dd_r": 2.0785,
+        "max_consec_losses": 2,
+        "total_cost_usd": 6.7,
+        "total_cost_r": 0.4528,
+        "signals_per_day": 0.71,
+        "filled_per_day": 0.71,
+        "active_days": 14,
+        "avg_risk_usd": 15.56
+      },
+      "POOLED_OOS": {
+        "raw_signals": 198,
+        "filled_trades": 163,
+        "fill_rate_pct": 82.32,
+        "expired_count": 35,
+        "missed_winners": 23,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 82,
+        "losses": 81,
+        "win_rate_pct": 50.31,
+        "wilson_ci95_wr": [
+          42.71,
+          57.89
+        ],
+        "sl_hit_rate_pct": 48.47,
+        "profit_factor": 1.109,
+        "pf_label": "FINITE",
+        "net_r": 8.5561,
+        "expectancy_r": 0.0525,
+        "boot_ci95_exp": [
+          -0.1133,
+          0.2155
+        ],
+        "max_dd_r": 11.8619,
+        "max_consec_losses": 6,
+        "total_cost_usd": 109.21,
+        "total_cost_r": 8.9432,
+        "signals_per_day": 0.78,
+        "filled_per_day": 0.64,
+        "active_days": 255,
+        "avg_risk_usd": 14.62
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 0,
+        "filled_trades": 0,
+        "fill_rate_pct": null,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": null,
+        "wilson_ci95_wr": null,
+        "sl_hit_rate_pct": null,
+        "profit_factor": null,
+        "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+        "net_r": 0.0,
+        "expectancy_r": null,
+        "boot_ci95_exp": null,
+        "max_dd_r": 0.0,
+        "max_consec_losses": 0,
+        "total_cost_usd": 0.0,
+        "total_cost_r": 0.0,
+        "signals_per_day": 0.0,
+        "filled_per_day": 0.0,
+        "active_days": 2,
+        "avg_risk_usd": null
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 11.81,
+        "dd_95_r": 23.81,
+        "dd_99_r": 30.79,
+        "prob_neg_end_pct": 25.6
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 58,
+          "wr_pct": 44.83,
+          "pf": 0.911,
+          "net_r": -2.5501,
+          "dd_r": 9.64
+        },
+        "NY_LATE": {
+          "n": 1,
+          "wr_pct": 0.0,
+          "pf": 0.0,
+          "net_r": -1.0698,
+          "dd_r": 1.0698
+        },
+        "OVERLAP": {
+          "n": 104,
+          "wr_pct": 53.85,
+          "pf": 1.252,
+          "net_r": 12.176,
+          "dd_r": 8.6878
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 22,
+          "wr_pct": 50.0,
+          "pf": 1.134,
+          "net_r": 1.4839,
+          "dd_r": 5.8847
+        },
+        "RANGE": {
+          "n": 53,
+          "wr_pct": 45.28,
+          "pf": 0.758,
+          "net_r": -6.952,
+          "dd_r": 14.5658
+        },
+        "TREND": {
+          "n": 88,
+          "wr_pct": 53.41,
+          "pf": 1.366,
+          "net_r": 14.0242,
+          "dd_r": 6.4324
+        }
+      },
+      "COST_STRESS_POOLED_OOS": {
+        "1.0x": {
+          "n": 163,
+          "wr_pct": 50.31,
+          "pf": 1.109,
+          "net_r": 8.5561,
+          "max_dd_r": 11.8619
+        },
+        "1.5x": {
+          "n": 163,
+          "wr_pct": 50.31,
+          "pf": 1.051,
+          "net_r": 4.0839,
+          "max_dd_r": 14.6572
+        },
+        "2.0x": {
+          "n": 163,
+          "wr_pct": 50.31,
+          "pf": 0.995,
+          "net_r": -0.3872,
+          "max_dd_r": 17.4516
+        }
+      },
+      "sleeve_id": "F05_M5_MOMENTUM_SCALP",
+      "qualification_status": "RESEARCH_UNQUALIFIED_NO_NON_S1_PASSED_IS_GATE"
+    },
+    "Track_F_Multi_Portfolio": {
+      "IS_TRAIN": {
+        "raw_signals": 208,
+        "filled_trades": 175,
+        "fill_rate_pct": 84.13,
+        "expired_count": 33,
+        "missed_winners": 14,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 90,
+        "losses": 85,
+        "win_rate_pct": 51.43,
+        "wilson_ci95_wr": [
+          44.07,
+          58.72
+        ],
+        "sl_hit_rate_pct": 46.29,
+        "profit_factor": 1.008,
+        "pf_label": "FINITE",
+        "net_r": 0.6076,
+        "expectancy_r": 0.0035,
+        "boot_ci95_exp": [
+          -0.1436,
+          0.158
+        ],
+        "max_dd_r": 14.1562,
+        "max_consec_losses": 6,
+        "total_cost_usd": 117.25,
+        "total_cost_r": 11.2731,
+        "signals_per_day": 0.86,
+        "filled_per_day": 0.73,
+        "active_days": 241,
+        "avg_risk_usd": 15.71
+      },
+      "OOS_WALK_1": {
+        "raw_signals": 157,
+        "filled_trades": 131,
+        "fill_rate_pct": 83.44,
+        "expired_count": 26,
+        "missed_winners": 16,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 61,
+        "losses": 70,
+        "win_rate_pct": 46.56,
+        "wilson_ci95_wr": [
+          38.24,
+          55.08
+        ],
+        "sl_hit_rate_pct": 51.91,
+        "profit_factor": 0.952,
+        "pf_label": "FINITE",
+        "net_r": -3.1713,
+        "expectancy_r": -0.0242,
+        "boot_ci95_exp": [
+          -0.1949,
+          0.1554
+        ],
+        "max_dd_r": 15.7155,
+        "max_consec_losses": 7,
+        "total_cost_usd": 87.77,
+        "total_cost_r": 5.49,
+        "signals_per_day": 1.05,
+        "filled_per_day": 0.87,
+        "active_days": 150,
+        "avg_risk_usd": 19.44
+      },
+      "OOS_WALK_2": {
+        "raw_signals": 109,
+        "filled_trades": 83,
+        "fill_rate_pct": 76.15,
+        "expired_count": 26,
+        "missed_winners": 15,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 49,
+        "losses": 34,
+        "win_rate_pct": 59.04,
+        "wilson_ci95_wr": [
+          48.29,
+          68.99
+        ],
+        "sl_hit_rate_pct": 40.96,
+        "profit_factor": 1.474,
+        "pf_label": "FINITE",
+        "net_r": 14.6261,
+        "expectancy_r": 0.1762,
+        "boot_ci95_exp": [
+          -0.0453,
+          0.381
+        ],
+        "max_dd_r": 7.2847,
+        "max_consec_losses": 6,
+        "total_cost_usd": 55.61,
+        "total_cost_r": 4.5633,
+        "signals_per_day": 1.2,
+        "filled_per_day": 0.91,
+        "active_days": 91,
+        "avg_risk_usd": 13.84
+      },
+      "FROZEN_UNSEEN": {
+        "raw_signals": 13,
+        "filled_trades": 13,
+        "fill_rate_pct": 100.0,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 7,
+        "losses": 6,
+        "win_rate_pct": 53.85,
+        "wilson_ci95_wr": [
+          29.14,
+          76.79
+        ],
+        "sl_hit_rate_pct": 46.15,
+        "profit_factor": 1.516,
+        "pf_label": "FINITE",
+        "net_r": 3.2276,
+        "expectancy_r": 0.2483,
+        "boot_ci95_exp": [
+          -0.4115,
+          0.8373
+        ],
+        "max_dd_r": 3.122,
+        "max_consec_losses": 3,
+        "total_cost_usd": 8.71,
+        "total_cost_r": 0.569,
+        "signals_per_day": 0.93,
+        "filled_per_day": 0.93,
+        "active_days": 14,
+        "avg_risk_usd": 15.96
+      },
+      "POOLED_OOS": {
+        "raw_signals": 279,
+        "filled_trades": 227,
+        "fill_rate_pct": 81.36,
+        "expired_count": 52,
+        "missed_winners": 31,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 117,
+        "losses": 110,
+        "win_rate_pct": 51.54,
+        "wilson_ci95_wr": [
+          45.07,
+          57.96
+        ],
+        "sl_hit_rate_pct": 47.58,
+        "profit_factor": 1.142,
+        "pf_label": "FINITE",
+        "net_r": 14.6824,
+        "expectancy_r": 0.0647,
+        "boot_ci95_exp": [
+          -0.0758,
+          0.1984
+        ],
+        "max_dd_r": 15.7155,
+        "max_consec_losses": 7,
+        "total_cost_usd": 152.09,
+        "total_cost_r": 10.6223,
+        "signals_per_day": 1.09,
+        "filled_per_day": 0.89,
+        "active_days": 255,
+        "avg_risk_usd": 17.2
+      },
+      "PROSPECTIVE_BIQUOTE": {
+        "raw_signals": 0,
+        "filled_trades": 0,
+        "fill_rate_pct": null,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": null,
+        "wilson_ci95_wr": null,
+        "sl_hit_rate_pct": null,
+        "profit_factor": null,
+        "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+        "net_r": 0.0,
+        "expectancy_r": null,
+        "boot_ci95_exp": null,
+        "max_dd_r": 0.0,
+        "max_consec_losses": 0,
+        "total_cost_usd": 0.0,
+        "total_cost_r": 0.0,
+        "signals_per_day": 0.0,
+        "filled_per_day": 0.0,
+        "active_days": 2,
+        "avg_risk_usd": null
+      },
+      "MONTE_CARLO_POOLED_OOS": {
+        "paths": 1000,
+        "dd_50_r": 12.96,
+        "dd_95_r": 25.18,
+        "dd_99_r": 32.48,
+        "prob_neg_end_pct": 18.2
+      },
+      "SESSION_BREAKDOWN_OOS": {
+        "LONDON": {
+          "n": 83,
+          "wr_pct": 45.78,
+          "pf": 0.937,
+          "net_r": -2.5429,
+          "dd_r": 14.3137
+        },
+        "NY_LATE": {
+          "n": 8,
+          "wr_pct": 37.5,
+          "pf": 0.491,
+          "net_r": -2.6309,
+          "dd_r": 3.8257
+        },
+        "OVERLAP": {
+          "n": 136,
+          "wr_pct": 55.88,
+          "pf": 1.343,
+          "net_r": 19.8562,
+          "dd_r": 7.0875
+        }
+      },
+      "REGIME_BREAKDOWN_OOS": {
+        "CHOP": {
+          "n": 39,
+          "wr_pct": 56.41,
+          "pf": 1.247,
+          "net_r": 4.2839,
+          "dd_r": 8.0837
+        },
+        "RANGE": {
+          "n": 72,
+          "wr_pct": 47.22,
+          "pf": 0.843,
+          "net_r": -5.7774,
+          "dd_r": 18.2499
+        },
+        "TREND": {
+          "n": 116,
+          "wr_pct": 52.59,
+          "pf": 1.329,
+          "net_r": 16.1759,
+          "dd_r": 5.7878
+        }
+      },
+      "COST_STRESS_POOLED_OOS": {
+        "1.0x": {
+          "n": 227,
+          "wr_pct": 51.54,
+          "pf": 1.142,
+          "net_r": 14.6824,
+          "max_dd_r": 15.7155
+        },
+        "1.5x": {
+          "n": 227,
+          "wr_pct": 51.1,
+          "pf": 1.089,
+          "net_r": 9.3715,
+          "max_dd_r": 17.0732
+        },
+        "2.0x": {
+          "n": 227,
+          "wr_pct": 51.1,
+          "pf": 1.037,
+          "net_r": 4.0608,
+          "max_dd_r": 18.8142
+        }
+      }
+    },
+    "Track_D_Ollama_Unseen_Live": {
+      "model": "qwen2.5:1.5b",
+      "unseen_candidates_evaluated": 31,
+      "schema_valid_pct": 100.0,
+      "math_grounding_accuracy_pct": 100.0,
+      "agreement_with_deterministic_r5_pct": 77.42,
+      "avg_latency_ms": 7511.8,
+      "max_latency_ms": 15229.3,
+      "baseline_unseen_e4_all": {
+        "raw_signals": 31,
+        "filled_trades": 31,
+        "fill_rate_pct": 100.0,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 20,
+        "losses": 11,
+        "win_rate_pct": 64.52,
+        "wilson_ci95_wr": [
+          46.95,
+          78.88
+        ],
+        "sl_hit_rate_pct": 32.26,
+        "profit_factor": 2.299,
+        "pf_label": "FINITE",
+        "net_r": 12.1301,
+        "expectancy_r": 0.3913,
+        "boot_ci95_exp": [
+          0.0483,
+          0.7303
+        ],
+        "max_dd_r": 3.1346,
+        "max_consec_losses": 4,
+        "total_cost_usd": 20.77,
+        "total_cost_r": 1.1431,
+        "signals_per_day": 2.21,
+        "filled_per_day": 2.21,
+        "active_days": 14,
+        "avg_risk_usd": 19.8
+      },
+      "deterministic_track_c_unseen": {
+        "raw_signals": 7,
+        "filled_trades": 7,
+        "fill_rate_pct": 100.0,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 0,
+        "prevented_losers": 0,
+        "wins": 5,
+        "losses": 2,
+        "win_rate_pct": 71.43,
+        "wilson_ci95_wr": [
+          35.89,
+          91.78
+        ],
+        "sl_hit_rate_pct": 28.57,
+        "profit_factor": 3.601,
+        "pf_label": "FINITE",
+        "net_r": 5.408,
+        "expectancy_r": 0.7726,
+        "boot_ci95_exp": null,
+        "max_dd_r": 1.0435,
+        "max_consec_losses": 1,
+        "total_cost_usd": 4.69,
+        "total_cost_r": 0.292,
+        "signals_per_day": 0.5,
+        "filled_per_day": 0.5,
+        "active_days": 14,
+        "avg_risk_usd": 16.33
+      },
+      "ollama_track_d_unseen": {
+        "raw_signals": 0,
+        "filled_trades": 0,
+        "fill_rate_pct": null,
+        "expired_count": 0,
+        "missed_winners": 0,
+        "wrongly_rejected_winners": 20,
+        "prevented_losers": 10,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": null,
+        "wilson_ci95_wr": null,
+        "sl_hit_rate_pct": null,
+        "profit_factor": null,
+        "pf_label": "UNDEFINED_INSUFFICIENT_DATA",
+        "net_r": 0.0,
+        "expectancy_r": null,
+        "boot_ci95_exp": null,
+        "max_dd_r": 0.0,
+        "max_consec_losses": 0,
+        "total_cost_usd": 0.0,
+        "total_cost_r": 0.0,
+        "signals_per_day": 0.0,
+        "filled_per_day": 0.0,
+        "active_days": 14,
+        "avg_risk_usd": null
+      },
+      "delta_ai_vs_unfiltered_base": {
+        "delta_n": -31,
+        "delta_wr_pct": -64.52,
+        "delta_pf": -2.299,
+        "delta_net_r": -12.13
+      },
+      "delta_ai_vs_det_track_c": {
+        "delta_n": -7,
+        "delta_wr_pct": -71.43,
+        "delta_net_r": -5.41
+      }
+    }
+  },
+  "track_c_param_sensitivity": {
+    "baseline": {
+      "is_n": 109,
+      "is_wr": 57.8,
+      "is_pf": 1.376,
+      "is_r": 15.4055,
+      "oos_n": 159,
+      "oos_wr": 54.09,
+      "oos_pf": 1.287,
+      "oos_r": 18.9699
+    },
+    "tighter_-15pct": {
+      "is_n": 88,
+      "is_wr": 61.36,
+      "is_pf": 1.59,
+      "is_r": 17.8621,
+      "oos_n": 117,
+      "oos_wr": 56.41,
+      "oos_pf": 1.513,
+      "oos_r": 24.012
+    },
+    "looser_+15pct": {
+      "is_n": 124,
+      "is_wr": 57.26,
+      "is_pf": 1.385,
+      "is_r": 17.9098,
+      "oos_n": 197,
+      "oos_wr": 54.31,
+      "oos_pf": 1.239,
+      "oos_r": 19.497
+    }
+  }
+}

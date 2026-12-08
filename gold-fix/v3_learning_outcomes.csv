@@ -1,0 +1,2 @@
+ts_utc,key,side,grade,entry,sl,tp1,tp2,status,r_multiple,pnl_usd_001,reason
+2026-12-01 23:45:08,SELL:1796168708,SELL,V3_STAIR_BEAR,3601.07,3614.94,3580.27,3566.39,WIN_TP1,1.5,20.8,"Stair-Step 3 Red M15 Lower-Highs (-$9.60, RVOL 1.27x) broke 8-bar low $3601.07 | Verified TP1 .27 hit @ 01:05 UTC (06:05 PKT), low .63 (+208 pips / +1.5R)"

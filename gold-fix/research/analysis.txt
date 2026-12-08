@@ -1,0 +1,139 @@
+ALL n=1256 WR=32.0% exp=-0.089R tot= -111.9R PF=0.87
+A_disc n= 590 WR=32.0% exp=-0.089R tot=  -52.8R PF=0.87 /day=8.2
+B_hold n= 666 WR=32.0% exp=-0.089R tot=  -59.2R PF=0.87 /day=9.7
+
+SL count 845 | post-SL: {'continued_against': 496, 'reached_TP': 299, 'neither': 50}
+losers that first reached +1R: 179  +0.5R: 385
+median bars to SL (5m): 9.0 | SL hit within 3 bars: 0.211
+
+PRIMARY LOSS CATEGORIES (% of losses, R cost):
+  chop_low_vol                   0.4%     3.1R (0% of loss R)
+  counter_trend_wrong_dir       26.7%   234.7R (27% of loss R)
+  news_spike                     0.2%     2.0R (0% of loss R)
+  other/chop                     5.4%    47.0R (5% of loss R)
+  stop_too_tight(dir right)     35.4%   310.8R (35% of loss R)
+  wrong_dir_with_trend          31.8%   280.0R (32% of loss R)
+
+SECONDARY TAGS among SL trades:
+  against D1&H4                               45.4% of SLs
+  wrong premium/discount                      39.3% of SLs
+  weak displacement <0.3ATR                   78.1% of SLs
+  SL <0.5 ATR                                 41.4% of SLs
+  late NY/Asia                                56.6% of SLs
+  entry >1ATR from sweep                       7.1% of SLs
+  low vol (atr_r<0.8)                         14.0% of SLs
+  reached +1R then SL (TP too far / no BE)    21.2% of SLs
+  next liquidity <1R away                     74.0% of SLs
+  minor sweep                                 83.7% of SLs
+  late fill (>6 bars)                          6.2% of SLs
+
+BUCKETS (disc | holdout):
+-- session
+   Asia             n= 228 WR=29.4% exp=-0.165R tot=  -37.6R PF=0.78 | n= 272 WR=36.4% exp=+0.045R tot=  +12.3R PF=1.07
+   LateNY           n= 101 WR=33.7% exp=-0.069R tot=   -7.0R PF=0.90 | n= 109 WR=26.6% exp=-0.288R tot=  -31.4R PF=0.62
+   London           n= 134 WR=32.1% exp=-0.086R tot=  -11.5R PF=0.88 | n= 133 WR=30.1% exp=-0.139R tot=  -18.5R PF=0.81
+   NY               n= 127 WR=35.4% exp=+0.026R tot=   +3.3R PF=1.04 | n= 152 WR=29.6% exp=-0.142R tot=  -21.6R PF=0.80
+-- side
+   BUY              n= 305 WR=25.6% exp=-0.284R tot=  -86.7R PF=0.63 | n= 343 WR=29.2% exp=-0.161R tot=  -55.4R PF=0.78
+   SELL             n= 285 WR=38.9% exp=+0.119R tot=  +34.0R PF=1.19 | n= 323 WR=35.0% exp=-0.012R tot=   -3.8R PF=0.98
+-- with_d1
+   False            n= 298 WR=30.5% exp=-0.136R tot=  -40.4R PF=0.81 | n= 336 WR=28.0% exp=-0.202R tot=  -68.0R PF=0.73
+   True             n= 292 WR=33.6% exp=-0.042R tot=  -12.4R PF=0.94 | n= 330 WR=36.1% exp=+0.027R tot=   +8.8R PF=1.04
+-- with_h4
+   False            n= 326 WR=31.0% exp=-0.126R tot=  -41.1R PF=0.82 | n= 355 WR=30.7% exp=-0.130R tot=  -46.2R PF=0.82
+   True             n= 264 WR=33.3% exp=-0.044R tot=  -11.6R PF=0.94 | n= 311 WR=33.4% exp=-0.042R tot=  -13.0R PF=0.94
+-- with_h1
+   False            n= 379 WR=28.8% exp=-0.195R tot=  -73.8R PF=0.74 | n= 428 WR=31.1% exp=-0.116R tot=  -49.6R PF=0.84
+   True             n= 211 WR=37.9% exp=+0.100R tot=  +21.1R PF=1.16 | n= 238 WR=33.6% exp=-0.040R tot=   -9.6R PF=0.94
+-- sweep
+   major            n=  81 WR=27.2% exp=-0.302R tot=  -24.5R PF=0.60 | n= 115 WR=30.4% exp=-0.151R tot=  -17.4R PF=0.79
+   minor            n= 509 WR=32.8% exp=-0.056R tot=  -28.3R PF=0.92 | n= 551 WR=32.3% exp=-0.076R tot=  -41.8R PF=0.89
+-- level
+   ASH              n=  18 WR=44.4% exp=+0.220R tot=   +4.0R PF=1.38 | n=  25 WR=24.0% exp=-0.319R tot=   -8.0R PF=0.60
+   ASL              n=  28 WR=14.3% exp=-0.669R tot=  -18.7R PF=0.25 | n=  30 WR=23.3% exp=-0.313R tot=   -9.4R PF=0.60
+   PDH              n=  14 WR=21.4% exp=-0.397R tot=   -5.6R PF=0.51 | n=  26 WR=50.0% exp=+0.352R tot=   +9.1R PF=1.68
+   PDL              n=  21 WR=33.3% exp=-0.198R tot=   -4.2R PF=0.71 | n=  34 WR=26.5% exp=-0.269R tot=   -9.1R PF=0.65
+   minor_swing      n= 509 WR=32.8% exp=-0.056R tot=  -28.3R PF=0.92 | n= 551 WR=32.3% exp=-0.076R tot=  -41.8R PF=0.89
+-- entry_type
+   FVG_CE           n=  96 WR=31.2% exp=-0.115R tot=  -11.0R PF=0.84 | n= 106 WR=29.2% exp=-0.161R tot=  -17.0R PF=0.78
+   MSS_close        n= 269 WR=33.5% exp=-0.045R tot=  -12.2R PF=0.93 | n= 359 WR=34.5% exp=-0.016R tot=   -5.7R PF=0.98
+   OB_open          n= 225 WR=30.7% exp=-0.131R tot=  -29.5R PF=0.82 | n= 201 WR=28.9% exp=-0.181R tot=  -36.4R PF=0.75
+-- pd_ok
+   False            n= 252 WR=38.9% exp=+0.122R tot=  +30.8R PF=1.19 | n= 280 WR=34.6% exp=-0.002R tot=   -0.6R PF=1.00
+   True             n= 338 WR=26.9% exp=-0.247R tot=  -83.6R PF=0.67 | n= 386 WR=30.1% exp=-0.152R tot=  -58.6R PF=0.79
+-- dow
+   Fri              n= 105 WR=36.2% exp=+0.021R tot=   +2.2R PF=1.03 | n= 114 WR=30.7% exp=-0.155R tot=  -17.7R PF=0.78
+   Mon              n= 106 WR=25.5% exp=-0.309R tot=  -32.7R PF=0.60 | n= 115 WR=31.3% exp=-0.112R tot=  -12.9R PF=0.84
+   Sun              n=   6 WR=33.3% exp=-0.050R tot=   -0.3R PF=0.93 | n=   3 WR= 0.0% exp=-1.043R tot=   -3.1R PF=0.00
+   Thu              n= 132 WR=33.3% exp=-0.040R tot=   -5.3R PF=0.94 | n= 148 WR=34.5% exp=-0.004R tot=   -0.7R PF=0.99
+   Tue              n= 119 WR=34.5% exp=-0.004R tot=   -0.5R PF=0.99 | n= 141 WR=32.6% exp=-0.061R tot=   -8.6R PF=0.91
+   Wed              n= 122 WR=30.3% exp=-0.133R tot=  -16.2R PF=0.81 | n= 145 WR=31.0% exp=-0.112R tot=  -16.2R PF=0.84
+-- sl_atr
+   (0.0, 0.3]       n=  55 WR=41.8% exp=+0.189R tot=  +10.4R PF=1.30 | n=  47 WR=38.3% exp=+0.075R tot=   +3.5R PF=1.11
+   (0.3, 0.5]       n= 195 WR=34.4% exp=-0.014R tot=   -2.6R PF=0.98 | n= 230 WR=29.1% exp=-0.191R tot=  -43.8R PF=0.74
+   (0.5, 0.8]       n= 213 WR=25.4% exp=-0.279R tot=  -59.5R PF=0.64 | n= 266 WR=35.7% exp=+0.031R tot=   +8.3R PF=1.05
+   (0.8, 1.2]       n=  87 WR=31.0% exp=-0.109R tot=   -9.4R PF=0.85 | n=  83 WR=31.3% exp=-0.085R tot=   -7.1R PF=0.88
+   (1.2, 9.0]       n=  39 WR=46.2% exp=+0.242R tot=   +9.4R PF=1.46 | n=  40 WR=17.5% exp=-0.504R tot=  -20.2R PF=0.39
+-- disp_atr
+   (0.0, 0.1]       n= 172 WR=36.0% exp=+0.027R tot=   +4.7R PF=1.04 | n= 215 WR=33.0% exp=-0.063R tot=  -13.6R PF=0.91
+   (0.1, 0.2]       n= 179 WR=30.7% exp=-0.117R tot=  -20.9R PF=0.84 | n= 207 WR=36.7% exp=+0.052R tot=  +10.7R PF=1.08
+   (0.2, 0.3]       n= 100 WR=27.0% exp=-0.225R tot=  -22.5R PF=0.70 | n= 115 WR=28.7% exp=-0.192R tot=  -22.1R PF=0.74
+   (0.3, 0.5]       n=  82 WR=31.7% exp=-0.100R tot=   -8.2R PF=0.86 | n=  95 WR=27.4% exp=-0.202R tot=  -19.2R PF=0.73
+   (0.5, 9.0]       n=  54 WR=33.3% exp=-0.106R tot=   -5.7R PF=0.84 | n=  34 WR=20.6% exp=-0.440R tot=  -14.9R PF=0.46
+-- depth_atr
+   (0.0, 0.1]       n= 224 WR=32.6% exp=-0.071R tot=  -16.0R PF=0.90 | n= 240 WR=30.8% exp=-0.136R tot=  -32.7R PF=0.81
+   (0.1, 0.25]      n= 230 WR=30.9% exp=-0.123R tot=  -28.3R PF=0.83 | n= 264 WR=35.2% exp=+0.010R tot=   +2.7R PF=1.02
+   (0.25, 0.5]      n= 101 WR=31.7% exp=-0.079R tot=   -8.0R PF=0.89 | n= 127 WR=30.7% exp=-0.110R tot=  -14.0R PF=0.85
+   (0.5, 9.0]       n=  35 WR=37.1% exp=-0.013R tot=   -0.5R PF=0.98 | n=  35 WR=20.0% exp=-0.433R tot=  -15.2R PF=0.46
+-- mss_age
+   (0, 2]           n= 419 WR=33.2% exp=-0.057R tot=  -23.9R PF=0.92 | n= 508 WR=32.3% exp=-0.085R tot=  -43.3R PF=0.88
+   (2, 5]           n= 102 WR=28.4% exp=-0.183R tot=  -18.7R PF=0.75 | n=  96 WR=31.2% exp=-0.096R tot=   -9.2R PF=0.87
+   (5, 9]           n=  46 WR=28.3% exp=-0.190R tot=   -8.7R PF=0.74 | n=  38 WR=34.2% exp=-0.013R tot=   -0.5R PF=0.98
+   (9, 18]          n=  23 WR=34.8% exp=-0.060R tot=   -1.4R PF=0.91 | n=  24 WR=25.0% exp=-0.260R tot=   -6.2R PF=0.66
+-- atr_r
+   (0.0, 0.8]       n= 100 WR=28.0% exp=-0.222R tot=  -22.2R PF=0.70 | n=  72 WR=36.1% exp=+0.026R tot=   +1.9R PF=1.04
+   (0.8, 1.2]       n= 353 WR=32.6% exp=-0.072R tot=  -25.6R PF=0.90 | n= 431 WR=32.3% exp=-0.076R tot=  -32.6R PF=0.89
+   (1.2, 1.6]       n= 101 WR=33.7% exp=-0.040R tot=   -4.0R PF=0.94 | n= 154 WR=31.2% exp=-0.125R tot=  -19.2R PF=0.82
+   (1.6, 9.0]       n=  36 WR=33.3% exp=-0.027R tot=   -1.0R PF=0.96 | n=   9 WR= 0.0% exp=-1.030R tot=   -9.3R PF=0.00
+-- news
+   (-1.0, 30.0]     n=   3 WR=100.0% exp=+1.550R tot=   +4.7R PF=-inf | n=   4 WR=50.0% exp=+0.472R tot=   +1.9R PF=1.93
+   (30.0, 120.0]    n=   4 WR=25.0% exp=-0.285R tot=   -1.1R PF=0.63 | n=   5 WR=20.0% exp=-0.284R tot=   -1.4R PF=0.58
+   (120.0, 1000000000.0] n= 583 WR=31.7% exp=-0.097R tot=  -56.3R PF=0.86 | n= 657 WR=32.0% exp=-0.091R tot=  -59.6R PF=0.87
+-- fill_delay
+   (0, 2]           n= 473 WR=31.3% exp=-0.114R tot=  -54.0R PF=0.84 | n= 555 WR=34.1% exp=-0.028R tot=  -15.4R PF=0.96
+   (2, 6]           n=  76 WR=34.2% exp=-0.013R tot=   -1.0R PF=0.98 | n=  77 WR=20.8% exp=-0.419R tot=  -32.3R PF=0.49
+   (6, 12]          n=  41 WR=36.6% exp=+0.054R tot=   +2.2R PF=1.08 | n=  34 WR=23.5% exp=-0.338R tot=  -11.5R PF=0.58
+-- next_liq_r
+   (0, 1]           n= 423 WR=31.4% exp=-0.108R tot=  -45.5R PF=0.85 | n= 509 WR=32.8% exp=-0.066R tot=  -33.7R PF=0.90
+   (1, 2]           n=  98 WR=37.8% exp=+0.091R tot=   +9.0R PF=1.14 | n= 103 WR=28.2% exp=-0.191R tot=  -19.7R PF=0.74
+   (2, 99]          n=  66 WR=25.8% exp=-0.274R tot=  -18.1R PF=0.65 | n=  52 WR=32.7% exp=-0.072R tot=   -3.7R PF=0.90
+-- entry_from_sweep_atr
+   (0.0, 0.3]       n= 171 WR=39.2% exp=+0.121R tot=  +20.8R PF=1.19 | n= 181 WR=30.4% exp=-0.153R tot=  -27.7R PF=0.79
+   (0.3, 0.6]       n= 257 WR=26.5% exp=-0.247R tot=  -63.4R PF=0.68 | n= 316 WR=35.8% exp=+0.022R tot=   +7.0R PF=1.03
+   (0.6, 1.0]       n= 112 WR=26.8% exp=-0.235R tot=  -26.3R PF=0.69 | n= 122 WR=29.5% exp=-0.141R tot=  -17.2R PF=0.81
+   (1.0, 9.0]       n=  49 WR=49.0% exp=+0.352R tot=  +17.2R PF=1.70 | n=  47 WR=19.1% exp=-0.453R tot=  -21.3R PF=0.44
+-- pkt_hour
+   0                n=  31 WR=32.3% exp=-0.078R tot=   -2.4R PF=0.89 | n=  20 WR=30.0% exp=-0.135R tot=   -2.7R PF=0.81
+   1                n=  18 WR=22.2% exp=-0.385R tot=   -6.9R PF=0.53 | n=  28 WR=25.0% exp=-0.359R tot=  -10.0R PF=0.54
+   2                n=   1 WR= 0.0% exp=-1.097R tot=   -1.1R PF=0.00 | n=   2 WR= 0.0% exp=-1.074R tot=   -2.1R PF=0.00
+   3                n=  25 WR=20.0% exp=-0.440R tot=  -11.0R PF=0.47 | n=  35 WR=45.7% exp=+0.319R tot=  +11.2R PF=1.56
+   4                n=  25 WR=36.0% exp=+0.035R tot=   +0.9R PF=1.05 | n=  26 WR=19.2% exp=-0.476R tot=  -12.4R PF=0.44
+   5                n=  34 WR=41.2% exp=+0.197R tot=   +6.7R PF=1.32 | n=  28 WR=39.3% exp=+0.135R tot=   +3.8R PF=1.21
+   6                n=  20 WR=35.0% exp=+0.021R tot=   +0.4R PF=1.03 | n=  30 WR=46.7% exp=+0.334R tot=  +10.0R PF=1.61
+   7                n=  22 WR=27.3% exp=-0.217R tot=   -4.8R PF=0.71 | n=  33 WR=27.3% exp=-0.215R tot=   -7.1R PF=0.71
+   8                n=  25 WR=40.0% exp=+0.092R tot=   +2.3R PF=1.15 | n=  26 WR=38.5% exp=+0.114R tot=   +3.0R PF=1.18
+   9                n=  21 WR=19.0% exp=-0.472R tot=   -9.9R PF=0.44 | n=  25 WR=36.0% exp=+0.027R tot=   +0.7R PF=1.04
+   10               n=  31 WR=22.6% exp=-0.361R tot=  -11.2R PF=0.55 | n=  44 WR=36.4% exp=+0.050R tot=   +2.2R PF=1.08
+   11               n=  25 WR=20.0% exp=-0.438R tot=  -11.0R PF=0.47 | n=  25 WR=36.0% exp=+0.039R tot=   +1.0R PF=1.06
+   12               n=  28 WR=28.6% exp=-0.181R tot=   -5.1R PF=0.76 | n=  25 WR=44.0% exp=+0.284R tot=   +7.1R PF=1.49
+   13               n=  27 WR=37.0% exp=+0.085R tot=   +2.3R PF=1.13 | n=  35 WR=34.3% exp=-0.014R tot=   -0.5R PF=0.98
+   14               n=  26 WR=34.6% exp=-0.006R tot=   -0.1R PF=0.99 | n=  20 WR=25.0% exp=-0.291R tot=   -5.8R PF=0.63
+   15               n=  23 WR=21.7% exp=-0.383R tot=   -8.8R PF=0.53 | n=  26 WR=19.2% exp=-0.470R tot=  -12.2R PF=0.44
+   16               n=  30 WR=36.7% exp=+0.008R tot=   +0.2R PF=1.01 | n=  27 WR=25.9% exp=-0.263R tot=   -7.1R PF=0.66
+   17               n=  31 WR=38.7% exp=+0.127R tot=   +3.9R PF=1.20 | n=  35 WR=31.4% exp=-0.092R tot=   -3.2R PF=0.87
+   18               n=  25 WR=24.0% exp=-0.378R tot=   -9.5R PF=0.52 | n=  34 WR=29.4% exp=-0.124R tot=   -4.2R PF=0.82
+   19               n=  21 WR=33.3% exp=-0.015R tot=   -0.3R PF=0.98 | n=  28 WR=35.7% exp=+0.044R tot=   +1.2R PF=1.07
+   20               n=  26 WR=42.3% exp=+0.259R tot=   +6.7R PF=1.45 | n=  34 WR=17.6% exp=-0.499R tot=  -17.0R PF=0.41
+   21               n=  24 WR=37.5% exp=+0.100R tot=   +2.4R PF=1.16 | n=  21 WR=38.1% exp=+0.076R tot=   +1.6R PF=1.13
+   22               n=  27 WR=33.3% exp=-0.122R tot=   -3.3R PF=0.82 | n=  31 WR=19.4% exp=-0.492R tot=  -15.2R PF=0.40
+   23               n=  24 WR=45.8% exp=+0.282R tot=   +6.8R PF=1.50 | n=  28 WR=35.7% exp=-0.045R tot=   -1.3R PF=0.93

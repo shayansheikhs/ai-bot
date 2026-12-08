@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Gold Quant Desk — Autonomous AI Agent Control Center</title>
+<link rel="icon" href="data:," />
+<style>
+  :root { --bg:#0b0f17; --card:#131a26; --border:#243045; --text:#e6edf7; --muted:#91a0b8; --ok:#22c55e; --warn:#f59e0b; --bad:#ef4444; --acc:#38bdf8; }
+  * { box-sizing: border-box; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+  body { margin:0; background:var(--bg); color:var(--text); font-size:13px; }
+  header { padding:14px 20px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; background:#0f1520; }
+  h1 { margin:0; font-size:16px; letter-spacing:0.3px; }
+  .pill { padding:4px 10px; border-radius:999px; font-size:11px; font-weight:600; background:#1e293b; border:1px solid var(--border); }
+  .ok { color:var(--ok); border-color:#14532d; background:#052e16; }
+  .warn { color:var(--warn); }
+  .bad { color:var(--bad); border-color:#7f1d1d; background:#450a0a; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(330px, 1fr)); gap:12px; padding:14px 18px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+  .card h2 { margin:0 0 8px 0; font-size:13px; color:var(--acc); text-transform:uppercase; letter-spacing:0.6px; }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  th, td { padding:5px 6px; border-bottom:1px solid #1c2636; text-align:left; vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  .kv { display:grid; grid-template-columns:1fr auto; gap:4px 10px; font-size:12px; }
+  .kv span.k { color:var(--muted); }
+  .mono { font-family: ui-monospace, Consolas, monospace; font-size:11px; }
+  .scroll { max-height:220px; overflow:auto; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Autonomous AI Agent Control Center <span style="color:var(--muted);font-weight:400;">| Shadow Lab (:5046) • Baseline SCALPER_ONLY v4.1 (:5045) Preserved</span></h1>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center;">
+    <span id="pill-ai" class="pill">Checking Ollama...</span>
+    <span id="pill-ram" class="pill">RAM: —</span>
+    <span id="pill-updated" class="pill">Syncing...</span>
+  </div>
+</header>
+
+<div class="grid">
+  <div class="card">
+    <h2>1. Connected AI Model &amp; Latency</h2>
+    <div id="box-model" class="kv">Loading...</div>
+  </div>
+  <div class="card">
+    <h2>2. System Resources &amp; Scanner SLA</h2>
+    <div id="box-sys" class="kv">Loading...</div>
+  </div>
+  <div class="card">
+    <h2>3. Live Baseline vs. Shadow Paper Execution</h2>
+    <div id="box-live-cmp" class="kv">Loading...</div>
+  </div>
+  <div class="card">
+    <h2>4. Daily 10-Signal Target vs. Actuals</h2>
+    <div id="box-target" class="kv">Loading...</div>
+  </div>
+
+  <div class="card">
+    <h2>5. Upcoming Pre-Signal Setups &amp; Scenarios (A / B)</h2>
+    <div id="box-scenarios" style="margin-bottom:8px;">Loading live scenarios...</div>
+    <div class="scroll"><table id="tbl-setups"><thead><tr><th>Side</th><th>Ready</th><th>Trigger</th><th>RVOL/Risk</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>6. Pre-Signal 10-Role Validations &amp; Rejections</h2>
+    <div class="scroll"><table id="tbl-vals"><thead><tr><th>Mode</th><th>Side</th><th>Action</th><th>Engine</th><th>Reason</th></tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <h2>7. Autonomous Agent Task Queue</h2>
+    <div class="scroll"><table id="tbl-tasks"><thead><tr><th>ID</th><th>Agent</th><th>Task</th><th>Status</th><th>Retries</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>8. Real Tool Executions &amp; RBAC Audit</h2>
+    <div class="scroll"><table id="tbl-tools"><thead><tr><th>Agent</th><th>Tool</th><th>Allowed</th><th>ms</th></tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <h2>9. Agent Findings &amp; Research Memory</h2>
+    <div class="scroll"><table id="tbl-findings"><thead><tr><th>Agent</th><th>Category</th><th>Finding</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>10. Incident Investigations &amp; Self-Healing</h2>
+    <div class="scroll"><table id="tbl-incidents"><thead><tr><th>Code</th><th>Severity</th><th>Safe</th><th>Root Cause</th></tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <h2>11. Autonomous SL Root-Cause Audit</h2>
+    <div class="scroll"><table id="tbl-sl"><thead><tr><th>Ref</th><th>Net R</th><th>Class</th><th>Root Cause</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>12. Proposed Sandbox Patches &amp; Independent QA</h2>
+    <div class="scroll"><table id="tbl-qa"><thead><tr><th>Author</th><th>Target</th><th>QA Status</th><th>Human Gate</th></tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <h2>13. 6-Track Live Comparative Paper (A–F) &amp; Duration</h2>
+    <div id="box-dur" class="kv" style="margin-bottom:8px;">Loading durations...</div>
+    <div class="scroll"><table id="tbl-tracks"><thead><tr><th>Track</th><th>Closed</th><th>PF Label</th><th>Net R</th><th>Wilson 95% CI</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>14. Missed 4 Moves &amp; Expired Entries Forensic</h2>
+    <div class="scroll"><table id="tbl-missed"><thead><tr><th>Event / Signal</th><th>Pts / Miss</th><th>Classification / Outcome</th></tr></thead><tbody></tbody></table></div>
+  </div>
+
+  <div class="card">
+    <h2>15. 100-Task AI Benchmark, Hallucination &amp; Verification</h2>
+    <div class="scroll"><table id="tbl-bench100"><thead><tr><th>System</th><th>N</th><th>Acc %</th><th>Halluc %</th><th>P50 ms</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>16. Experiment Registry &amp; 7-TF Archive Integrity</h2>
+    <div id="box-gaps" class="kv" style="margin-bottom:8px;">Loading archive gaps...</div>
+    <div class="scroll"><table id="tbl-exps"><thead><tr><th>Strategy</th><th>IS PF</th><th>OOS1 PF</th><th>OOS2 PF</th><th>Verdict</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</div>
+
+<script>
+const esc = (s) => String(s ?? "").replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+async function refresh() {
+  try {
+    const [ov, tk, tl, st, iv, p4] = await Promise.all([
+      fetch('/api/overview').then(r=>r.json()),
+      fetch('/api/tasks').then(r=>r.json()),
+      fetch('/api/tools').then(r=>r.json()),
+      fetch('/api/setups').then(r=>r.json()),
+      fetch('/api/investigations').then(r=>r.json()),
+      fetch('/api/phase4').then(r=>r.json()).catch(()=>({})),
+    ]);
+    const ol = ov.ollama || {};
+    const pAi = document.getElementById('pill-ai');
+    pAi.textContent = ol.available ? `OLLAMA LIVE (${(ol.models||[]).join(', ')})` : 'OLLAMA OFFLINE';
+    pAi.className = 'pill ' + (ol.available ? 'ok' : 'bad');
+
+    const ht = ov.host_telemetry || {};
+    document.getElementById('pill-ram').textContent = `CPU ${ht.cpu_pct ?? '?'}% | Free RAM ${ht.free_gb ?? '?'} / ${ht.total_gb ?? '?'} GB`;
+    document.getElementById('pill-updated').textContent = `Sync ${new Date().toLocaleTimeString()}`;
+
+    const resList = (ov.model_benchmark && ov.model_benchmark.results) || [];
+    const primary = resList.find(x => String(x.model).startsWith('qwen2.5:1.5b')) || resList[0] || {};
+    const ws = primary.warm_speed || {};
+    document.getElementById('box-model').innerHTML = [
+      ['Endpoint', ol.endpoint || 'http://127.0.0.1:11434'],
+      ['Installed Models', (ol.models || []).join(', ') || 'None'],
+      ['Primary Model Benchmark', primary.model || 'Pending'],
+      ['Generation / Prompt Speed', ws.gen_tok_s ? `${ws.gen_tok_s} tok/s | ${ws.prompt_tok_s} prompt tok/s` : 'Unmeasured'],
+      ['JSON / Tool-Call Verified', primary.json_schema_passes_of_5 != null ? `${primary.json_schema_passes_of_5}/5 JSON | Tool=${primary.tool_call_ok}` : 'Pending'],
+      ['Memory History (SQLite Rows)', `Vals=${ov.memory_stats?.validations_total ?? 0}, Tasks=${ov.memory_stats?.tasks_total ?? 0}, Tools=${ov.memory_stats?.tool_executions_total ?? 0}`],
+    ].map(([k,v]) => `<span class="k">${esc(k)}</span><span class="mono">${esc(v)}</span>`).join('');
+
+    const cs = ov.continuous_shadow || {};
+    const ft = ov.forward_test_baseline || {};
+    document.getElementById('box-sys').innerHTML = [
+      ['CPU Load / Free RAM', `${ht.cpu_pct ?? '?'}% | ${ht.free_gb ?? '?'} GB / ${ht.total_gb ?? '?'} GB`],
+      ['Det / Full E2E Signal Latency', `${cs.scanner_det_avg_ms ?? '—'} ms det | ${cs.e2e_signal_latency_avg_ms ?? '—'} ms e2e`],
+      ['Async LLM Advisory Latency', `${cs.async_llm_last_ms ?? ws.elapsed_ms ?? '—'} ms (Off critical path)`],
+      ['Missed Entries (Runaway)', `${cs.missed_entries_actual_price_runaway ?? 0}`],
+      ['Live Tick (Biquote)', cs.live_tick ? `${cs.live_tick.bid} / ${cs.live_tick.ask} ($${cs.live_tick.spread})` : 'Syncing...'],
+      ['Baseline 4h Run Scans', `${ft.run_id || '—'} | Scans=${ft.total_scans ?? 0} (WAIT=${ft.wait_decisions ?? 0})`],
+    ].map(([k,v]) => `<span class="k">${esc(k)}</span><span class="mono">${esc(v)}</span>`).join('');
+
+    const bl = cs.baseline_live_paper || {};
+    const sh = cs.shadow_ai_live_paper || {};
+    const histOOS = (ov.shadow_historical_ab && ov.shadow_historical_ab['18m_oos']) || {};
+    const b18 = histOOS.baseline_s1 || {};
+    const s18 = histOOS.shadow_approved_s1 || {};
+    document.getElementById('box-live-cmp').innerHTML = [
+      ['Live Paper Baseline', bl.closed_trades ? `${bl.closed_trades} closed (${bl.net_r}R, DD ${bl.max_dd_r}R)` : `INSUFFICIENT DATA (Sig=${bl.signals_emitted ?? 0}, Exp=${bl.expired_count ?? 0}, Closed=0)`],
+      ['Live Paper Shadow AI', sh.closed_trades ? `${sh.closed_trades} closed (${sh.net_r}R, DD ${sh.max_dd_r}R)` : `INSUFFICIENT DATA (Sig=${sh.signals_emitted ?? 0}, Exp=${sh.expired_count ?? 0}, Closed=0)`],
+      ['18M OOS Baseline S1', `${b18.trades ?? '—'} trades | PF ${b18.profit_factor ?? '—'} | Net ${b18.net_r ?? '—'}R`],
+      ['18M OOS Advisory Shadow', `${s18.trades ?? '—'} trades | PF ${s18.profit_factor ?? '—'} | Net ${s18.net_r ?? '—'}R`],
+      ['Continuous Monitor Cycles', `${cs.cycles_completed ?? 0} (${cs.service_status || 'Starting'})`],
+    ].map(([k,v]) => `<span class="k">${esc(k)}</span><span class="mono">${esc(v)}</span>`).join('');
+
+    const t10 = ov.daily_10_target_research || {};
+    document.getElementById('box-target').innerHTML = [
+      ['Research Target (Non-Forced)', '8–12 signals/day (Research Goal Only)'],
+      ['Production Strategy (Frozen v4.1)', 'SCALPER_ONLY / S1_M5_DISP_ACTIVE (~1.09–1.12 sig/day)'],
+      ['Live Forward Signal Count', `BUY=${ft.buy_signals ?? 0}, SELL=${ft.sell_signals ?? 0}, WAIT=${ft.wait_decisions ?? 0}`],
+      ['All-6 V2 OOS Frequency / PF', `${t10.all_6_v2_oos_sig_per_day ?? '—'} sig/d | PF ${t10.all_6_v2_oos_pf ?? '—'} (${t10.all_6_v2_oos_net_r ?? '—'}R)`],
+      ['10-Daily Safeness Verdict', String(t10.target_8_to_12_daily_signals_safely_achievable ?? 'false').toUpperCase()],
+    ].map(([k,v]) => `<span class="k">${esc(k)}</span><span class="mono">${esc(v)}</span>`).join('');
+
+    const scList = st.conditional_scenarios || [];
+    document.getElementById('box-scenarios').innerHTML = scList.length
+      ? scList.map(s => {
+          const ag = s.ai_gate || {};
+          const dec = String(ag.decision || 'WAIT');
+          const cls = dec === 'TAKE' ? 'ok' : (dec === 'SKIP' ? 'bad' : 'warn');
+          return `<div style="border:1px solid #243045;border-radius:6px;padding:6px 8px;margin-bottom:6px;background:#0f1520;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+              <b>${esc(s.title)}</b>
+              <span class="pill ${cls}">AI: ${esc(dec)} (${esc(s.status)})</span>
+            </div>
+            <div class="mono" style="margin-top:3px;color:#91a0b8;">Zone $${esc(s.zone_low)}–$${esc(s.zone_high)} | SL $${esc(s.sl)} | TP1 $${esc(s.tp1)} | TP2 $${esc(s.tp2)} | Inval $${esc(s.invalidation)}</div>
+            <div style="margin-top:2px;font-size:11px;color:#e6edf7;">${esc(s.verdict)}</div>
+          </div>`;
+        }).join('')
+      : '<div class="mono" style="color:#91a0b8;">Waiting for Gold Desk (:5045) live scenarios...</div>';
+
+    document.querySelector('#tbl-setups tbody').innerHTML = (st.upcoming_setups||[]).slice(0,8).map(x =>
+      `<tr><td><b>${esc(x.side)}</b></td><td>${x.readiness_score}</td><td class="mono">${x.trigger_price}</td><td class="mono">${esc(JSON.parse(x.analysis_json||'{}').false_breakout_risk)}</td><td>${esc(x.status)}</td></tr>`
+    ).join('');
+
+    document.querySelector('#tbl-vals tbody').innerHTML = (st.validations||[]).slice(0,10).map(x =>
+      `<tr><td class="mono">${esc(x.run_mode)}</td><td>${esc(x.side||'—')}</td><td>${esc(x.shadow_action)}</td><td class="mono">${esc(x.engine_mode)}</td><td>${esc(x.reason)}</td></tr>`
+    ).join('');
+
+    document.querySelector('#tbl-tasks tbody').innerHTML = (tk.tasks||[]).slice(0,10).map(x =>
+      `<tr><td>#${x.id}</td><td class="mono">${esc(x.assigned_agent)}</td><td>${esc(x.task_type)}</td><td><b>${esc(x.status)}</b></td><td>${x.retries}/${x.max_retries}</td></tr>`
+    ).join('');
+
+    document.querySelector('#tbl-tools tbody').innerHTML = (tl.tool_executions||[]).slice(0,12).map(x =>
+      `<tr><td class="mono">${esc(x.agent_name)}</td><td class="mono">${esc(x.tool_name)}</td><td>${x.allowed ? 'ALLOW' : '<span class="bad">DENY</span>'}</td><td>${x.latency_ms}</td></tr>`
+    ).join('');
+
+    document.querySelector('#tbl-findings tbody').innerHTML = (tk.findings||[]).slice(0,8).map(x =>
+      `<tr><td class="mono">${esc(x.agent_name)}</td><td>${esc(x.category)}</td><td>${esc(x.summary)}</td></tr>`
+    ).join('');
+
+    document.querySelector('#tbl-incidents tbody').innerHTML = (iv.incidents||[]).slice(0,8).map(x =>
+      `<tr><td class="mono">${esc(x.incident_code)}</td><td>${esc(x.severity)}</td><td>${x.verified_safe ? 'SAFE' : 'NO'}</td><td>${esc(x.root_cause)}</td></tr>`
+    ).join('');
+
+    document.querySelector('#tbl-sl tbody').innerHTML = (iv.sl_investigations||[]).slice(0,8).map(x =>
+      `<tr><td class="mono">${esc(x.trade_ref)}</td><td>${x.net_r}R</td><td><b>${esc(x.classification)}</b></td><td>${esc(x.root_cause)}</td></tr>`
+    ).join('');
+
+    document.querySelector('#tbl-qa tbody').innerHTML = (iv.patches||[]).slice(0,8).map(x =>
+      `<tr><td class="mono">${esc(x.author_agent)}</td><td class="mono">${esc(x.target_path)}</td><td><b>${esc(x.qa_status)}</b></td><td>${x.requires_human_approval ? 'REQUIRED' : 'No'}</td></tr>`
+    ).join('');
+
+    const durCur = (p4.active_market_durations || {}).current_run || {};
+    const durOrig = (p4.active_market_durations || {}).audited_orig_4h || {};
+    const rejEntries = Object.entries(p4.strategy_rejection_reasons || {}).map(([k,v])=>`${v}x: ${k}`).slice(0,2).join(' | ');
+    document.getElementById('box-dur').innerHTML = [
+      ['Active 24h Run (Wall / Active / Verified)', `${durCur.wall_clock_elapsed_min ?? '—'}m / ${durCur.market_active_duration_min ?? '—'}m / ${durCur.verified_observation_duration_min ?? '—'}m (Target ${durCur.target_min ?? '—'}m)`],
+      ['Audited Orig 4h Run', `${durOrig.run_id ?? '—'}: ${durOrig.active_scans_min ?? '—'}m -> ${durOrig.reclassified ?? ''}`],
+      ['Top Live Rejections', rejEntries || 'None'],
+    ].map(([k,v]) => `<span class="k">${esc(k)}</span><span class="mono">${esc(v)}</span>`).join('');
+
+    document.querySelector('#tbl-tracks tbody').innerHTML = Object.entries(p4.six_track_live_paper || {}).map(([tn, tm]) =>
+      `<tr><td class="mono">${esc(tn)}</td><td>${tm.closed_trades ?? 0}</td><td>${esc(tm.profit_factor_label)}</td><td>${tm.net_r ?? 0}R</td><td class="mono">${tm.win_rate_ci95_pct ? esc(tm.win_rate_ci95_pct.join('..'))+'%' : 'N<30'}</td></tr>`
+    ).join('');
+
+    const mmRows = (p4.missed_movement_investigations || []).map(e =>
+      `<tr><td class="mono">${esc(e.move_id)}</td><td>+${e.move_pts}</td><td>${esc(e.forensic_classification)}</td></tr>`
+    );
+    const expRows = (p4.expired_entry_investigations || []).map(e =>
+      `<tr><td class="mono">${esc(e.signal_id)}</td><td>Miss $${e.miss_gap_to_limit_usd}</td><td>${esc(e.status)} (Post TP1=${e.tp1_reached_after_signal})</td></tr>`
+    );
+    document.querySelector('#tbl-missed tbody').innerHTML = [...expRows, ...mmRows].join('') || '<tr><td colspan="3">Pending telemetry</td></tr>';
+
+    document.querySelector('#tbl-bench100 tbody').innerHTML = (p4.ai_benchmark_100 || []).map(b =>
+      b.skipped ? `<tr><td class="mono">${esc(b.system||b.model)}</td><td colspan="4">Skipped: ${esc(b.reason)}</td></tr>`
+      : `<tr><td class="mono">${esc(b.system)}</td><td>${b.tasks_evaluated}</td><td><b>${b.accuracy_pct}%</b></td><td>${b.hallucination_rate_pct}%</td><td>${b.p50_latency_ms}</td></tr>`
+    ).join('') || '<tr><td colspan="5">100-task benchmark running...</td></tr>';
+
+    const dh = p4.data_gaps_and_health || {};
+    const wu = dh.warmup_status || {};
+    const tfs = dh.timeframes || {};
+    const gapStr = Object.entries(tfs).map(([tf,r]) => `${tf}:${r.bars}(gap:${r.unexpected_gaps})`).join(' ');
+    document.getElementById('box-gaps').innerHTML = [
+      ['7-TF Archive Bars & Gaps', gapStr || 'Pending'],
+      ['Warmup Readiness', `M1=${wu.m1_bars ?? '?'} (Feasible=${wu.m1_multi_month_feasible}), H4=${wu.h4_bars ?? '?'} (${wu.h4_bars_remaining_for_200 ?? '?'} left for EMA200)`],
+    ].map(([k,v]) => `<span class="k">${esc(k)}</span><span class="mono">${esc(v)}</span>`).join('');
+
+    document.querySelector('#tbl-exps tbody').innerHTML = (p4.historical_experiments || []).slice(0,10).map(e =>
+      `<tr><td class="mono">${esc(e.strategy_name)}</td><td>${e.is_pf ?? '—'}</td><td>${e.oos1_pf ?? '—'}</td><td>${e.oos2_pf ?? '—'}</td><td><b>${esc(e.verdict)}</b></td></tr>`
+    ).join('');
+  } catch (e) { console.error(e); }
+}
+refresh();
+setInterval(refresh, 5000);
+</script>
+</body>
+</html>

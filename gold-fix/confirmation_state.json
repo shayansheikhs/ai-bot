@@ -1,0 +1,46 @@
+{
+  "XAUUSD:BUY:SWEEP_MSS_FVG_RETEST": {
+    "setup_id": "XAUUSD:BUY:SWEEP_MSS_FVG_RETEST:NONE",
+    "state": "EXPIRED",
+    "previous_state": "EXPIRED",
+    "scan_count": 3995,
+    "created_at_ts": 1796339169,
+    "retest_at_ts": null,
+    "confirmed_at_ts": null,
+    "transition_legal": false,
+    "duplicate_blocked": false,
+    "transition_history": [
+      "IDLE",
+      "EXPIRED"
+    ],
+    "stages_completed": [],
+    "blockers": [
+      "TERMINAL_EXPIRED_CANNOT_RESURRECT"
+    ],
+    "updated_utc": "2026-12-08T17:17:21Z"
+  },
+  "XAUUSD:SELL:SWEEP_MSS_FVG_RETEST": {
+    "setup_id": "XAUUSD:SELL:SWEEP_MSS_FVG_RETEST:NONE",
+    "state": "EXPIRED",
+    "previous_state": "EXPIRED",
+    "scan_count": 3997,
+    "created_at_ts": 1796339169,
+    "retest_at_ts": null,
+    "confirmed_at_ts": null,
+    "transition_legal": false,
+    "duplicate_blocked": false,
+    "transition_history": [
+      "IDLE",
+      "ENTRY_CONFIRMED",
+      "RETEST_PENDING",
+      "ENTRY_CONFIRMED",
+      "IDLE",
+      "EXPIRED"
+    ],
+    "stages_completed": [],
+    "blockers": [
+      "TERMINAL_EXPIRED_CANNOT_RESURRECT"
+    ],
+    "updated_utc": "2026-12-08T17:17:21Z"
+  }
+}

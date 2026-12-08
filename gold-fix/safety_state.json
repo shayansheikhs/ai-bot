@@ -1,0 +1,14 @@
+{
+  "emergency_stop": false,
+  "emergency_reason": "Manual confirmed UI recovery",
+  "emergency_updated_utc": "2026-12-07T18:08:20Z",
+  "analysis_only_mode": true,
+  "fail_closed": false,
+  "notifications": {
+    "confirmed_setups": true,
+    "liquidity_sweeps": true,
+    "invalidation": true,
+    "sl_tp": true,
+    "news_pre_alert": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "SINGLE_TP2": {
+    "classification": "BIQUOTE_PROSPECTIVE_PARITY_REPLAY",
+    "backtest": {
+      "filled_trades": 2,
+      "net_r": 2.7428,
+      "profit_factor": null,
+      "overlaps": 0
+    },
+    "shadow_paper_engine": {
+      "filled_trades": 2,
+      "closed_trades": 2,
+      "net_r": 2.7428,
+      "profit_factor": null
+    },
+    "exact_trade_count_match": true,
+    "exact_net_r_match": true
+  },
+  "PROD_FORWARD_50_15R": {
+    "classification": "BIQUOTE_PROSPECTIVE_PARITY_REPLAY",
+    "backtest": {
+      "filled_trades": 2,
+      "net_r": 2.855,
+      "profit_factor": null,
+      "overlaps": 0
+    },
+    "shadow_paper_engine": {
+      "filled_trades": 2,
+      "closed_trades": 2,
+      "net_r": 2.855,
+      "profit_factor": null
+    },
+    "exact_trade_count_match": true,
+    "exact_net_r_match": true
+  },
+  "PARTIAL_BE_V4": {
+    "classification": "BIQUOTE_PROSPECTIVE_PARITY_REPLAY",
+    "backtest": {
+      "filled_trades": 2,
+      "net_r": 2.1812,
+      "profit_factor": null,
+      "overlaps": 0
+    },
+    "shadow_paper_engine": {
+      "filled_trades": 2,
+      "closed_trades": 2,
+      "net_r": 2.1812,
+      "profit_factor": null
+    },
+    "exact_trade_count_match": true,
+    "exact_net_r_match": true
+  }
+}

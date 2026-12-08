@@ -1,0 +1,70 @@
+# Gold Quant Signal Bot Configuration
+# Overrides matching UPPERCASE keys in gold_config.py when loaded.
+
+instrument: XAU_USD
+signals_only_mode: true   # Safe default: signals & analysis only (real-money execution disabled)
+oanda_env: practice       # practice-only enforced
+
+time:
+  display_timezone: Asia/Karachi
+  ict_timezone: America/New_York
+  trading_day_boundary: 18:00_ny   # 18:00_ny | 00:00_utc
+  killzone_preset: ict_ny          # legacy_desk | ict_ny | ny_am_0830_1100
+  require_killzone: false          # Proven 20d Config D: N=13, Win 61.5%, PF 3.08, +8.42R, DD 1.03R (rollover & news still blocked)
+
+smc:
+  definition_profile: loose        # strict | loose
+  require_4h_trend_strict: true    # Block 4H NEUTRAL chop
+  allow_major_reversals: false     # Block counter-trend top/bottom knife catching
+  enable_sweep_mss_reversal: true
+  enable_cont_bos: true
+  enable_cont_bos_pullback: true
+  enable_cont_int_sw: false
+  enable_cont_fvg_pb: false
+  runway_include_m15_swings: false
+  liquidity_runway_on_continuation: false
+  swing_n_m5: 3
+  swing_n_m15: 3
+  swing_n_h1: 5
+  swing_n_h4: 5
+  swing_internal_n: 2
+  swing_external_n: 5
+  displacement_atr_mult_loose: 1.2
+  displacement_atr_mult_strict: 1.5
+  displacement_body_range_min: 0.6
+  fvg_min_atr: 0.30
+  fvg_expire_bars: 100
+  ob_zone_mode: body               # body | full | body_wick_open
+  ob_invalidation_mode: mt         # mt | far_edge
+  liquidity_eq_tol_atr: 0.10
+  liquidity_sweep_min_atr: 0.05
+
+filters:
+  news_before_min: 30
+  news_after_min: 60
+  spread_median_mult: 2.0
+  adx_trend_min: 20.0
+  enable_ict_strategies: true
+  vwap_hard_gate: false            # Proven 20d Config D: VWAP advisory bonus (+10 score) instead of hard block (PF 3.08, DD 1.03R)
+  adx_hard_gate: false
+
+scoring:
+  signal_score_min: 70
+  enforce_min_score: true
+  enforce_strategy_selector: true
+
+risk:
+  max_lot_cap: 0.01
+  strict_min_lot_risk_reject: true
+  tp1_r: 2.2
+  tp2_r: 3.5
+  tp3_r: 6.0
+  min_net_rr: 1.8
+  auto_breakeven_r: 1.5
+  max_daily_loss_r: 3.0
+  max_weekly_loss_r: 5.0
+  max_portfolio_exposure_usd: 30.0
+  loss_cooldown_min: 60
+  signal_expiry_bars: 6
+  signal_expiry_atr: 0.3
+  zone_dup_overlap_enabled: true

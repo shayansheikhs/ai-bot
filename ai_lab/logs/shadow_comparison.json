@@ -1,0 +1,201 @@
+{
+  "generated_utc": "2026-12-04T16:17:10.203735+00:00",
+  "ollama_probe": {
+    "available": true,
+    "engine_mode": "OLLAMA_LIVE",
+    "endpoint": "http://127.0.0.1:11434/api/tags",
+    "models": [
+      "qwen2.5:3b",
+      "qwen2.5:0.5b",
+      "qwen2.5:1.5b"
+    ],
+    "error": null
+  },
+  "live_shadow_check": {
+    "runtime_context": {
+      "observed_utc": "2026-12-04T16:16:51.423627+00:00",
+      "symbol": "XAUUSD",
+      "production_config": "SCALPER_ONLY",
+      "strategy_version": "v4.1",
+      "strategy_version_frozen": true,
+      "real_money_execution_disabled": true,
+      "bid": 3758.069,
+      "ask": 3758.209,
+      "mid": 3758.139,
+      "spread": 0.14,
+      "tick_age_sec": 0.0,
+      "market_state": "open",
+      "data_quality_ok": true,
+      "data_quality_state": "BIQUOTE_REST_POLLING",
+      "data_quality_block_reason": null,
+      "emergency_stop": false,
+      "emergency_reason": "",
+      "news_blocked": false,
+      "calendar_status": "CLEAR",
+      "calendar_available": true,
+      "session_name": "LONDON CLOSE",
+      "in_killzone": true,
+      "is_active_session": true,
+      "market_regime": "STRONG_BULL_TREND",
+      "h4_bars": 184,
+      "h1_bars": 80,
+      "m5_bars": 60,
+      "h4_trend": "NEUTRAL",
+      "h1_trend": "BULL",
+      "atr_1h": 24.631,
+      "adx_1h": 27.32,
+      "rvol15": 1.109
+    },
+    "deterministic_scanner_latency_ms": 483.31,
+    "upcoming_setups": [
+      {
+        "side": "BUY",
+        "strategy_id": "S1_M5_DISP_ACTIVE",
+        "created_utc": "2026-12-04T16:16:56.265325+00:00",
+        "expires_utc": "2026-12-04T16:19:56.265325+00:00",
+        "ref_price": 3758.139,
+        "invalidation_move_usd": 8.62,
+        "trigger_price": 3756.084,
+        "dist_to_trigger_usd": 2.055,
+        "sl_preview": 3745.0,
+        "tp_preview": 3776.02,
+        "readiness_score": 0.918,
+        "mtf_aligned": true,
+        "h4_trend": "NEUTRAL",
+        "h1_trend": "BULL",
+        "atr_1h": 24.63,
+        "adx_1h": 27.32,
+        "rvol15": 1.109,
+        "spread_usd": 0.14,
+        "false_breakout_risk": "LOW",
+        "safety_ok": true,
+        "status": "WATCHING",
+        "det_prep_ms": 0.103,
+        "llm_advisory": null
+      },
+      {
+        "side": "SELL",
+        "strategy_id": "S1_M5_DISP_ACTIVE",
+        "created_utc": "2026-12-04T16:16:56.265325+00:00",
+        "expires_utc": "2026-12-04T16:19:56.265325+00:00",
+        "ref_price": 3758.139,
+        "invalidation_move_usd": 8.62,
+        "trigger_price": 3729.758,
+        "dist_to_trigger_usd": 28.381,
+        "sl_preview": 3740.84,
+        "tp_preview": 3709.82,
+        "readiness_score": 0.33,
+        "mtf_aligned": false,
+        "h4_trend": "NEUTRAL",
+        "h1_trend": "BULL",
+        "atr_1h": 24.63,
+        "adx_1h": 27.32,
+        "rvol15": 1.109,
+        "spread_usd": 0.14,
+        "false_breakout_risk": "ELEVATED_COUNTER_TREND",
+        "safety_ok": true,
+        "status": "STANDBY",
+        "det_prep_ms": 31.903,
+        "llm_advisory": null
+      }
+    ],
+    "baseline_live_signal": false,
+    "shadow_live_decision": {
+      "baseline_signal": false,
+      "forced_signal": false,
+      "shadow_action": "NO_SIGNAL",
+      "qa_verdict": "NO_CANDIDATE",
+      "engine_mode": "DETERMINISTIC_FAST_PATH",
+      "reason": "No baseline candidate emitted; shadow AI never forces entries.",
+      "role_scores": {},
+      "devils_advocate": {
+        "adverse_risk_score": 0.0,
+        "risks": []
+      },
+      "real_money_execution_disabled": true
+    }
+  },
+  "historical_18m_oos_comparison": {
+    "dataset": "HISTORICAL_18M_OOS",
+    "active_days": 241,
+    "baseline_s1": {
+      "trades": 263,
+      "signals_per_active_day": 1.09,
+      "win_rate_pct": 38.4,
+      "profit_factor": 1.04,
+      "expectancy_r": 0.0234,
+      "net_r": 6.16,
+      "max_dd_r": 18.38,
+      "max_losing_streak": 9
+    },
+    "shadow_approved_s1": {
+      "trades": 261,
+      "signals_per_active_day": 1.08,
+      "win_rate_pct": 38.7,
+      "profit_factor": 1.05,
+      "expectancy_r": 0.0293,
+      "net_r": 7.65,
+      "max_dd_r": 18.38,
+      "max_losing_streak": 9
+    },
+    "shadow_vetoed_subset": {
+      "trades": 2,
+      "signals_per_active_day": 0.01,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "expectancy_r": -0.7444,
+      "net_r": -1.49,
+      "max_dd_r": 1.49,
+      "max_losing_streak": 2
+    }
+  },
+  "recent_40d_comparison": {
+    "dataset": "RECENT_40D_ADVISORY",
+    "active_days": 105,
+    "baseline_s1": {
+      "trades": 118,
+      "signals_per_active_day": 1.12,
+      "win_rate_pct": 44.07,
+      "profit_factor": 1.334,
+      "expectancy_r": 0.178,
+      "net_r": 21.01,
+      "max_dd_r": 8.0,
+      "max_losing_streak": 5
+    },
+    "shadow_approved_s1": {
+      "trades": 115,
+      "signals_per_active_day": 1.1,
+      "win_rate_pct": 44.35,
+      "profit_factor": 1.356,
+      "expectancy_r": 0.19,
+      "net_r": 21.85,
+      "max_dd_r": 8.0,
+      "max_losing_streak": 5
+    },
+    "shadow_vetoed_subset": {
+      "trades": 3,
+      "signals_per_active_day": 0.03,
+      "win_rate_pct": 33.33,
+      "profit_factor": 0.433,
+      "expectancy_r": -0.2814,
+      "net_r": -0.84,
+      "max_dd_r": 1.49,
+      "max_losing_streak": 2
+    }
+  },
+  "memory_db_stats": {
+    "validations_total": 239,
+    "approved_shadow": 213,
+    "vetoed_shadow": 23,
+    "incidents_logged": 3,
+    "qa_verdicts_total": 239,
+    "tasks_total": 7,
+    "tasks_done": 7,
+    "tool_executions_total": 37,
+    "findings_total": 2,
+    "upcoming_setups_total": 4,
+    "sl_investigations_total": 6,
+    "patch_proposals_total": 2,
+    "shadow_paper_trades_total": 0
+  }
+}

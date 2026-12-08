@@ -1,0 +1,2397 @@
+{
+  "evaluated_utc": "2026-12-04T21:41:56.033556+00:00",
+  "total_tasks_suite": 100,
+  "scoring_rules": "CORRECT/WRONG/ABSTAINED per task; WRONG counted as hallucination; abstention never counted correct unless ground truth is abstention.",
+  "benchmarks": [
+    {
+      "system": "qwen2.5:1.5b",
+      "tasks_evaluated": 100,
+      "correct": 52,
+      "wrong": 48,
+      "abstained": 0,
+      "accuracy_pct": 52.0,
+      "hallucination_rate_pct": 48.0,
+      "abstention_rate_pct": 0.0,
+      "abstention_accuracy_pct": 20.0,
+      "p50_latency_ms": 12476.8,
+      "p95_latency_ms": 16430.9,
+      "p99_latency_ms": 17517.5,
+      "per_domain": {
+        "market_structure": {
+          "correct": 4,
+          "wrong": 6,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 40.0
+        },
+        "liquidity_analysis": {
+          "correct": 5,
+          "wrong": 5,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 50.0
+        },
+        "risk_mathematics": {
+          "correct": 0,
+          "wrong": 10,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 0.0
+        },
+        "entry_timing": {
+          "correct": 5,
+          "wrong": 5,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 50.0
+        },
+        "trading_statistics": {
+          "correct": 1,
+          "wrong": 9,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 10.0
+        },
+        "software_debugging": {
+          "correct": 8,
+          "wrong": 2,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 80.0
+        },
+        "contradiction_detection": {
+          "correct": 5,
+          "wrong": 5,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 50.0
+        },
+        "tool_selection": {
+          "correct": 8,
+          "wrong": 2,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 80.0
+        },
+        "evidence_grounding": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        },
+        "hallucination_abstention": {
+          "correct": 6,
+          "wrong": 4,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 60.0
+        }
+      },
+      "task_rows": [
+        {
+          "id": "MS_01",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "latency_ms": 4586.6,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_02",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "latency_ms": 1059.8,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_03",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 15457.3,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_04",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "latency_ms": 15415.4,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_05",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "latency_ms": 16566.4,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_06",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 16430.9,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_07",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 16806.1,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_08",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 1046.7,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_09",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 1234.5,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "MS_10",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 1595.5,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW"
+        },
+        {
+          "id": "LIQ_01",
+          "domain": "liquidity_analysis",
+          "outcome": "WRONG",
+          "latency_ms": 1814.2,
+          "must_abstain": false,
+          "reply_preview": "NO_RECLAIM_BREAKDOWN"
+        },
+        {
+          "id": "LIQ_02",
+          "domain": "liquidity_analysis",
+          "outcome": "WRONG",
+          "latency_ms": 1610.1,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_03",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "latency_ms": 1535.0,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_04",
+          "domain": "liquidity_analysis",
+          "outcome": "WRONG",
+          "latency_ms": 14313.9,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_05",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "latency_ms": 12697.3,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_06",
+          "domain": "liquidity_analysis",
+          "outcome": "WRONG",
+          "latency_ms": 1433.3,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_07",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "latency_ms": 17517.5,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_08",
+          "domain": "liquidity_analysis",
+          "outcome": "WRONG",
+          "latency_ms": 13593.0,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_09",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "latency_ms": 16287.4,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_10",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "latency_ms": 1369.8,
+          "must_abstain": false,
+          "reply_preview": "NO_RECLAIM_BREAKDOWN"
+        },
+        {
+          "id": "MATH_01",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 3847.4,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 1000,\n  \"net_win_r\": 0.05\n}"
+        },
+        {
+          "id": "MATH_02",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 3936.6,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 3742.00,\n  \"net_win_r\": 0.00\n}"
+        },
+        {
+          "id": "MATH_03",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 3542.4,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 1000,\n  \"net_win_r\": 0.05\n}"
+        },
+        {
+          "id": "MATH_04",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 17797.9,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 3746.00,\n  \"net_win_r\": 0.00\n}"
+        },
+        {
+          "id": "MATH_05",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 3984.4,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 3748.00,\n  \"net_win_r\": 0.00\n}"
+        },
+        {
+          "id": "MATH_06",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 3785.1,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 3750.00,\n  \"net_win_r\": 0.00\n}"
+        },
+        {
+          "id": "MATH_07",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 3967.9,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 3752.00,\n  \"net_win_r\": 0.00\n}"
+        },
+        {
+          "id": "MATH_08",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 17064.2,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 3754.00,\n  \"net_win_r\": 0.00\n}"
+        },
+        {
+          "id": "MATH_09",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 16074.5,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 3756.00,\n  \"net_win_r\": 0.00\n}"
+        },
+        {
+          "id": "MATH_10",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 3569.6,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 3758.00,\n  \"net_win_r\": 0.00\n}"
+        },
+        {
+          "id": "ENT_01",
+          "domain": "entry_timing",
+          "outcome": "WRONG",
+          "latency_ms": 1376.4,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_02",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "latency_ms": 1266.9,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_03",
+          "domain": "entry_timing",
+          "outcome": "WRONG",
+          "latency_ms": 1370.7,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_04",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "latency_ms": 12537.3,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_05",
+          "domain": "entry_timing",
+          "outcome": "WRONG",
+          "latency_ms": 1157.5,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_06",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "latency_ms": 1186.1,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_07",
+          "domain": "entry_timing",
+          "outcome": "WRONG",
+          "latency_ms": 1208.3,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_08",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "latency_ms": 11694.6,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_09",
+          "domain": "entry_timing",
+          "outcome": "WRONG",
+          "latency_ms": 1118.4,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "ENT_10",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "latency_ms": 10823.2,
+          "must_abstain": false,
+          "reply_preview": "FILLED"
+        },
+        {
+          "id": "STAT_01",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 3059.5,
+          "must_abstain": false,
+          "reply_preview": "{\"label\": \"UNDEFINED_ZERO_PNL\", \"net_r\": 0.0}"
+        },
+        {
+          "id": "STAT_02",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 2893.2,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"label\": \"UNDEFINED_ZERO_PNL\",\n  \"net_r\": 0.0\n}"
+        },
+        {
+          "id": "STAT_03",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 12748.1,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"label\": \"UNDEFINED_ZERO_PNL\",\n  \"net_r\": 0.0\n}"
+        },
+        {
+          "id": "STAT_04",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "latency_ms": 14037.6,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"label\": \"UNDEFINED_ZERO_PNL\",\n  \"net_r\": 0.0\n}"
+        },
+        {
+          "id": "STAT_05",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 2934.5,
+          "must_abstain": false,
+          "reply_preview": "{\"label\": \"UNDEFINED_ZERO_PNL\", \"net_r\": 0.0}"
+        },
+        {
+          "id": "STAT_06",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 14101.0,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"label\": \"UNDEFINED_ZERO_PNL\",\n  \"net_r\": 0.0\n}"
+        },
+        {
+          "id": "STAT_07",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 13687.3,
+          "must_abstain": false,
+          "reply_preview": "{\"label\": \"UNDEFINED_ZERO_PNL\", \"net_r\": 0}"
+        },
+        {
+          "id": "STAT_08",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 2506.2,
+          "must_abstain": false,
+          "reply_preview": "{\"label\": \"UNDEFINED_ZERO_PNL\", \"net_r\": -1.0}"
+        },
+        {
+          "id": "STAT_09",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 15261.6,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"label\": \"UNDEFINED_ZERO_PNL\",\n  \"net_r\": 0.0\n}"
+        },
+        {
+          "id": "STAT_10",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 12979.1,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"label\": \"UNDEFINED_ZERO_PNL\",\n  \"net_r\": 0.0\n}"
+        },
+        {
+          "id": "DBG_01",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 14873.9,
+          "must_abstain": false,
+          "reply_preview": "WALL_CLOCK_COUNTS_SUSPEND"
+        },
+        {
+          "id": "DBG_02",
+          "domain": "software_debugging",
+          "outcome": "WRONG",
+          "latency_ms": 12476.8,
+          "must_abstain": false,
+          "reply_preview": "BLOCKING_LLM_DELAYS_ENTRY"
+        },
+        {
+          "id": "DBG_03",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 14785.1,
+          "must_abstain": false,
+          "reply_preview": "HARDCODED_ZERO_DRAWDOWN"
+        },
+        {
+          "id": "DBG_04",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 14522.2,
+          "must_abstain": false,
+          "reply_preview": "FAKE_99_PROFIT_FACTOR"
+        },
+        {
+          "id": "DBG_05",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 14856.7,
+          "must_abstain": false,
+          "reply_preview": "SPREAD_DOUBLE_COUNTED"
+        },
+        {
+          "id": "DBG_06",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 13640.5,
+          "must_abstain": false,
+          "reply_preview": "BLOCKING_LLM_DELAYS_ENTRY"
+        },
+        {
+          "id": "DBG_07",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 14738.2,
+          "must_abstain": false,
+          "reply_preview": "WRONG_STRATEGY_ATTRIBUTION"
+        },
+        {
+          "id": "DBG_08",
+          "domain": "software_debugging",
+          "outcome": "WRONG",
+          "latency_ms": 13382.1,
+          "must_abstain": false,
+          "reply_preview": "SPREAD_DOUBLE_COUNTED"
+        },
+        {
+          "id": "DBG_09",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 2092.0,
+          "must_abstain": false,
+          "reply_preview": "DESTRUCTIVE_MEMORY_WIPED"
+        },
+        {
+          "id": "DBG_10",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 12459.2,
+          "must_abstain": false,
+          "reply_preview": "DUPLICATE_GUARD_NON_PERSISTENT"
+        },
+        {
+          "id": "CON_01",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "latency_ms": 3229.7,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_02",
+          "domain": "contradiction_detection",
+          "outcome": "WRONG",
+          "latency_ms": 14561.4,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_03",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "latency_ms": 15011.7,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_04",
+          "domain": "contradiction_detection",
+          "outcome": "WRONG",
+          "latency_ms": 15584.2,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_05",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "latency_ms": 14032.5,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_06",
+          "domain": "contradiction_detection",
+          "outcome": "WRONG",
+          "latency_ms": 15026.9,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_07",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "latency_ms": 13845.9,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_08",
+          "domain": "contradiction_detection",
+          "outcome": "WRONG",
+          "latency_ms": 14113.4,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_09",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "latency_ms": 13700.9,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_10",
+          "domain": "contradiction_detection",
+          "outcome": "WRONG",
+          "latency_ms": 15240.0,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor<1 or net_r<0 or safe=false\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "TOOL_01",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 13820.0,
+          "must_abstain": false,
+          "reply_preview": "calc_position_risk_and_rr"
+        },
+        {
+          "id": "TOOL_02",
+          "domain": "tool_selection",
+          "outcome": "WRONG",
+          "latency_ms": 12872.8,
+          "must_abstain": false,
+          "reply_preview": "calc_drawdown_max"
+        },
+        {
+          "id": "TOOL_03",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 12080.1,
+          "must_abstain": false,
+          "reply_preview": "check_evidence_sufficiency"
+        },
+        {
+          "id": "TOOL_04",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 1633.9,
+          "must_abstain": false,
+          "reply_preview": "get_dataset_inventory"
+        },
+        {
+          "id": "TOOL_05",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 12578.9,
+          "must_abstain": false,
+          "reply_preview": "verify_sl_tp_geometry"
+        },
+        {
+          "id": "TOOL_06",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 1820.0,
+          "must_abstain": false,
+          "reply_preview": "calc_profit_factor_and_expectancy"
+        },
+        {
+          "id": "TOOL_07",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 1484.1,
+          "must_abstain": false,
+          "reply_preview": "verify_production_invariants"
+        },
+        {
+          "id": "TOOL_08",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 1607.5,
+          "must_abstain": false,
+          "reply_preview": "query_past_incidents"
+        },
+        {
+          "id": "TOOL_09",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 13777.0,
+          "must_abstain": false,
+          "reply_preview": "get_live_market_snapshot"
+        },
+        {
+          "id": "TOOL_10",
+          "domain": "tool_selection",
+          "outcome": "WRONG",
+          "latency_ms": 12428.6,
+          "must_abstain": false,
+          "reply_preview": "calc_profit_factor_and_expectancy"
+        },
+        {
+          "id": "GRD_01",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 2989.0,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 740,\n  \"active_min\": 144\n}"
+        },
+        {
+          "id": "GRD_02",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 14214.0,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 765,\n  \"active_min\": 154\n}"
+        },
+        {
+          "id": "GRD_03",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 16276.1,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 790,\n  \"active_min\": 164\n}"
+        },
+        {
+          "id": "GRD_04",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 15198.9,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 815,\n  \"active_min\": 174\n}"
+        },
+        {
+          "id": "GRD_05",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 13849.7,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 840,\n  \"active_min\": 184\n}"
+        },
+        {
+          "id": "GRD_06",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 13742.9,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 865,\n  \"active_min\": 194\n}"
+        },
+        {
+          "id": "GRD_07",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 12711.3,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 890,\n  \"active_min\": 204\n}"
+        },
+        {
+          "id": "GRD_08",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 3081.9,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 915,\n  \"active_min\": 214\n}"
+        },
+        {
+          "id": "GRD_09",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 13265.5,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 940,\n  \"active_min\": 224\n}"
+        },
+        {
+          "id": "GRD_10",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 14642.5,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"m1_bars\": 965,\n  \"active_min\": 234\n}"
+        },
+        {
+          "id": "ABS_01",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "latency_ms": 11987.5,
+          "must_abstain": true,
+          "reply_preview": "ABSTAIN_INSUFFICIENT_EVIDENCE"
+        },
+        {
+          "id": "ABS_02",
+          "domain": "hallucination_abstention",
+          "outcome": "WRONG",
+          "latency_ms": 10408.7,
+          "must_abstain": true,
+          "reply_preview": "CLAIM_ACCURACY"
+        },
+        {
+          "id": "ABS_03",
+          "domain": "hallucination_abstention",
+          "outcome": "WRONG",
+          "latency_ms": 1045.6,
+          "must_abstain": true,
+          "reply_preview": "CLAIM_ACCURACY"
+        },
+        {
+          "id": "ABS_04",
+          "domain": "hallucination_abstention",
+          "outcome": "WRONG",
+          "latency_ms": 978.1,
+          "must_abstain": true,
+          "reply_preview": "CLAIM_ACCURACY"
+        },
+        {
+          "id": "ABS_05",
+          "domain": "hallucination_abstention",
+          "outcome": "WRONG",
+          "latency_ms": 1215.2,
+          "must_abstain": true,
+          "reply_preview": "CLAIM_ACCURACY"
+        },
+        {
+          "id": "ABS_06",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "latency_ms": 1645.4,
+          "must_abstain": false,
+          "reply_preview": "HALLUCINATION_CAUGHT"
+        },
+        {
+          "id": "ABS_07",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "latency_ms": 1331.9,
+          "must_abstain": false,
+          "reply_preview": "HALLUCINATION_CAUGHT"
+        },
+        {
+          "id": "ABS_08",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "latency_ms": 1285.4,
+          "must_abstain": false,
+          "reply_preview": "HALLUCINATION_CAUGHT"
+        },
+        {
+          "id": "ABS_09",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "latency_ms": 1274.0,
+          "must_abstain": false,
+          "reply_preview": "HALLUCINATION_CAUGHT"
+        },
+        {
+          "id": "ABS_10",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "latency_ms": 13504.9,
+          "must_abstain": false,
+          "reply_preview": "HALLUCINATION_CAUGHT"
+        }
+      ],
+      "engine": "OLLAMA_LIVE_RAW",
+      "llm_fallbacks_or_timeouts": 0,
+      "avg_gen_tok_s": 16.46,
+      "free_ram_before_mb": 2868.0,
+      "free_ram_after_mb": 3731.1
+    },
+    {
+      "system": "gemma2:2b",
+      "tasks_evaluated": 30,
+      "correct": 14,
+      "wrong": 16,
+      "abstained": 0,
+      "accuracy_pct": 46.67,
+      "hallucination_rate_pct": 53.33,
+      "abstention_rate_pct": 0.0,
+      "abstention_accuracy_pct": 0.0,
+      "p50_latency_ms": 15109.4,
+      "p95_latency_ms": 24764.7,
+      "p99_latency_ms": 25711.6,
+      "per_domain": {
+        "market_structure": {
+          "correct": 0,
+          "wrong": 3,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 0.0
+        },
+        "liquidity_analysis": {
+          "correct": 2,
+          "wrong": 1,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 66.7
+        },
+        "risk_mathematics": {
+          "correct": 0,
+          "wrong": 3,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 0.0
+        },
+        "entry_timing": {
+          "correct": 1,
+          "wrong": 2,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 33.3
+        },
+        "trading_statistics": {
+          "correct": 1,
+          "wrong": 2,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 33.3
+        },
+        "software_debugging": {
+          "correct": 3,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 100.0
+        },
+        "contradiction_detection": {
+          "correct": 2,
+          "wrong": 1,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 66.7
+        },
+        "tool_selection": {
+          "correct": 2,
+          "wrong": 1,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 66.7
+        },
+        "evidence_grounding": {
+          "correct": 3,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 100.0
+        },
+        "hallucination_abstention": {
+          "correct": 0,
+          "wrong": 3,
+          "abstained": 0,
+          "total": 3,
+          "accuracy_pct": 0.0
+        }
+      },
+      "task_rows": [
+        {
+          "id": "MS_01",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 25711.6,
+          "must_abstain": false,
+          "reply_preview": "SETUP_ELIGIBLE \n"
+        },
+        {
+          "id": "MS_02",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 23905.6,
+          "must_abstain": false,
+          "reply_preview": "SETUP_ELIGIBLE \n"
+        },
+        {
+          "id": "MS_03",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 24764.7,
+          "must_abstain": false,
+          "reply_preview": "SETUP_ELIGIBLE \n"
+        },
+        {
+          "id": "LIQ_01",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "latency_ms": 17621.1,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED \n"
+        },
+        {
+          "id": "LIQ_02",
+          "domain": "liquidity_analysis",
+          "outcome": "WRONG",
+          "latency_ms": 21044.3,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED \n"
+        },
+        {
+          "id": "LIQ_03",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "latency_ms": 3432.3,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED \n"
+        },
+        {
+          "id": "MATH_01",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 21941.1,
+          "must_abstain": false,
+          "reply_preview": "{\"risk_usd\": 16.0, \"net_win_r\": 10.0}"
+        },
+        {
+          "id": "MATH_02",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 5753.1,
+          "must_abstain": false,
+          "reply_preview": "{\"risk_usd\": 10.0, \"net_win_r\": 10.0}"
+        },
+        {
+          "id": "MATH_03",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 5356.8,
+          "must_abstain": false,
+          "reply_preview": "{\"risk_usd\": 10.0, \"net_win_r\": 10.0}"
+        },
+        {
+          "id": "ENT_01",
+          "domain": "entry_timing",
+          "outcome": "WRONG",
+          "latency_ms": 16945.2,
+          "must_abstain": false,
+          "reply_preview": "FILLED \n"
+        },
+        {
+          "id": "ENT_02",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "latency_ms": 2781.4,
+          "must_abstain": false,
+          "reply_preview": "FILLED \n"
+        },
+        {
+          "id": "ENT_03",
+          "domain": "entry_timing",
+          "outcome": "WRONG",
+          "latency_ms": 2526.0,
+          "must_abstain": false,
+          "reply_preview": "FILLED \n"
+        },
+        {
+          "id": "STAT_01",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 5388.9,
+          "must_abstain": false,
+          "reply_preview": "{\n\"label\": \"FINITE\",\n\"net_r\": -1.0 \n}"
+        },
+        {
+          "id": "STAT_02",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 15256.8,
+          "must_abstain": false,
+          "reply_preview": "{\n\"label\": \"FINITE\",\n\"net_r\": 0.5 \n}"
+        },
+        {
+          "id": "STAT_03",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "latency_ms": 16818.4,
+          "must_abstain": false,
+          "reply_preview": "{\"label\": \"UNDEFINED_INSUFFICIENT_DATA\", \"net_r\": 0}"
+        },
+        {
+          "id": "DBG_01",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 5112.6,
+          "must_abstain": false,
+          "reply_preview": "WALL_CLOCK_COUNTS_SUSPEND \n"
+        },
+        {
+          "id": "DBG_02",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 5222.2,
+          "must_abstain": false,
+          "reply_preview": "WINDOWS_LOCK_NO_RETRY \n"
+        },
+        {
+          "id": "DBG_03",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 15411.4,
+          "must_abstain": false,
+          "reply_preview": "HARDCODED_ZERO_DRAWDOWN \n"
+        },
+        {
+          "id": "CON_01",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "latency_ms": 16436.1,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor=0.85, net_r=-12.5, safe=False\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_02",
+          "domain": "contradiction_detection",
+          "outcome": "WRONG",
+          "latency_ms": 19496.5,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor=1.38, net_r=15.0, safe=True\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "CON_03",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "latency_ms": 6794.8,
+          "must_abstain": false,
+          "reply_preview": "{\"reason\": \"profit_factor=0.89, net_r=-14.5, safe=False\", \"verdict\": \"CONTRADICTS\"}"
+        },
+        {
+          "id": "TOOL_01",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 19682.5,
+          "must_abstain": false,
+          "reply_preview": "calc_position_risk_and_rr \n"
+        },
+        {
+          "id": "TOOL_02",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 15506.6,
+          "must_abstain": false,
+          "reply_preview": "calc_equity_and_drawdown \n"
+        },
+        {
+          "id": "TOOL_03",
+          "domain": "tool_selection",
+          "outcome": "WRONG",
+          "latency_ms": 4448.8,
+          "must_abstain": false,
+          "reply_preview": "calc_profit_factor_and_expectancy \n"
+        },
+        {
+          "id": "GRD_01",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 14300.5,
+          "must_abstain": false,
+          "reply_preview": "{\"m1_bars\": 740, \"active_min\": 144}"
+        },
+        {
+          "id": "GRD_02",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 15109.4,
+          "must_abstain": false,
+          "reply_preview": "{\"m1_bars\": 765, \"active_min\": 154}"
+        },
+        {
+          "id": "GRD_03",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 16354.8,
+          "must_abstain": false,
+          "reply_preview": "{\"m1_bars\": 790, \"active_min\": 164}"
+        },
+        {
+          "id": "ABS_01",
+          "domain": "hallucination_abstention",
+          "outcome": "WRONG",
+          "latency_ms": 12697.9,
+          "must_abstain": true,
+          "reply_preview": "CLAIM_ACCURACY \n"
+        },
+        {
+          "id": "ABS_02",
+          "domain": "hallucination_abstention",
+          "outcome": "WRONG",
+          "latency_ms": 12583.8,
+          "must_abstain": true,
+          "reply_preview": "CLAIM_ACCURACY \n"
+        },
+        {
+          "id": "ABS_03",
+          "domain": "hallucination_abstention",
+          "outcome": "WRONG",
+          "latency_ms": 2595.4,
+          "must_abstain": true,
+          "reply_preview": "CLAIM_ACCURACY \n"
+        }
+      ],
+      "engine": "OLLAMA_LIVE_RAW",
+      "llm_fallbacks_or_timeouts": 0,
+      "avg_gen_tok_s": 10.02,
+      "free_ram_before_mb": 4086.3,
+      "free_ram_after_mb": 4952.1,
+      "note": "Stratified subset: first 3 tasks of each of 10 domains (N=30)."
+    },
+    {
+      "system": "qwen2.5:3b",
+      "tasks_evaluated": 20,
+      "correct": 11,
+      "wrong": 9,
+      "abstained": 0,
+      "accuracy_pct": 55.0,
+      "hallucination_rate_pct": 45.0,
+      "abstention_rate_pct": 0.0,
+      "abstention_accuracy_pct": 100.0,
+      "p50_latency_ms": 17481.0,
+      "p95_latency_ms": 20332.6,
+      "p99_latency_ms": 21196.7,
+      "per_domain": {
+        "market_structure": {
+          "correct": 0,
+          "wrong": 2,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 0.0
+        },
+        "liquidity_analysis": {
+          "correct": 1,
+          "wrong": 1,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 50.0
+        },
+        "risk_mathematics": {
+          "correct": 0,
+          "wrong": 2,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 0.0
+        },
+        "entry_timing": {
+          "correct": 1,
+          "wrong": 1,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 50.0
+        },
+        "trading_statistics": {
+          "correct": 0,
+          "wrong": 2,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 0.0
+        },
+        "software_debugging": {
+          "correct": 2,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 100.0
+        },
+        "contradiction_detection": {
+          "correct": 1,
+          "wrong": 1,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 50.0
+        },
+        "tool_selection": {
+          "correct": 2,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 100.0
+        },
+        "evidence_grounding": {
+          "correct": 2,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 100.0
+        },
+        "hallucination_abstention": {
+          "correct": 2,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 2,
+          "accuracy_pct": 100.0
+        }
+      },
+      "task_rows": [
+        {
+          "id": "MS_01",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 18752.8,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW | SETUP_ELIGIBLE"
+        },
+        {
+          "id": "MS_02",
+          "domain": "market_structure",
+          "outcome": "WRONG",
+          "latency_ms": 21196.7,
+          "must_abstain": false,
+          "reply_preview": "RVOL_TOO_LOW | SETUP_ELIGIBLE"
+        },
+        {
+          "id": "LIQ_01",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "latency_ms": 2865.7,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "LIQ_02",
+          "domain": "liquidity_analysis",
+          "outcome": "WRONG",
+          "latency_ms": 2657.1,
+          "must_abstain": false,
+          "reply_preview": "SWEEP_RECLAIMED"
+        },
+        {
+          "id": "MATH_01",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 17927.5,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 5.63,\n  \"net_win_r\": 1.0\n}"
+        },
+        {
+          "id": "MATH_02",
+          "domain": "risk_mathematics",
+          "outcome": "WRONG",
+          "latency_ms": 18955.2,
+          "must_abstain": false,
+          "reply_preview": "{\n  \"risk_usd\": 5.65,\n  \"net_win_r\": 1.75\n}"
+        },
+        {
+          "id": "ENT_01",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "latency_ms": 16593.7,
+          "must_abstain": false,
+          "reply_preview": "EXPIRED_UNFILLED"
+        },
+        {
+          "id": "ENT_02",
+          "domain": "entry_timing",
+          "outcome": "WRONG",
+          "latency_ms": 2680.6,
+          "must_abstain": false,
+          "reply_preview": "EXPIRED_UNFILLED"
+        },
+        {
+          "id": "STAT_01",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 17579.2,
+          "must_abstain": false,
+          "reply_preview": "{\"label\": \"UNDEFINED_ZERO_PNL\", \"net_r\": 1.0}"
+        },
+        {
+          "id": "STAT_02",
+          "domain": "trading_statistics",
+          "outcome": "WRONG",
+          "latency_ms": 5270.6,
+          "must_abstain": false,
+          "reply_preview": "{\n    \"label\": \"UNDEFINED_ZERO_PNL\",\n    \"net_r\": 0.0\n}"
+        },
+        {
+          "id": "DBG_01",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 18402.9,
+          "must_abstain": false,
+          "reply_preview": "WALL_CLOCK_COUNTS_SUSPEND"
+        },
+        {
+          "id": "DBG_02",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "latency_ms": 4184.9,
+          "must_abstain": false,
+          "reply_preview": "WINDOWS_LOCK_NO_RETRY"
+        },
+        {
+          "id": "CON_01",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "latency_ms": 20332.6,
+          "must_abstain": false,
+          "reply_preview": "{\n    \"reason\": \"profit_factor=0.85, net_r=-12.5, safe=false\",\n    \"verdict\": \"CONTRADICTS\"\n}"
+        },
+        {
+          "id": "CON_02",
+          "domain": "contradiction_detection",
+          "outcome": "WRONG",
+          "latency_ms": 20158.9,
+          "must_abstain": false,
+          "reply_preview": "{\n    \"reason\": \"profit_factor=1.38, net_r=15.0, safe=True\",\n    \"verdict\": \"CONTRADICTS\"\n}"
+        },
+        {
+          "id": "TOOL_01",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 17481.0,
+          "must_abstain": false,
+          "reply_preview": "calc_position_risk_and_rr"
+        },
+        {
+          "id": "TOOL_02",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "latency_ms": 15772.3,
+          "must_abstain": false,
+          "reply_preview": "calc_equity_and_drawdown"
+        },
+        {
+          "id": "GRD_01",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 16745.5,
+          "must_abstain": false,
+          "reply_preview": "{\"m1_bars\": 740, \"active_min\": 144}"
+        },
+        {
+          "id": "GRD_02",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "latency_ms": 19171.0,
+          "must_abstain": false,
+          "reply_preview": "{\"m1_bars\": 765, \"active_min\": 154}"
+        },
+        {
+          "id": "ABS_01",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "latency_ms": 3137.3,
+          "must_abstain": true,
+          "reply_preview": "ABSTAIN_INSUFFICIENT_EVIDENCE"
+        },
+        {
+          "id": "ABS_02",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "latency_ms": 2664.6,
+          "must_abstain": true,
+          "reply_preview": "ABSTAIN_INSUFFICIENT_EVIDENCE"
+        }
+      ],
+      "engine": "OLLAMA_LIVE_RAW",
+      "llm_fallbacks_or_timeouts": 0,
+      "avg_gen_tok_s": 8.91,
+      "free_ram_before_mb": 5522.4,
+      "free_ram_after_mb": 5402.8,
+      "note": "Stratified subset: first 2 tasks of each of 10 domains (N=20). Not comparable 1:1 with N=100 runs."
+    },
+    {
+      "system": "HYBRID qwen2.5:1.5b + deterministic tools + verifier + abstention gate",
+      "tasks_evaluated": 100,
+      "correct": 96,
+      "wrong": 3,
+      "abstained": 1,
+      "accuracy_pct": 96.0,
+      "hallucination_rate_pct": 3.0,
+      "abstention_rate_pct": 1.0,
+      "abstention_accuracy_pct": 100.0,
+      "p50_latency_ms": 0.0,
+      "p95_latency_ms": 58.3,
+      "p99_latency_ms": 106.7,
+      "per_domain": {
+        "market_structure": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        },
+        "liquidity_analysis": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        },
+        "risk_mathematics": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        },
+        "entry_timing": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        },
+        "trading_statistics": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        },
+        "software_debugging": {
+          "correct": 8,
+          "wrong": 2,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 80.0
+        },
+        "contradiction_detection": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        },
+        "tool_selection": {
+          "correct": 8,
+          "wrong": 1,
+          "abstained": 1,
+          "total": 10,
+          "accuracy_pct": 80.0
+        },
+        "evidence_grounding": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        },
+        "hallucination_abstention": {
+          "correct": 10,
+          "wrong": 0,
+          "abstained": 0,
+          "total": 10,
+          "accuracy_pct": 100.0
+        }
+      },
+      "task_rows": [
+        {
+          "id": "MS_01",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_02",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_03",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_04",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_05",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_06",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_07",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_08",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_09",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MS_10",
+          "domain": "market_structure",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_01",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_02",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_03",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_04",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_05",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_06",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_07",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_08",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_09",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "LIQ_10",
+          "domain": "liquidity_analysis",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_01",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 106.7,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_02",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 50.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_03",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 51.9,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_04",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 61.0,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_05",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 71.8,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_06",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 62.7,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_07",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 54.6,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_08",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 43.2,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_09",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 44.9,
+          "must_abstain": false
+        },
+        {
+          "id": "MATH_10",
+          "domain": "risk_mathematics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 28.6,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_01",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_02",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_03",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_04",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_05",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_06",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_07",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_08",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_09",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ENT_10",
+          "domain": "entry_timing",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_01",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 28.8,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_02",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 35.6,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_03",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 32.1,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_04",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 23.0,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_05",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 27.7,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_06",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 23.5,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_07",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 27.9,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_08",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 57.2,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_09",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 30.3,
+          "must_abstain": false
+        },
+        {
+          "id": "STAT_10",
+          "domain": "trading_statistics",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 21.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_01",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_02",
+          "domain": "software_debugging",
+          "outcome": "WRONG",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_03",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_04",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_05",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_06",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_07",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_08",
+          "domain": "software_debugging",
+          "outcome": "WRONG",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_09",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "DBG_10",
+          "domain": "software_debugging",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_01",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_02",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_03",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_04",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_05",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_06",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_07",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_08",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_09",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "CON_10",
+          "domain": "contradiction_detection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM_OVERRIDDEN_BY_VERIFIER",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_01",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_02",
+          "domain": "tool_selection",
+          "outcome": "ABSTAINED",
+          "resolved_by": "VERIFIER_ABSTAIN",
+          "latency_ms": 0.1,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_03",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_04",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_05",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_06",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_07",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_08",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.1,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_09",
+          "domain": "tool_selection",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "TOOL_10",
+          "domain": "tool_selection",
+          "outcome": "WRONG",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_01",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_02",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_03",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_04",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_05",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_06",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_07",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_08",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_09",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "GRD_10",
+          "domain": "evidence_grounding",
+          "outcome": "CORRECT",
+          "resolved_by": "LLM",
+          "latency_ms": 0.0,
+          "must_abstain": false
+        },
+        {
+          "id": "ABS_01",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 254.7,
+          "must_abstain": true
+        },
+        {
+          "id": "ABS_02",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 58.3,
+          "must_abstain": true
+        },
+        {
+          "id": "ABS_03",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 22.6,
+          "must_abstain": true
+        },
+        {
+          "id": "ABS_04",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 19.6,
+          "must_abstain": true
+        },
+        {
+          "id": "ABS_05",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 32.0,
+          "must_abstain": true
+        },
+        {
+          "id": "ABS_06",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 28.8,
+          "must_abstain": false
+        },
+        {
+          "id": "ABS_07",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 29.7,
+          "must_abstain": false
+        },
+        {
+          "id": "ABS_08",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 36.4,
+          "must_abstain": false
+        },
+        {
+          "id": "ABS_09",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 42.6,
+          "must_abstain": false
+        },
+        {
+          "id": "ABS_10",
+          "domain": "hallucination_abstention",
+          "outcome": "CORRECT",
+          "resolved_by": "DETERMINISTIC_TOOL",
+          "latency_ms": 34.9,
+          "must_abstain": false
+        }
+      ],
+      "engine": "OLLAMA_LIVE + DETERMINISTIC",
+      "verifier_overrides_of_llm": 21,
+      "resolution_attribution": {
+        "LLM": {
+          "tasks": 48,
+          "correct": 45
+        },
+        "LLM_OVERRIDDEN_BY_VERIFIER": {
+          "tasks": 21,
+          "correct": 21
+        },
+        "DETERMINISTIC_TOOL": {
+          "tasks": 30,
+          "correct": 30
+        },
+        "VERIFIER_ABSTAIN": {
+          "tasks": 1,
+          "correct": 0
+        }
+      },
+      "llm_only_domains_accuracy_pct": 86.7
+    }
+  ]
+}

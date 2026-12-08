@@ -1,0 +1,276 @@
+[
+  {
+    "trade_ref": "OOS_S1_20260210_1330_BUY",
+    "strategy_id": "S1_M5_DISP_ACTIVE",
+    "side": "BUY",
+    "entry": 5046.32,
+    "sl": 5028.24,
+    "tp": 5091.52,
+    "net_r": -1.037,
+    "dimensions": {
+      "setup_snapshot": {
+        "time_utc": "2026-02-10T13:30:00+00:00",
+        "h4_trend": "BULL",
+        "h1_trend": "BULL",
+        "atr_1h": 28.92,
+        "adx_1h": 16.2,
+        "rvol15": 1.3,
+        "eff5": 0.702,
+        "spread_usd": 0.3,
+        "data_quality_ok": true
+      },
+      "approval_snapshot": {
+        "time_utc": "2026-02-10T13:30:00+00:00",
+        "production_config": "SCALPER_ONLY",
+        "news_blocked": false,
+        "emergency_stop": false,
+        "sl_atr_ratio": 0.63
+      },
+      "entry_fill_snapshot": {
+        "fill_price_est": 5046.32,
+        "spread_usd": 0.3,
+        "tick_age_sec": 0.5,
+        "data_quality_ok": true
+      },
+      "exit_snapshot": {
+        "exit_time_utc": "2026-02-10T14:45:00+00:00",
+        "exit_close": 5030.18,
+        "exit_h1_trend": "BULL",
+        "exit_atr_1h": 29.15,
+        "hold_minutes": 75.0
+      }
+    }
+  },
+  {
+    "trade_ref": "OOS_S1_20260211_1040_BUY",
+    "strategy_id": "S1_M5_DISP_ACTIVE",
+    "side": "BUY",
+    "entry": 5088.8,
+    "sl": 5066.43,
+    "tp": 5144.73,
+    "net_r": -1.03,
+    "dimensions": {
+      "setup_snapshot": {
+        "time_utc": "2026-02-11T10:40:00+00:00",
+        "h4_trend": "BULL",
+        "h1_trend": "BULL",
+        "atr_1h": 23.7,
+        "adx_1h": 18.5,
+        "rvol15": 1.38,
+        "eff5": 0.976,
+        "spread_usd": 0.3,
+        "data_quality_ok": true
+      },
+      "approval_snapshot": {
+        "time_utc": "2026-02-11T10:40:00+00:00",
+        "production_config": "SCALPER_ONLY",
+        "news_blocked": false,
+        "emergency_stop": false,
+        "sl_atr_ratio": 0.94
+      },
+      "entry_fill_snapshot": {
+        "fill_price_est": 5088.8,
+        "spread_usd": 0.3,
+        "tick_age_sec": 0.5,
+        "data_quality_ok": true
+      },
+      "exit_snapshot": {
+        "exit_time_utc": "2026-02-11T12:40:00+00:00",
+        "exit_close": 5068.39,
+        "exit_h1_trend": "BULL",
+        "exit_atr_1h": 25.42,
+        "hold_minutes": 120.0
+      }
+    }
+  },
+  {
+    "trade_ref": "OOS_S1_20260212_1720_BUY",
+    "strategy_id": "S1_M5_DISP_ACTIVE",
+    "side": "BUY",
+    "entry": 4967.5,
+    "sl": 4933.05,
+    "tp": 5053.62,
+    "net_r": -1.019,
+    "dimensions": {
+      "setup_snapshot": {
+        "time_utc": "2026-02-12T17:20:00+00:00",
+        "h4_trend": "BULL",
+        "h1_trend": "BULL",
+        "atr_1h": 37.26,
+        "adx_1h": 15.2,
+        "rvol15": 1.7,
+        "eff5": 0.628,
+        "spread_usd": 0.3,
+        "data_quality_ok": true
+      },
+      "approval_snapshot": {
+        "time_utc": "2026-02-12T17:20:00+00:00",
+        "production_config": "SCALPER_ONLY",
+        "news_blocked": false,
+        "emergency_stop": false,
+        "sl_atr_ratio": 0.92
+      },
+      "entry_fill_snapshot": {
+        "fill_price_est": 4967.5,
+        "spread_usd": 0.3,
+        "tick_age_sec": 0.5,
+        "data_quality_ok": true
+      },
+      "exit_snapshot": {
+        "exit_time_utc": "2026-02-12T18:00:00+00:00",
+        "exit_close": 4937.98,
+        "exit_h1_trend": "BEAR",
+        "exit_atr_1h": 37.69,
+        "hold_minutes": 40.0
+      }
+    }
+  },
+  {
+    "trade_ref": "OOS_S1_20260212_1835_BUY",
+    "strategy_id": "S1_M5_DISP_ACTIVE",
+    "side": "BUY",
+    "entry": 4936.03,
+    "sl": 4904.69,
+    "tp": 5014.38,
+    "net_r": -1.021,
+    "dimensions": {
+      "setup_snapshot": {
+        "time_utc": "2026-02-12T18:35:00+00:00",
+        "h4_trend": "BULL",
+        "h1_trend": "BEAR",
+        "atr_1h": 37.69,
+        "adx_1h": 19.6,
+        "rvol15": 1.32,
+        "eff5": 0.604,
+        "spread_usd": 0.3,
+        "data_quality_ok": true
+      },
+      "approval_snapshot": {
+        "time_utc": "2026-02-12T18:35:00+00:00",
+        "production_config": "SCALPER_ONLY",
+        "news_blocked": false,
+        "emergency_stop": false,
+        "sl_atr_ratio": 0.83
+      },
+      "entry_fill_snapshot": {
+        "fill_price_est": 4936.03,
+        "spread_usd": 0.3,
+        "tick_age_sec": 0.5,
+        "data_quality_ok": true
+      },
+      "exit_snapshot": {
+        "exit_time_utc": "2026-02-12T23:00:00+00:00",
+        "exit_close": 4894.95,
+        "exit_h1_trend": "BEAR",
+        "exit_atr_1h": 36.08,
+        "hold_minutes": 265.0
+      }
+    }
+  },
+  {
+    "trade_ref": "OOS_S1_20260213_1410_BUY",
+    "strategy_id": "S1_M5_DISP_ACTIVE",
+    "side": "BUY",
+    "entry": 4994.76,
+    "sl": 4970.39,
+    "tp": 5055.69,
+    "net_r": -1.027,
+    "dimensions": {
+      "setup_snapshot": {
+        "time_utc": "2026-02-13T14:10:00+00:00",
+        "h4_trend": "BULL",
+        "h1_trend": "BEAR",
+        "atr_1h": 31.51,
+        "adx_1h": 30.6,
+        "rvol15": 1.2,
+        "eff5": 0.723,
+        "spread_usd": 0.3,
+        "data_quality_ok": true
+      },
+      "approval_snapshot": {
+        "time_utc": "2026-02-13T14:10:00+00:00",
+        "production_config": "SCALPER_ONLY",
+        "news_blocked": false,
+        "emergency_stop": false,
+        "sl_atr_ratio": 0.77
+      },
+      "entry_fill_snapshot": {
+        "fill_price_est": 4994.76,
+        "spread_usd": 0.3,
+        "tick_age_sec": 0.5,
+        "data_quality_ok": true
+      },
+      "exit_snapshot": {
+        "exit_time_utc": "2026-02-13T14:40:00+00:00",
+        "exit_close": 4991.2,
+        "exit_h1_trend": "BEAR",
+        "exit_atr_1h": 31.51,
+        "hold_minutes": 30.0
+      }
+    }
+  },
+  {
+    "trade_ref": "INTEGRATION_TEST_SL_01",
+    "strategy_id": "S1_M5_DISP_ACTIVE",
+    "side": "BUY",
+    "entry": 3730.0,
+    "sl": 3722.0,
+    "tp": 3748.0,
+    "net_r": -1.04,
+    "dimensions": {
+      "entry_timing_utc": "2026-12-03T14:05:00Z",
+      "market_structure": "H4=BULL, H1=BULL",
+      "liquidity_rvol15": 1.35,
+      "momentum_adx1h_and_eff5": {
+        "adx_1h": 24.5,
+        "eff5": 0.78
+      },
+      "spread_usd": 0.14,
+      "sl_placement_usd_vs_atr1h": {
+        "sl_dist": 8.0,
+        "atr_1h": 18.0,
+        "sl_atr_ratio": 0.44
+      },
+      "volatility_atr_1h": 18.0,
+      "news_exposure": "Clear",
+      "agent_validation_decisions": "PASS",
+      "strategy_eligibility": "SCALPER_ONLY_ELIGIBLE",
+      "data_quality": "VERIFIED"
+    }
+  },
+  {
+    "trade_ref": "PHASE3_REAL_SL_TEST_01",
+    "strategy_id": "S1_M5_DISP_ACTIVE",
+    "side": "BUY",
+    "entry": 3730.0,
+    "sl": 3720.0,
+    "tp": 3750.0,
+    "net_r": -1.037,
+    "dimensions": {
+      "setup_snapshot": {
+        "time_utc": "2026-12-03T14:00:00Z",
+        "h4_trend": "BULL",
+        "h1_trend": "BULL",
+        "rvol15": 1.3,
+        "atr_1h": 18.0,
+        "spread_usd": 0.14,
+        "data_quality_ok": true
+      },
+      "approval_snapshot": {
+        "production_config": "SCALPER_ONLY",
+        "news_blocked": false,
+        "emergency_stop": false
+      },
+      "entry_fill_snapshot": {
+        "fill_price_est": 3730.0,
+        "spread_usd": 0.14,
+        "tick_age_sec": 0.5,
+        "data_quality_ok": true
+      },
+      "exit_snapshot": {
+        "exit_time_utc": "2026-12-03T14:25:00Z",
+        "hold_minutes": 25.0
+      }
+    }
+  }
+]

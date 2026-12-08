@@ -1,0 +1,269 @@
+{
+  "generated_utc": "2026-12-04T21:10:38.006689+00:00",
+  "agents_executed": 8,
+  "independent_evidence_policy": "Multiple prompts to a single local LLM NEVER count as independent verification; statistical gates are strictly deterministic.",
+  "findings": [
+    {
+      "task_id": 12,
+      "finding_id": 6,
+      "agent": "OpportunityDetectionAgent",
+      "category": "MARKET_AND_ARCHIVE_STATUS",
+      "severity": "WARN",
+      "summary": "Live Biquote active (h4_bars=185, m1_bars=962); H4 EMA200 warmup requires 15 more H4 bars (~60 trading hours), while S1 uses H1 fallback cleanly.",
+      "evidence": {
+        "h4_bars": 185,
+        "m1_bars": 962,
+        "h1_trend": "BULL",
+        "rvol15": 1.023
+      }
+    },
+    {
+      "task_id": 13,
+      "finding_id": 7,
+      "agent": "MissedMovementInvestigatorAgent",
+      "category": "MISSED_FOUR_MOVES_FORENSIC",
+      "severity": "WARN",
+      "summary": "All 4 missed bullish alerts (+26.33..+27.82) belong to 1 impulse wave already detected TWICE by S1 (16:07Z & 16:10Z BUY limits); late event chasing failed 3/3 times on M1.",
+      "evidence": {
+        "events_audited": 4,
+        "past_incidents": 0
+      }
+    },
+    {
+      "task_id": 14,
+      "finding_id": 8,
+      "agent": "EntryOptimizationAgent",
+      "category": "EXPIRED_ENTRY_OPTIMIZATION",
+      "severity": "INFO",
+      "summary": "Signal 2 missed Ask by $2.03 inside 20m TTL; E4_VOL_ADJUSTED_RETEST improved OOS_WALK_2 to PF=1.308 Net=16.862R while E2 market chasing degraded expectancy.",
+      "evidence": {
+        "signal2_rr": {
+          "valid": true,
+          "side": "BUY",
+          "entry": 3749.53,
+          "sl": 3725.43,
+          "tp": 3809.78,
+          "risk_usd": 24.1,
+          "reward_usd": 60.25,
+          "reason": "VALID_BUY_GEOMETRY (SL < Entry < TP)",
+          "ok": true,
+          "extra_friction_usd": 0.37,
+          "gross_rr": 2.5,
+          "cost_r": 0.0154,
+          "net_win_usd": 59.88,
+          "net_win_r": 2.4846,
+          "net_loss_r": -1.0154
+        },
+        "e4_oos2": {
+          "fill_rate_pct": 83.21,
+          "profit_factor": 1.308,
+          "net_r": 16.862,
+          "fast_sl_false_entry_pct": 2.75
+        }
+      }
+    },
+    {
+      "task_id": 15,
+      "finding_id": 9,
+      "agent": "StopLossInvestigatorAgent",
+      "category": "ENTRY_TIME_SL_PRE_AUDIT",
+      "severity": "INFO",
+      "summary": "Audited 5 closed SL trades deterministically: 100% valid directional geometry, 0 false SOFTWARE_DEFECT attributions.",
+      "evidence": {
+        "sl_audits": [
+          {
+            "trade_ref": "OOS_S1_20260210_1330_BUY",
+            "geom_valid": true,
+            "pre_audit_class": "NORMAL_TRADING_VARIANCE"
+          },
+          {
+            "trade_ref": "OOS_S1_20260211_1040_BUY",
+            "geom_valid": true,
+            "pre_audit_class": "NORMAL_TRADING_VARIANCE"
+          },
+          {
+            "trade_ref": "OOS_S1_20260212_1720_BUY",
+            "geom_valid": true,
+            "pre_audit_class": "NORMAL_TRADING_VARIANCE"
+          },
+          {
+            "trade_ref": "OOS_S1_20260212_1835_BUY",
+            "geom_valid": true,
+            "pre_audit_class": "NORMAL_TRADING_VARIANCE"
+          },
+          {
+            "trade_ref": "OOS_S1_20260213_1410_BUY",
+            "geom_valid": true,
+            "pre_audit_class": "NORMAL_TRADING_VARIANCE"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 16,
+      "finding_id": 10,
+      "agent": "MarketRegimeAnalystAgent",
+      "category": "REGIME_DEPENDENCE_AUDIT",
+      "severity": "WARN",
+      "summary": "V2 pooled OOS concentrates gains in ADX 25-35 (PF=2.007, Net=25.9818R) while ADX 18-25 transition chop lost -8.7521R.",
+      "evidence": {
+        "by_adx": {
+          "ADX_18_25": {
+            "n": 60,
+            "win_rate_pct": 30.0,
+            "pf": 0.795,
+            "pf_label": "FINITE",
+            "exp_r": -0.1459,
+            "net_r": -8.7521,
+            "max_dd_r": 18.1776
+          },
+          "ADX_25_35": {
+            "n": 52,
+            "win_rate_pct": 51.92,
+            "pf": 2.007,
+            "pf_label": "FINITE",
+            "exp_r": 0.4996,
+            "net_r": 25.9818,
+            "max_dd_r": 8.7285
+          },
+          "ADX_<18": {
+            "n": 39,
+            "win_rate_pct": 33.33,
+            "pf": 0.96,
+            "pf_label": "FINITE",
+            "exp_r": -0.0267,
+            "net_r": -1.0408,
+            "max_dd_r": 7.4641
+          },
+          "ADX_>35": {
+            "n": 48,
+            "win_rate_pct": 39.58,
+            "pf": 1.15,
+            "pf_label": "FINITE",
+            "exp_r": 0.0925,
+            "net_r": 4.4411,
+            "max_dd_r": 6.4445
+          }
+        },
+        "by_h4_align": {
+          "ALIGNED": {
+            "n": 115,
+            "win_rate_pct": 43.48,
+            "pf": 1.374,
+            "pf_label": "FINITE",
+            "exp_r": 0.2183,
+            "net_r": 25.1001,
+            "max_dd_r": 12.75
+          },
+          "COUNTER_H4": {
+            "n": 84,
+            "win_rate_pct": 32.14,
+            "pf": 0.921,
+            "pf_label": "FINITE",
+            "exp_r": -0.0532,
+            "net_r": -4.4701,
+            "max_dd_r": 21.4069
+          }
+        }
+      }
+    },
+    {
+      "task_id": 17,
+      "finding_id": 11,
+      "agent": "QuantStrategyResearchAgent",
+      "category": "STRATEGY_AND_FREQUENCY_RESEARCH",
+      "severity": "INFO",
+      "summary": "Sustainable positive-expectancy frequency is ~2.46\u20132.57 signals/active day across 3 IS-qualified sleeves (conc=2); forcing 8\u201312/day without multi-month M1 depth destroys expectancy.",
+      "evidence": {
+        "is_qualified": [
+          "S1_M5_DISP_ACTIVE",
+          "V2_M5_DISP_CONT_STRUCTURAL",
+          "V3_VOL_ADAPTIVE_ENTRY"
+        ],
+        "registered_experiments": 7,
+        "holdout_touches": 7
+      }
+    },
+    {
+      "task_id": 18,
+      "finding_id": 12,
+      "agent": "ExecutionCostAnalystAgent",
+      "category": "EXECUTION_COST_ANALYSIS",
+      "severity": "INFO",
+      "summary": "Genuine Bid/Ask+friction consumes 19.3% of avg M1 bar range ($2.639); M1 scalping rejected until multi-month M1 archive >= 20,000 bars.",
+      "evidence": {
+        "avg_m1_range_usd": 2.639,
+        "friction_share_pct": 19.3,
+        "m1_bars": 962
+      }
+    },
+    {
+      "task_id": 19,
+      "finding_id": 13,
+      "agent": "IndependentStatisticalVerifierAgent",
+      "category": "STATISTICAL_VERIFICATION_AND_ABSTENTION",
+      "severity": "INFO",
+      "summary": "Live gate=ABSTAIN_INSUFFICIENT_EVIDENCE (N=0 < 30). S1 OOS WR 95%CI=(33.96, 45.32)%, V2 OOS WR 95%CI=(32.2, 45.61)%, invariants=True. Hold v4.1 frozen.",
+      "evidence": {
+        "live_promotion_gate": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+        "live_closed_trades": 0,
+        "s1_oos_pooled_n": 281,
+        "s1_oos_win_rate_ci95_pct": [
+          33.96,
+          45.32
+        ],
+        "v2_oos_pooled_n": 199,
+        "v2_oos_win_rate_ci95_pct": [
+          32.2,
+          45.61
+        ],
+        "v2_oos_bootstrap_exp_ci95_r": [
+          -0.0866,
+          0.3177
+        ],
+        "production_invariants": {
+          "strategy_version": "v4.1",
+          "strategy_version_frozen": true,
+          "production_config": "SCALPER_ONLY",
+          "real_money_disabled": true,
+          "replay_cache_valid": true
+        },
+        "qa_status": "APPROVED_FOR_HUMAN_REVIEW_ONLY",
+        "auto_modify_production": false,
+        "recommendation": "KEEP_V4_1_FROZEN_CONTINUE_LIVE_DATA_AND_TRACK_E_RESEARCH",
+        "llm_single_synthesis": null,
+        "current_forward_run_status": null
+      }
+    }
+  ],
+  "final_verifier_verdict": {
+    "live_promotion_gate": "ABSTAIN_INSUFFICIENT_EVIDENCE",
+    "live_closed_trades": 0,
+    "s1_oos_pooled_n": 281,
+    "s1_oos_win_rate_ci95_pct": [
+      33.96,
+      45.32
+    ],
+    "v2_oos_pooled_n": 199,
+    "v2_oos_win_rate_ci95_pct": [
+      32.2,
+      45.61
+    ],
+    "v2_oos_bootstrap_exp_ci95_r": [
+      -0.0866,
+      0.3177
+    ],
+    "production_invariants": {
+      "strategy_version": "v4.1",
+      "strategy_version_frozen": true,
+      "production_config": "SCALPER_ONLY",
+      "real_money_disabled": true,
+      "replay_cache_valid": true
+    },
+    "qa_status": "APPROVED_FOR_HUMAN_REVIEW_ONLY",
+    "auto_modify_production": false,
+    "recommendation": "KEEP_V4_1_FROZEN_CONTINUE_LIVE_DATA_AND_TRACK_E_RESEARCH",
+    "llm_single_synthesis": null,
+    "current_forward_run_status": null
+  }
+}

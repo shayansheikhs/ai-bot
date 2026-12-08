@@ -1,0 +1,23 @@
+{
+  "positions": [],
+  "pending": [],
+  "closed": [
+    {
+      "ticket": 7100851,
+      "symbol": "XAUUSD",
+      "type": "SELL",
+      "volume": 0.01,
+      "price_open": 3646.44,
+      "price_current": 3667.72,
+      "sl": 3668.08,
+      "tp": 3598.83,
+      "profit": -21.64,
+      "time": 1796227100,
+      "comment": "Auto-GRADE A (Live Web Paper)",
+      "price_close": 3668.08,
+      "reason": "SL",
+      "close_time": 1796243589
+    }
+  ],
+  "last_ts": 1796243101
+}

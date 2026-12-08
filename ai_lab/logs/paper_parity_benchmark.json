@@ -1,0 +1,64 @@
+{
+  "verified_utc": "2026-12-04T16:52:53.951003+00:00",
+  "parity_exact_baseline_vs_shadow": true,
+  "baseline_metrics": {
+    "signals_emitted": 1,
+    "filled_trades": 1,
+    "open_or_pending": 0,
+    "closed_trades": 1,
+    "expired_count": 0,
+    "invalidated_count": 0,
+    "ambiguous_count": 0,
+    "win_rate_pct": 100.0,
+    "sl_hit_rate_pct": 0.0,
+    "profit_factor": null,
+    "profit_factor_label": "INFINITE_ZERO_LOSSES",
+    "expectancy_r": 1.9887,
+    "net_r": 1.9887,
+    "max_dd_r": 0.0,
+    "max_consecutive_losses": 0,
+    "total_cost_usd": 0.37,
+    "total_cost_r": 0.0466,
+    "avg_exposure_min": 0.5,
+    "max_concurrent_positions": 1,
+    "equity_curve_r": [
+      1.9887
+    ],
+    "active_minutes": 0.0,
+    "insufficient_data": false
+  },
+  "shadow_metrics": {
+    "signals_emitted": 1,
+    "filled_trades": 1,
+    "open_or_pending": 0,
+    "closed_trades": 1,
+    "expired_count": 0,
+    "invalidated_count": 0,
+    "ambiguous_count": 0,
+    "win_rate_pct": 100.0,
+    "sl_hit_rate_pct": 0.0,
+    "profit_factor": null,
+    "profit_factor_label": "INFINITE_ZERO_LOSSES",
+    "expectancy_r": 1.9887,
+    "net_r": 1.9887,
+    "max_dd_r": 0.0,
+    "max_consecutive_losses": 0,
+    "total_cost_usd": 0.37,
+    "total_cost_r": 0.0466,
+    "avg_exposure_min": 0.5,
+    "max_concurrent_positions": 1,
+    "equity_curve_r": [
+      1.9887
+    ],
+    "active_minutes": 0.0,
+    "insufficient_data": false
+  },
+  "restart_duplicate_blocked": true,
+  "ambiguous_intrabar_detected": true,
+  "live_latency_probe_ms": {
+    "runtime_ctx_and_candles_ms": 7310.16,
+    "pre_signal_setup_prep_ms": 0.49,
+    "cached_ai_freshness_lookup_ms": 0.043,
+    "setups_prepared": 2
+  }
+}

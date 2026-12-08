@@ -1,0 +1,84 @@
+{
+  "simulated_demo_only": true,
+  "scenarios_tested": 6,
+  "results": [
+    {
+      "scenario": "bull_setup",
+      "seed": 7,
+      "h4_7tier_buy": "BULL",
+      "regime": "BREAKOUT",
+      "buy_approved": true,
+      "sell_approved": false,
+      "buy_candidate_zones": 6,
+      "sell_candidate_zones": 5,
+      "buy_sm10": "SIGNAL_ACTIVE",
+      "transition_buy": "WAITING FOR CONFIRMATION",
+      "missed_eval_count": 1
+    },
+    {
+      "scenario": "random",
+      "seed": 1,
+      "h4_7tier_buy": "BEAR",
+      "regime": "STRONG_BEAR_TREND",
+      "buy_approved": false,
+      "sell_approved": false,
+      "buy_candidate_zones": 6,
+      "sell_candidate_zones": 6,
+      "buy_sm10": "IDLE",
+      "transition_buy": "REJECTED",
+      "missed_eval_count": 2
+    },
+    {
+      "scenario": "random",
+      "seed": 2,
+      "h4_7tier_buy": "BULL",
+      "regime": "WEAK_TREND",
+      "buy_approved": false,
+      "sell_approved": false,
+      "buy_candidate_zones": 6,
+      "sell_candidate_zones": 6,
+      "buy_sm10": "LIQUIDITY_EVENT_CONFIRMED",
+      "transition_buy": "WAITING FOR CONFIRMATION",
+      "missed_eval_count": 3
+    },
+    {
+      "scenario": "random",
+      "seed": 3,
+      "h4_7tier_buy": "BULL",
+      "regime": "STRONG_BULL_TREND",
+      "buy_approved": false,
+      "sell_approved": false,
+      "buy_candidate_zones": 6,
+      "sell_candidate_zones": 6,
+      "buy_sm10": "LIQUIDITY_EVENT_CONFIRMED",
+      "transition_buy": "WAITING FOR CONFIRMATION",
+      "missed_eval_count": 4
+    },
+    {
+      "scenario": "random",
+      "seed": 4,
+      "h4_7tier_buy": "BEAR",
+      "regime": "WEAK_TREND",
+      "buy_approved": false,
+      "sell_approved": false,
+      "buy_candidate_zones": 6,
+      "sell_candidate_zones": 6,
+      "buy_sm10": "IDLE",
+      "transition_buy": "REJECTED",
+      "missed_eval_count": 5
+    },
+    {
+      "scenario": "random",
+      "seed": 5,
+      "h4_7tier_buy": "BEAR",
+      "regime": "STRONG_BEAR_TREND",
+      "buy_approved": false,
+      "sell_approved": false,
+      "buy_candidate_zones": 6,
+      "sell_candidate_zones": 6,
+      "buy_sm10": "IDLE",
+      "transition_buy": "REJECTED",
+      "missed_eval_count": 6
+    }
+  ]
+}

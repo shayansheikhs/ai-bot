@@ -1,0 +1,731 @@
+{
+  "audit_utc": "2026-12-04T00:00:06.191542+00:00",
+  "modules_audited": 25,
+  "missing_modules": [],
+  "total_lines": 9946,
+  "total_top_level_functions": 147,
+  "real_llm_modules_count": 0,
+  "real_llm_modules": [],
+  "modules": [
+    {
+      "module": "advanced_desk_engine.py",
+      "lines": 1022,
+      "classes": [],
+      "top_level_functions": [
+        "_ema_series",
+        "_adx_last",
+        "compute_multi_tf_atr",
+        "detect_market_regime",
+        "_epoch_to_iso",
+        "classify_source_feed",
+        "verify_broker_connection",
+        "validate_calendar_strict",
+        "get_economic_calendar_summary",
+        "compute_execution_quality",
+        "build_data_integrity_matrix",
+        "_default_safety",
+        "get_safety_state",
+        "is_emergency_stop_active",
+        "_save_safety_state",
+        "set_emergency_stop",
+        "update_notifications_config",
+        "evaluate_journal_risk_limits",
+        "check_entry_gates",
+        "build_advanced_desk_payload"
+      ],
+      "function_count": 20,
+      "imports_unique": [
+        "csv",
+        "datetime",
+        "gold_config",
+        "gold_coordinator",
+        "indicators",
+        "json",
+        "math",
+        "mt5_client",
+        "os",
+        "signal_diagnostics",
+        "time",
+        "zoneinfo"
+      ],
+      "docstring_first_line": "advanced_desk_engine.py - Multi-TF ATR Volatility, 8-State Market Regime, Strict Fail-Closed News & Safety,",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_1_session_news.py",
+      "lines": 278,
+      "classes": [],
+      "top_level_functions": [
+        "_hm",
+        "get_day_of_week_profile",
+        "check_session",
+        "fetch_live_news_events",
+        "_load_events_csv",
+        "check_news",
+        "run_agent_1"
+      ],
+      "function_count": 7,
+      "imports_unique": [
+        "csv",
+        "datetime",
+        "gold_config",
+        "json",
+        "os",
+        "requests",
+        "time",
+        "time_utils"
+      ],
+      "docstring_first_line": "Agent 1: Session Killzone + Macro News Sentinel (gold ke liye)",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_2_usd_gate.py",
+      "lines": 223,
+      "classes": [],
+      "top_level_functions": [
+        "_pearson_corr",
+        "compute_rolling_macro_context",
+        "check_us10y_yield",
+        "run_agent_2"
+      ],
+      "function_count": 4,
+      "imports_unique": [
+        "gold_config",
+        "indicators",
+        "math"
+      ],
+      "docstring_first_line": "Agent 2: USD Macro Confluence Engine",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_3_smc_structure.py",
+      "lines": 1955,
+      "classes": [],
+      "top_level_functions": [
+        "_hm",
+        "_resolve_profile",
+        "evaluate_displacement",
+        "detect_swings",
+        "detect_dual_swings",
+        "detect_structure_events",
+        "detect_fvgs_ifvgs_bpr",
+        "detect_ndog_nwog",
+        "_fail",
+        "check_rsi_divergence",
+        "find_fvg_and_retest",
+        "find_order_block",
+        "get_major_liquidity_levels",
+        "check_round_number_confluence",
+        "check_judas_swing",
+        "get_daily_bias_and_open",
+        "get_weekly_levels",
+        "find_htf_fvg",
+        "find_ote_levels",
+        "find_equal_highs_lows",
+        "find_inducement",
+        "check_smt_divergence",
+        "find_5m_sniper_setup",
+        "find_sweep",
+        "_last_pivot",
+        "find_mss",
+        "find_bos",
+        "find_trend_continuation",
+        "classify_h4_trend_7tier",
+        "audit_candidate_zones",
+        "evaluate_intraday_transition_setup",
+        "run_agent_3"
+      ],
+      "function_count": 32,
+      "imports_unique": [
+        "datetime",
+        "gold_config",
+        "indicators",
+        "orderflow",
+        "time_utils"
+      ],
+      "docstring_first_line": "Agent 3: Multi-timeframe SMC Structure (gold)",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_4_quant_risk.py",
+      "lines": 296,
+      "classes": [],
+      "top_level_functions": [
+        "_floor_step",
+        "run_agent_4"
+      ],
+      "function_count": 2,
+      "imports_unique": [
+        "gold_config",
+        "math"
+      ],
+      "docstring_first_line": "Agent 4: Quant Risk (ATR SL, lot size, spread, margin, net R:R)",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_bus.py",
+      "lines": 79,
+      "classes": [
+        "AgentMessage",
+        "AgentMessageBus"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "threading",
+        "time",
+        "typing",
+        "uuid"
+      ],
+      "docstring_first_line": "agent_bus.py - In-Memory Thread-Safe Event Bus for Multi-Agent Communication",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_correlation.py",
+      "lines": 74,
+      "classes": [
+        "CorrelationBot"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "agent_3_smc_structure",
+        "agent_bus",
+        "gold_config",
+        "typing"
+      ],
+      "docstring_first_line": "agent_correlation.py - Cross-Asset SMT Divergence & Macro Correlation Agent",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_flow.py",
+      "lines": 87,
+      "classes": [
+        "FlowMaster"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "agent_bus",
+        "gold_config",
+        "orderflow",
+        "typing"
+      ],
+      "docstring_first_line": "agent_flow.py - Order Flow & Volume Profile Specialist Agent",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_ict_strategy.py",
+      "lines": 165,
+      "classes": [
+        "IctStrategist"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "agent_bus",
+        "gold_config",
+        "typing"
+      ],
+      "docstring_first_line": "agent_ict_strategy.py - Institutional ICT/SMC Strategy Synthesizer & Scorer Agent",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_inspector.py",
+      "lines": 171,
+      "classes": [
+        "QualityInspector"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "agent_3_smc_structure",
+        "agent_bus",
+        "gold_config",
+        "typing"
+      ],
+      "docstring_first_line": "agent_inspector.py - Quality Inspector (Checker Agent)",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_liquidity.py",
+      "lines": 186,
+      "classes": [
+        "LiquidityMapper"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "agent_3_smc_structure",
+        "agent_bus",
+        "gold_config",
+        "typing"
+      ],
+      "docstring_first_line": "agent_liquidity.py - Major Institutional Liquidity & Runway Guard Agent",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_scalper.py",
+      "lines": 328,
+      "classes": [],
+      "top_level_functions": [
+        "_ema_last",
+        "compute_h1_trend",
+        "compute_h4_trend",
+        "_compute_rvol_15m",
+        "detect_s1_m5_disp_candidate",
+        "evaluate_scalper_signal"
+      ],
+      "function_count": 6,
+      "imports_unique": [
+        "advanced_desk_engine",
+        "agent_1_session_news",
+        "datetime",
+        "gold_config",
+        "indicators",
+        "production_policy"
+      ],
+      "docstring_first_line": "Agent 10: High-Frequency Intraday Scalper (v4.0 - OOS Backtest Proven)",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_scout.py",
+      "lines": 138,
+      "classes": [
+        "PatternScout"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "agent_3_smc_structure",
+        "agent_bus",
+        "gold_config",
+        "typing"
+      ],
+      "docstring_first_line": "agent_scout.py - Pattern Scout (Maker Agent)",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "agent_sniper.py",
+      "lines": 63,
+      "classes": [
+        "SniperExec"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "agent_3_smc_structure",
+        "agent_bus",
+        "gold_config",
+        "typing"
+      ],
+      "docstring_first_line": "agent_sniper.py - 5M Micro-Structure Sniper Entry Refinement Agent",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "footprint_engine.py",
+      "lines": 122,
+      "classes": [],
+      "top_level_functions": [
+        "build_footprint"
+      ],
+      "function_count": 1,
+      "imports_unique": [
+        "comex_adapter",
+        "datetime",
+        "heatmap_engine"
+      ],
+      "docstring_first_line": "footprint_engine.py - Honest Volume-Node & Footprint Availability Engine for XAU/USD",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "gold_coordinator.py",
+      "lines": 800,
+      "classes": [
+        "JournalReadError"
+      ],
+      "top_level_functions": [
+        "journal_for",
+        "_signal_key_of",
+        "broker_limit_check",
+        "audit_trade_setup",
+        "state_file_for",
+        "_load_confirmation_state",
+        "_persist_confirmation_state",
+        "_read_journal",
+        "_journal_limits",
+        "already_logged",
+        "log_signal",
+        "_resolve_outcome",
+        "update_journal_outcomes",
+        "format_signal"
+      ],
+      "function_count": 14,
+      "imports_unique": [
+        "advanced_desk_engine",
+        "agent_1_session_news",
+        "agent_2_usd_gate",
+        "agent_3_smc_structure",
+        "agent_4_quant_risk",
+        "agent_bus",
+        "agent_correlation",
+        "agent_flow",
+        "agent_ict_strategy",
+        "agent_inspector",
+        "agent_liquidity",
+        "agent_scout",
+        "agent_sniper",
+        "alerts_telegram",
+        "csv",
+        "datetime",
+        "db_store",
+        "gold_config",
+        "json",
+        "lesson_learning",
+        "lessons_guard",
+        "os",
+        "production_policy",
+        "research_filters",
+        "signal_diagnostics",
+        "strategy_registry",
+        "threading",
+        "time",
+        "time_utils"
+      ],
+      "docstring_first_line": "Master Gold Desk Coordinator (4-agent synthesis) - master_desk_coordinator.py ka gold version.",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "heatmap_engine.py",
+      "lines": 1041,
+      "classes": [],
+      "top_level_functions": [
+        "_resample_bars",
+        "_ema_series",
+        "_session_vwap_series",
+        "validate_market_data",
+        "_inspect_volume_series",
+        "_build_profile_buckets",
+        "analyze_sessions",
+        "_extract_liquidity_walls",
+        "detect_contextual_sweeps",
+        "detect_absorption_and_volume",
+        "compute_mtf_matrix",
+        "evaluate_entry_state_machine",
+        "build_trade_setup",
+        "build_heatmap"
+      ],
+      "function_count": 14,
+      "imports_unique": [
+        "datetime",
+        "indicators",
+        "math",
+        "zoneinfo"
+      ],
+      "docstring_first_line": "heatmap_engine.py - Honest Bookmap-Inspired XAU/USD Liquidity, Sweep, Volume & Absorption Engine",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "lesson_learning.py",
+      "lines": 161,
+      "classes": [],
+      "top_level_functions": [
+        "_append",
+        "save_signal_features",
+        "_features_for",
+        "_r_map",
+        "record_outcome",
+        "analyze_learning_patterns",
+        "propose_parameter_change"
+      ],
+      "function_count": 7,
+      "imports_unique": [
+        "csv",
+        "datetime",
+        "db_store",
+        "gold_config",
+        "json",
+        "os"
+      ],
+      "docstring_first_line": "Auto-learning: har signal ke features save, trade band hone par trade_log/loss_log mein likhna.",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "lessons_guard.py",
+      "lines": 74,
+      "classes": [],
+      "top_level_functions": [
+        "load_lessons",
+        "_ema",
+        "desk_features",
+        "evaluate",
+        "guard"
+      ],
+      "function_count": 5,
+      "imports_unique": [
+        "datetime",
+        "gold_config",
+        "json",
+        "os"
+      ],
+      "docstring_first_line": "Lessons guard: lessons.json ke rules signal par lagata hai (block / warn / flip). Features na milen to rule skip.",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "missed_opportunity_tracker.py",
+      "lines": 290,
+      "classes": [],
+      "top_level_functions": [
+        "_load_log",
+        "_save_log",
+        "record_rejected_candidate",
+        "evaluate_missed_opportunities",
+        "compute_missed_opportunity_summary"
+      ],
+      "function_count": 5,
+      "imports_unique": [
+        "json",
+        "os",
+        "time"
+      ],
+      "docstring_first_line": "missed_opportunity_tracker.py - Two-Phase Hypothetical Rejected-Candidate & Missed Opportunity Diagnostics.",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "orderflow.py",
+      "lines": 179,
+      "classes": [],
+      "top_level_functions": [
+        "volume_profile",
+        "bar_delta",
+        "cvd",
+        "tick_delta_mt5",
+        "session_bars",
+        "analyze",
+        "filter_failures"
+      ],
+      "function_count": 7,
+      "imports_unique": [
+        "MetaTrader5",
+        "datetime",
+        "gold_config",
+        "time"
+      ],
+      "docstring_first_line": "Order-flow PROXIES (free data). Asli order book / footprint nahi hai:",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "performance_tracker.py",
+      "lines": 421,
+      "classes": [],
+      "top_level_functions": [
+        "_safe_float",
+        "_is_ignored_status",
+        "_classify_outcome",
+        "_compute_group_metrics",
+        "compute_performance_report",
+        "_already_logged",
+        "record_v3_outcome_to_learning"
+      ],
+      "function_count": 7,
+      "imports_unique": [
+        "csv",
+        "datetime",
+        "db_store",
+        "json",
+        "os",
+        "zoneinfo"
+      ],
+      "docstring_first_line": "performance_tracker.py - Unified Self-Learning, Per-Setup Attribution & Rolling Edge-Decay Monitor (v4.0)",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "strategy_families.py",
+      "lines": 555,
+      "classes": [],
+      "top_level_functions": [
+        "_make_out",
+        "_check_common_guards",
+        "_eval_liquidity_reversal",
+        "_eval_momentum_continuation",
+        "_eval_breakout_retest",
+        "_eval_intraday_transition",
+        "_eval_ob_fvg_continuation",
+        "_eval_range_reversal",
+        "_eval_s1_scalper",
+        "evaluate_family_on_bars",
+        "evaluate_all_executable_strategies"
+      ],
+      "function_count": 11,
+      "imports_unique": [
+        "agent_3_smc_structure",
+        "agent_scalper",
+        "gold_config",
+        "indicators"
+      ],
+      "docstring_first_line": "strategy_families.py - Canonical Executable Multi-Strategy Implementations (Families A-G).",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "strategy_registry.py",
+      "lines": 1033,
+      "classes": [],
+      "top_level_functions": [
+        "evaluate_multi_strategy_dashboard",
+        "list_strategies",
+        "select_production_strategy",
+        "evaluate_10_state_machine",
+        "build_signal_explanation"
+      ],
+      "function_count": 5,
+      "imports_unique": [
+        "datetime",
+        "production_policy",
+        "time"
+      ],
+      "docstring_first_line": "strategy_registry.py - Unified Versioned XAU/USD Strategy Registry, Smart Production Strategy Selector,",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    },
+    {
+      "module": "test_production_strategy_audit.py",
+      "lines": 205,
+      "classes": [
+        "TestProductionStrategyAudit"
+      ],
+      "top_level_functions": [],
+      "function_count": 0,
+      "imports_unique": [
+        "agent_3_smc_structure",
+        "datetime",
+        "forward_test",
+        "full_production_bot_backtest",
+        "gold_config",
+        "gold_coordinator",
+        "gold_ui_server",
+        "json",
+        "mt5_client",
+        "os",
+        "strategy_families",
+        "strategy_registry",
+        "sys",
+        "tempfile",
+        "time",
+        "unittest"
+      ],
+      "docstring_first_line": "test_production_strategy_audit.py - Behavioral Integration Tests for Critical Strategy Audit Fixes.",
+      "uses_real_llm_or_ai_runtime": false,
+      "llm_keyword_hits": [],
+      "runtime_paradigm": "DETERMINISTIC_RULES_PYTHON"
+    }
+  ],
+  "ten_role_gap_matrix": [
+    {
+      "role_num": 1,
+      "role": "Market Regime Agent",
+      "existing_coverage": "Partial (agent_3_smc_structure EMA/ADX/7-tier, strategy_families ADX check)",
+      "gap": "No LLM contextual regime thesis or shadow regime shift journaling"
+    },
+    {
+      "role_num": 2,
+      "role": "SMC & Multi-Timeframe Structure Agent",
+      "existing_coverage": "Strong deterministic (agent_3_smc_structure 1955L, agent_ict_strategy 165L, strategy_families 555L)",
+      "gap": "Blocked on Track A when H4<200; no shadow early-entry confluence grading"
+    },
+    {
+      "role_num": 3,
+      "role": "Liquidity & Orderflow Agent",
+      "existing_coverage": "Partial (agent_liquidity 186L, orderflow 179L, footprint_engine 122L, heatmap_engine 1041L)",
+      "gap": "Biquote supplies tickVolume=1/tick (not COMEX futures depth/delta); needs explicit tick-vol proxy discipline"
+    },
+    {
+      "role_num": 4,
+      "role": "Session & Macro/News Agent",
+      "existing_coverage": "Deterministic calendar + session gate (agent_1_session_news 278L, agent_2_usd_gate 223L, agent_correlation 74L)",
+      "gap": "Needs dynamic JSON calendar staleness healing & structured risk annotation"
+    },
+    {
+      "role_num": 5,
+      "role": "Early Entry Intelligence Agent",
+      "existing_coverage": "Partial (agent_scalper 328L, agent_sniper 63L, agent_scout 138L)",
+      "gap": "No shadow 1m/5m confirmation latency scoring vs late chase detection"
+    },
+    {
+      "role_num": 6,
+      "role": "Execution Feasibility & Spread/Slippage Agent",
+      "existing_coverage": "Deterministic (advanced_desk_engine 1022L, biquote_client quote age/spread)",
+      "gap": "No persistent provider degradation root-cause classification"
+    },
+    {
+      "role_num": 7,
+      "role": "Risk & Position Sizing Agent",
+      "existing_coverage": "Strong deterministic (agent_4_quant_risk 296L, advanced_desk_engine)",
+      "gap": "Needs immutable pre-trade shadow invariant check + veto audit trail"
+    },
+    {
+      "role_num": 8,
+      "role": "Lesson-Memory & Mistake-Prevention Agent",
+      "existing_coverage": "File/JSON rules (lesson_learning 161L, lessons_guard 74L, performance_tracker 421L)",
+      "gap": "No queryable SQLite episodic/semantic memory DB linking errors -> code/market state -> QA verdicts"
+    },
+    {
+      "role_num": 9,
+      "role": "Pre-Signal Devil's Advocate / Contrarian Agent",
+      "existing_coverage": "Missing",
+      "gap": "Zero dedicated adversarial bear/bull invalidation challenge agent before emission"
+    },
+    {
+      "role_num": 10,
+      "role": "Independent Supervisor & QA Gatekeeper Agent",
+      "existing_coverage": "Minimal (agent_inspector 171L health checks)",
+      "gap": "No independent pre/post-signal QA gate, incident self-healing proposal engine, or shadow A/B ledger"
+    }
+  ]
+}

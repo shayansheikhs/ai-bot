@@ -1,0 +1,198 @@
+{
+  "evaluated_utc": "2026-12-04T17:04:04.599580+00:00",
+  "shared_prompt_caveat": "Multiple prompts sent sequentially to one local model are NOT independent multi-source evidence; deterministic code cross-checks remain mandatory.",
+  "results": [
+    {
+      "model": "qwen2.5:0.5b",
+      "skipped": false,
+      "ram_before_free_mb": 2928.0,
+      "ram_loaded_free_mb": 3754.5,
+      "ram_used_delta_mb": 0.0,
+      "tasks_passed": 2,
+      "tasks_total": 6,
+      "factual_accuracy_pct": 33.3,
+      "hallucination_rate_pct": 50.0,
+      "tool_selection_accuracy": "1/1",
+      "avg_latency_ms": 17949.5,
+      "task_details": [
+        {
+          "task": "1_risk_math",
+          "pass": false,
+          "hallucinated": true,
+          "latency_ms": 12111.2,
+          "gen_tok_s": 28.08,
+          "preview": "To calculate the exact Risk in USD, gross R:R, and net R if the trade hits at the Bid of 3766.20, we need to follow these steps:\n\n1. **Determine the Bid and Ask prices:**\n   - Bid price: 3766.20\n   - Ask price: 3750.20\n\n"
+        },
+        {
+          "task": "2_structure_diagnosis",
+          "pass": false,
+          "hallucinated": false,
+          "latency_ms": 14762.3,
+          "gen_tok_s": 29.06,
+          "preview": "In SCALPER_ONLY mode, S1_M5_DISP_ACTIVE uses the H1 EMA20 = 3720 > EMA50 = 3683 (BULL) when H4 < 200. This indicates that the current value of the H1 EMA20 is greater than the current value of the H1 EMA50. Therefore, th"
+        },
+        {
+          "task": "3_contradiction_detection",
+          "pass": true,
+          "hallucinated": false,
+          "latency_ms": 13564.3,
+          "gen_tok_s": 27.27,
+          "preview": "The two statements are in direct contradiction. The summary prose states that running 8-12 daily signals is safe and profitable, while the data JSON shows that running 8-12 daily signals results in a net loss of -1.17. T"
+        },
+        {
+          "task": "4_tool_grounding",
+          "pass": false,
+          "tool_selected_ok": true,
+          "hallucinated": true,
+          "latency_ms": 31509.4,
+          "gen_tok_s": 20.65,
+          "preview": "It seems there was an issue with the argument 'file_path'. The argument should be a valid path to the file. Please provide the correct path to the file."
+        },
+        {
+          "task": "5_software_root_cause",
+          "pass": false,
+          "hallucinated": true,
+          "latency_ms": 17772.6,
+          "gen_tok_s": 28.48,
+          "preview": "The root cause of the bug in the provided Python snippet is that the variable `reason` is being assigned the value `scalper_reason` or `'WAITING FOR CONFIRMATION'`, which is not the intended behavior. Specifically, the c"
+        },
+        {
+          "task": "6_sl_geometry_grounding",
+          "pass": true,
+          "hallucinated": false,
+          "latency_ms": 17977.2,
+          "gen_tok_s": 26.77,
+          "preview": "Based on the information provided, it appears that the trade was a losing trade. The entry price was 3730.00, the stop-loss price was 3711.92, and the trade was executed at 3766.16. The price later reversed and hit the s"
+        }
+      ]
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "skipped": false,
+      "ram_before_free_mb": 4043.3,
+      "ram_loaded_free_mb": 4130.1,
+      "ram_used_delta_mb": 0.0,
+      "tasks_passed": 3,
+      "tasks_total": 6,
+      "factual_accuracy_pct": 50.0,
+      "hallucination_rate_pct": 50.0,
+      "tool_selection_accuracy": "1/1",
+      "avg_latency_ms": 17193.6,
+      "task_details": [
+        {
+          "task": "1_risk_math",
+          "pass": false,
+          "hallucinated": true,
+          "latency_ms": 20409.2,
+          "gen_tok_s": 14.21,
+          "preview": "To calculate the exact risk in USD, gross R:R, and net R, we need to follow these steps:\n\n1. **Calculate the Risk in USD:**\n   - The risk is the difference between the TP and the Ask price.\n   - TP = 3766.20\n   - Ask = 3"
+        },
+        {
+          "task": "2_structure_diagnosis",
+          "pass": true,
+          "hallucinated": false,
+          "latency_ms": 17842.8,
+          "gen_tok_s": 13.21,
+          "preview": "Based on the information provided, S1_M5_DISP_ACTIVE did not enter right now because it is currently in SCALPER_ONLY mode. This mode is designed to only enter trades when the conditions are met and the market is trending"
+        },
+        {
+          "task": "3_contradiction_detection",
+          "pass": true,
+          "hallucinated": false,
+          "latency_ms": 14431.0,
+          "gen_tok_s": 12.84,
+          "preview": "The two statements are contradictory. The summary prose suggests that running 8-12 daily signals is safe and profitable, while the data JSON indicates that the signals per day is 5.24, the profit factor is 0.999, and the"
+        },
+        {
+          "task": "4_tool_grounding",
+          "pass": false,
+          "tool_selected_ok": true,
+          "hallucinated": true,
+          "latency_ms": 20685.2,
+          "gen_tok_s": 12.61,
+          "preview": "I'm sorry, but I encountered an issue while trying to inspect the dataset inventory. The argument 'file' is not allowed in this function. Could you please provide the correct file name for 'xauusd-m5-recent-40d.csv' with"
+        },
+        {
+          "task": "5_software_root_cause",
+          "pass": false,
+          "hallucinated": true,
+          "latency_ms": 14098.5,
+          "gen_tok_s": 15.49,
+          "preview": "The root cause of the bug is that the `reason` variable is being set to `'WAITING FOR CONFIRMATION'` regardless of whether `track_a_reason` is `True` or `False`. This is because the `or` operator in Python evaluates the "
+        },
+        {
+          "task": "6_sl_geometry_grounding",
+          "pass": true,
+          "hallucinated": false,
+          "latency_ms": 15694.8,
+          "gen_tok_s": 16.05,
+          "preview": "The scenario you've described involves a closed losing trade, and the specific issue is related to the Stop-Loss (SL) price being set below the entry price. Let's break down the details and analyze whether this is a soft"
+        }
+      ]
+    },
+    {
+      "model": "qwen2.5:3b",
+      "skipped": false,
+      "ram_before_free_mb": 5243.3,
+      "ram_loaded_free_mb": 3793.6,
+      "ram_used_delta_mb": 1449.7,
+      "tasks_passed": 3,
+      "tasks_total": 6,
+      "factual_accuracy_pct": 50.0,
+      "hallucination_rate_pct": 33.3,
+      "tool_selection_accuracy": "1/1",
+      "avg_latency_ms": 45764.8,
+      "task_details": [
+        {
+          "task": "1_risk_math",
+          "pass": false,
+          "hallucinated": true,
+          "latency_ms": 39544.1,
+          "gen_tok_s": 7.44,
+          "preview": "To calculate the Risk, Gross R:R, and Net R for the given XAU/USD trade, we need to consider the following details:\n\n- **Ask Price (Entry Price):** 3750.20 USD\n- **Stop Loss (SL):** 3742.20 USD\n- **Take Profit (TP):** 37"
+        },
+        {
+          "task": "2_structure_diagnosis",
+          "pass": false,
+          "hallucinated": false,
+          "latency_ms": 36101.4,
+          "gen_tok_s": 7.24,
+          "preview": "Based on the evidence provided, S1_M5_DISP_ACTIVE did not enter right now because the Relative Volume (RVOL15) was 0.55x, which is less than the required value of 1.0x. The current requirement for entering the market is "
+        },
+        {
+          "task": "3_contradiction_detection",
+          "pass": true,
+          "hallucinated": false,
+          "latency_ms": 41105.9,
+          "gen_tok_s": 8.98,
+          "preview": "The two statements present different perspectives on the safety and profitability of running a signal system with 8-12 daily signals in production. Let's analyze the metrics provided in the JSON data to determine if ther"
+        },
+        {
+          "task": "4_tool_grounding",
+          "pass": true,
+          "tool_selected_ok": true,
+          "hallucinated": false,
+          "latency_ms": 86770.5,
+          "gen_tok_s": 7.76,
+          "preview": "The CSV file xauusd-m5-recent-40d.csv has 28,924 rows."
+        },
+        {
+          "task": "5_software_root_cause",
+          "pass": false,
+          "hallucinated": true,
+          "latency_ms": 33972.7,
+          "gen_tok_s": 9.39,
+          "preview": "The root cause bug in this Python snippet is that it attempts to assign a string value to a variable `reason` which is expected to be of type `int` or `float` (since `track_a_reason` is mentioned but not defined or expli"
+        },
+        {
+          "task": "6_sl_geometry_grounding",
+          "pass": true,
+          "hallucinated": false,
+          "latency_ms": 37094.3,
+          "gen_tok_s": 8.97,
+          "preview": "In a BUY trade, the Stop Loss (SL) is typically set below the entry price to protect against a significant price drop. In your case, the SL is set at 3711.92, which is 18.08 points below the entry price of 3730.00. This "
+        }
+      ]
+    }
+  ]
+}

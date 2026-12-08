@@ -1,0 +1,78 @@
+{
+  "benchmark_utc": "2026-12-04T00:01:04.878187+00:00",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "python_version": "3.14.6",
+  "cpu": {
+    "Name": "Intel(R) Xeon(R) CPU E5-1620 v3 @ 3.50GHz",
+    "NumberOfCores": 4,
+    "NumberOfLogicalProcessors": 8,
+    "MaxClockSpeed": 3501
+  },
+  "memory": {
+    "total_ram_gb": 23.95,
+    "free_ram_gb": 5.48
+  },
+  "gpu": {
+    "Name": "NVIDIA Quadro 2000",
+    "AdapterRAM": 1073741824,
+    "DriverVersion": "10.18.13.5362"
+  },
+  "disk_c": {
+    "total_gb": 232.13,
+    "free_gb": 48.04
+  },
+  "python_ai_packages": {
+    "openai": "1.35.13",
+    "pydantic": "2.13.4",
+    "httpx": "0.28.1",
+    "ollama": "NOT_INSTALLED",
+    "anthropic": "NOT_INSTALLED",
+    "llama_cpp": "NOT_INSTALLED",
+    "torch": "NOT_INSTALLED",
+    "onnxruntime": "NOT_INSTALLED"
+  },
+  "ollama_probe": {
+    "ollama_binary": null,
+    "endpoint": "http://127.0.0.1:11434/api/tags",
+    "http_status": "UNREACHABLE (URLError: <urlopen error timed out>)",
+    "status": "BLOCKED_OLLAMA_NOT_INSTALLED",
+    "installed_models": [],
+    "live_tok_per_sec_measured": null,
+    "note": "Ollama binary and daemon are not present on this Windows host; live LLM tokens/sec cannot be measured without fabricating data."
+  },
+  "host_benchmarks": {
+    "cpu_1m_float_ops_sec": 0.1825,
+    "checksum": 499999.01,
+    "json_10k_roundtrip_sec": 0.1654,
+    "sqlite_2k_inserts_commit_sec": 0.1316,
+    "sqlite_verified_rows": 2000
+  },
+  "model_fit_assessment": {
+    "gpu_cuda_usable_for_ollama": false,
+    "gpu_reason": "NVIDIA Quadro 2000 (1 GB VRAM, Fermi Compute Capability 2.1) is below modern CUDA >=5.0 minimum; inference runs CPU-only.",
+    "recommended_cpu_models_within_free_ram": [
+      {
+        "model": "qwen2.5:1.5b-instruct-q4_K_M",
+        "approx_ram_gb": 1.4,
+        "fit": "SAFE_FAST_PRIMARY"
+      },
+      {
+        "model": "llama3.2:3b-instruct-q4_K_M",
+        "approx_ram_gb": 2.4,
+        "fit": "VIABLE_WITH_STRICT_SERIAL_AGENTS"
+      },
+      {
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "approx_ram_gb": 2.3,
+        "fit": "VIABLE_TOOL_CALLING_CANDIDATE"
+      }
+    ],
+    "unsuitable_under_current_load": [
+      {
+        "model": "7b-8b Q4_K_M (e.g., qwen2.5:7b / llama3.1:8b)",
+        "approx_ram_gb": 5.8,
+        "fit": "RISK_SWAP_OOM (free RAM currently ~5.5 GB with live processes)"
+      }
+    ]
+  }
+}

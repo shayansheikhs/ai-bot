@@ -1,0 +1,23 @@
+[Unit]
+Description=Gold Quant Desk v4.1 (SCALPER_ONLY + Biquote Live UI & Scanner)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=goldbot
+Group=goldbot
+WorkingDirectory=/opt/gold-desk/gold-fix
+EnvironmentFile=/opt/gold-desk/gold-fix/.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/gold-desk/.venv/bin/python -u /opt/gold-desk/gold-fix/gold_ui_server.py
+Restart=always
+RestartSec=5
+StartLimitIntervalSec=0
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/gold-desk/gold-fix
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,128 @@
+{
+  "started_utc": "2026-12-03T23:05:25Z",
+  "ended_utc": "2026-12-03T23:10:26Z",
+  "duration_sec": 300.0,
+  "rest_requests": 95,
+  "rest_success_count": 95,
+  "rest_success_pct": 100.0,
+  "http_status_counts": {
+    "200": 95
+  },
+  "latency_ms": {
+    "avg": 180.33,
+    "median": 187.59,
+    "p95": 205.38,
+    "p99": 235.83,
+    "max": 506.59
+  },
+  "spread_usd": {
+    "avg": 0.1432,
+    "max": 0.154
+  },
+  "quote_age_sec": {
+    "min": 0.12,
+    "median": 1.13,
+    "max": 3.61
+  },
+  "stale_or_closed_pct": 0.0,
+  "unique_quote_updates_rest": 95,
+  "repeated_identical_rest_polls": 0,
+  "longest_unupdated_interval_sec": 3.5,
+  "market_state_transitions": [
+    {
+      "wall_utc": "2026-12-03T23:05:25Z",
+      "from": null,
+      "to": "open",
+      "quote_utc": "2026-12-03T23:05:24Z",
+      "age_sec": 1.13
+    }
+  ],
+  "final_tick": {
+    "provider": "biquote",
+    "symbol": "XAUUSD",
+    "canonical_symbol": "XAU_USD",
+    "bid": 3731.702,
+    "ask": 3731.842,
+    "mid": 3731.772,
+    "spread": 0.14,
+    "time": 1796339423,
+    "time_exact": 1796339423.0,
+    "source_time_iso": "2026-12-03T23:10:23Z",
+    "age_sec": 1.13,
+    "provider_quote_age_sec": 1,
+    "provider_stale": false,
+    "is_stale": false,
+    "market_state": "open",
+    "tradeable": true,
+    "source": "ScoreCM.com",
+    "exchange": "OTC",
+    "day_high": 3778.072,
+    "day_low": 3637.583,
+    "direction": "UP",
+    "day_diff_percent": 3.795,
+    "source_class": "VERIFIED_BIQUOTE_LIVE",
+    "volume_source": "BIQUOTE_TICK_VOLUME_ONLY (mt5/broker tickVolume; actual volume=0; NOT COMEX/exchange volume or order-flow delta)"
+  },
+  "signalr_stream": {
+    "health": {
+      "connected": true,
+      "connection_status": "BIQUOTE_STREAMING",
+      "subscribed_symbols": [
+        "XAUUSD"
+      ],
+      "subscription_state": {
+        "XAUUSD": {
+          "symbol": "XAUUSD",
+          "state": "open",
+          "quoteAgeSeconds": 0,
+          "seeded": true
+        }
+      },
+      "messages_received": 289,
+      "ticks_accepted": 268,
+      "ticks_rejected_duplicate": 0,
+      "ticks_rejected_invalid": 0,
+      "reconnect_count": 0,
+      "disconnect_count": 0,
+      "last_message_age_sec": 0.95,
+      "last_quote_age_sec": 2.13,
+      "last_error": null
+    },
+    "latest_quote": {
+      "provider": "biquote",
+      "symbol": "XAUUSD",
+      "canonical_symbol": "XAU_USD",
+      "bid": 3731.702,
+      "ask": 3731.842,
+      "mid": 3731.772,
+      "spread": 0.14,
+      "time": 1796339423,
+      "time_exact": 1796339423.0,
+      "source_time_iso": "2026-12-03T23:10:23Z",
+      "age_sec": 1.18,
+      "provider_quote_age_sec": null,
+      "provider_stale": false,
+      "is_stale": false,
+      "market_state": "open",
+      "tradeable": true,
+      "source": "ScoreCM.com",
+      "exchange": "OTC",
+      "day_high": 3778.072,
+      "day_low": 3637.583,
+      "direction": "UP",
+      "day_diff_percent": 3.795,
+      "source_class": "VERIFIED_BIQUOTE_LIVE",
+      "volume_source": "BIQUOTE_TICK_VOLUME_ONLY (mt5/broker tickVolume; actual volume=0; NOT COMEX/exchange volume or order-flow delta)"
+    }
+  },
+  "independent_reference_comparison": {
+    "reference_provider": "Dukascopy public XAU/USD BID",
+    "ref_last_m5_utc": "2026-12-03T23:05:00Z",
+    "ref_last_m5_close": 3730.895,
+    "biquote_bid": 3731.702,
+    "biquote_ask": 3731.842,
+    "biquote_quote_utc": "2026-12-03T23:10:23Z",
+    "basis_diff_usd": 0.877,
+    "note": "Indicative OTC comparison only; exact parity across independent brokers is not expected."
+  }
+}

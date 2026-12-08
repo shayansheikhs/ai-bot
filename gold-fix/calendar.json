@@ -1,0 +1,46 @@
+{
+  "_note": "Auto-updated from live ForexFactory feed",
+  "last_verified": "2026-12-08",
+  "events": [
+    {
+      "time_utc": "2026-12-09T19:00:00Z",
+      "title": "Federal Funds Rate",
+      "impact": "high"
+    },
+    {
+      "time_utc": "2026-12-09T19:00:00Z",
+      "title": "FOMC Economic Projections",
+      "impact": "high"
+    },
+    {
+      "time_utc": "2026-12-09T19:00:00Z",
+      "title": "FOMC Statement",
+      "impact": "high"
+    },
+    {
+      "time_utc": "2026-12-09T19:30:00Z",
+      "title": "FOMC Press Conference",
+      "impact": "high"
+    },
+    {
+      "time_utc": "2026-12-10T13:30:00Z",
+      "title": "Core CPI m/m",
+      "impact": "high"
+    },
+    {
+      "time_utc": "2026-12-10T13:30:00Z",
+      "title": "Core CPI y/y",
+      "impact": "high"
+    },
+    {
+      "time_utc": "2026-12-10T13:30:00Z",
+      "title": "CPI m/m",
+      "impact": "high"
+    },
+    {
+      "time_utc": "2026-12-10T13:30:00Z",
+      "title": "CPI y/y",
+      "impact": "high"
+    }
+  ]
+}

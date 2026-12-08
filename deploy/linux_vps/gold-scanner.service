@@ -1,0 +1,23 @@
+[Unit]
+Description=Gold Quant Desk Live Entry Scanner (WhatsApp & Telegram Signal Dispatcher)
+After=network-online.target gold-desk.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=goldbot
+Group=goldbot
+WorkingDirectory=/opt/gold-desk/gold-fix
+EnvironmentFile=/opt/gold-desk/gold-fix/.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/gold-desk/.venv/bin/python -u /opt/gold-desk/gold-fix/live_entry_scanner.py
+Restart=always
+RestartSec=5
+StartLimitIntervalSec=0
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/gold-desk/gold-fix
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,707 @@
+{
+  "exported_utc": "2026-12-04T22:46:18.389959+00:00",
+  "total_experiments": 28,
+  "holdout_touches_logged": 7,
+  "experiments": [
+    {
+      "exp_id": "FINAL_F11_M1_MICROSTRUCTURE",
+      "created_utc": "2026-12-04T22:46:18.358158+00:00",
+      "strategy_name": "F11_M1_MICROSTRUCTURE",
+      "holdout_touched": false,
+      "is_pf": 1.006,
+      "is_n": 31,
+      "oos1_pf": null,
+      "oos2_pf": null,
+      "holdout_pf": null,
+      "prospective_n": 31,
+      "verdict": "REJECTED_DATA_AND_COST",
+      "rationale": "REJECTED_INSUFFICIENT_M1_ARCHIVE_AND_HIGH_COST_DRAG",
+      "params": {
+        "timeframe": "M1"
+      },
+      "datasets_accessed": [
+        "PROSPECTIVE_BIQUOTE_M1"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F10_INTRADAY_TREND_TRANSITION_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:46:18.331667+00:00",
+      "strategy_name": "F10_INTRADAY_TREND_TRANSITION_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 1.011,
+      "is_n": 74,
+      "oos1_pf": 0.875,
+      "oos2_pf": 0.706,
+      "holdout_pf": null,
+      "prospective_n": 0,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(1.011); OOS1_decay(0.875); OOS2_decay(0.706); weak_pooled_OOS_PF(0.845)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F10_INTRADAY_TREND_TRANSITION_SINGLE",
+      "created_utc": "2026-12-04T22:46:17.188761+00:00",
+      "strategy_name": "F10_INTRADAY_TREND_TRANSITION_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 1.224,
+      "is_n": 74,
+      "oos1_pf": 0.751,
+      "oos2_pf": 0.609,
+      "holdout_pf": null,
+      "prospective_n": 0,
+      "verdict": "REJECTED",
+      "rationale": "OOS1_decay(0.751); OOS2_decay(0.609); weak_pooled_OOS_PF(0.72)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F09_RANGE_REVERSAL_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:46:16.115505+00:00",
+      "strategy_name": "F09_RANGE_REVERSAL_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 0.973,
+      "is_n": 33,
+      "oos1_pf": 2.489,
+      "oos2_pf": 0.753,
+      "holdout_pf": 0.0,
+      "prospective_n": 0,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.973); OOS2_decay(0.753)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F09_RANGE_REVERSAL_SINGLE",
+      "created_utc": "2026-12-04T22:46:14.988285+00:00",
+      "strategy_name": "F09_RANGE_REVERSAL_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 0.786,
+      "is_n": 33,
+      "oos1_pf": 2.167,
+      "oos2_pf": 0.817,
+      "holdout_pf": 0.0,
+      "prospective_n": 0,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.786); OOS2_decay(0.817)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F08_VOL_ADAPTIVE_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:46:13.977592+00:00",
+      "strategy_name": "F08_VOL_ADAPTIVE_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": null,
+      "is_n": 0,
+      "oos1_pf": 1.955,
+      "oos2_pf": 1.275,
+      "holdout_pf": null,
+      "prospective_n": 0,
+      "verdict": "REJECTED",
+      "rationale": "low_IS_n(0); weak_IS_PF(0.0)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F08_VOL_ADAPTIVE_SINGLE",
+      "created_utc": "2026-12-04T22:46:13.021194+00:00",
+      "strategy_name": "F08_VOL_ADAPTIVE_SINGLE",
+      "holdout_touched": false,
+      "is_pf": null,
+      "is_n": 0,
+      "oos1_pf": 0.942,
+      "oos2_pf": 1.679,
+      "holdout_pf": null,
+      "prospective_n": 0,
+      "verdict": "REJECTED",
+      "rationale": "low_IS_n(0); weak_IS_PF(0.0); OOS1_decay(0.942)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F07_LONDON_NY_SESSION_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:46:11.973501+00:00",
+      "strategy_name": "F07_LONDON_NY_SESSION_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 0.669,
+      "is_n": 432,
+      "oos1_pf": 1.004,
+      "oos2_pf": 1.11,
+      "holdout_pf": 1.169,
+      "prospective_n": 2,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.669); OOS1_decay(1.004); weak_pooled_OOS_PF(1.05)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F07_LONDON_NY_SESSION_SINGLE",
+      "created_utc": "2026-12-04T22:46:10.506805+00:00",
+      "strategy_name": "F07_LONDON_NY_SESSION_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 0.777,
+      "is_n": 432,
+      "oos1_pf": 1.21,
+      "oos2_pf": 1.333,
+      "holdout_pf": 1.641,
+      "prospective_n": 2,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.777)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F06_BREAKOUT_RETEST_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:46:08.662415+00:00",
+      "strategy_name": "F06_BREAKOUT_RETEST_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 0.836,
+      "is_n": 85,
+      "oos1_pf": 1.639,
+      "oos2_pf": 1.249,
+      "holdout_pf": 1.836,
+      "prospective_n": 2,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.836)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F06_BREAKOUT_RETEST_SINGLE",
+      "created_utc": "2026-12-04T22:46:07.463531+00:00",
+      "strategy_name": "F06_BREAKOUT_RETEST_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 0.863,
+      "is_n": 85,
+      "oos1_pf": 1.292,
+      "oos2_pf": 0.998,
+      "holdout_pf": 3.578,
+      "prospective_n": 2,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.863); OOS2_decay(0.998)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F05_M5_MOMENTUM_SCALP_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:46:06.240926+00:00",
+      "strategy_name": "F05_M5_MOMENTUM_SCALP_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 0.978,
+      "is_n": 182,
+      "oos1_pf": 1.082,
+      "oos2_pf": 0.984,
+      "holdout_pf": 1.606,
+      "prospective_n": 0,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.978); OOS2_decay(0.984); weak_pooled_OOS_PF(1.075)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F05_M5_MOMENTUM_SCALP_SINGLE",
+      "created_utc": "2026-12-04T22:46:04.280272+00:00",
+      "strategy_name": "F05_M5_MOMENTUM_SCALP_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 1.013,
+      "is_n": 182,
+      "oos1_pf": 1.076,
+      "oos2_pf": 0.955,
+      "holdout_pf": 2.19,
+      "prospective_n": 0,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(1.013); OOS2_decay(0.955); weak_pooled_OOS_PF(1.078)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F04_FVG_OB_RETEST_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:46:02.545918+00:00",
+      "strategy_name": "F04_FVG_OB_RETEST_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 0.869,
+      "is_n": 197,
+      "oos1_pf": 0.992,
+      "oos2_pf": 1.126,
+      "holdout_pf": 2.016,
+      "prospective_n": 3,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.869); OOS1_decay(0.992); weak_pooled_OOS_PF(1.097)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F04_FVG_OB_RETEST_SINGLE",
+      "created_utc": "2026-12-04T22:46:00.885651+00:00",
+      "strategy_name": "F04_FVG_OB_RETEST_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 0.901,
+      "is_n": 197,
+      "oos1_pf": 0.844,
+      "oos2_pf": 1.178,
+      "holdout_pf": 2.019,
+      "prospective_n": 3,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.901); OOS1_decay(0.844); weak_pooled_OOS_PF(1.02)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F03_LIQ_SWEEP_REVERSAL_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:45:59.192298+00:00",
+      "strategy_name": "F03_LIQ_SWEEP_REVERSAL_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 0.442,
+      "is_n": 22,
+      "oos1_pf": 0.395,
+      "oos2_pf": 1.596,
+      "holdout_pf": 0.0,
+      "prospective_n": 1,
+      "verdict": "REJECTED",
+      "rationale": "low_IS_n(22); weak_IS_PF(0.442); OOS1_decay(0.395); weak_pooled_OOS_PF(0.688)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F03_LIQ_SWEEP_REVERSAL_SINGLE",
+      "created_utc": "2026-12-04T22:45:58.109510+00:00",
+      "strategy_name": "F03_LIQ_SWEEP_REVERSAL_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 0.495,
+      "is_n": 22,
+      "oos1_pf": 0.248,
+      "oos2_pf": 1.409,
+      "holdout_pf": 0.0,
+      "prospective_n": 1,
+      "verdict": "REJECTED",
+      "rationale": "low_IS_n(22); weak_IS_PF(0.495); OOS1_decay(0.248); weak_pooled_OOS_PF(0.549)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F02_SMC_ICT_BOS_CHOCH_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:45:56.962883+00:00",
+      "strategy_name": "F02_SMC_ICT_BOS_CHOCH_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 0.849,
+      "is_n": 157,
+      "oos1_pf": 0.747,
+      "oos2_pf": 1.107,
+      "holdout_pf": 4.904,
+      "prospective_n": 1,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.849); OOS1_decay(0.747); weak_pooled_OOS_PF(0.978)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F02_SMC_ICT_BOS_CHOCH_SINGLE",
+      "created_utc": "2026-12-04T22:45:55.670114+00:00",
+      "strategy_name": "F02_SMC_ICT_BOS_CHOCH_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 0.953,
+      "is_n": 157,
+      "oos1_pf": 0.754,
+      "oos2_pf": 1.025,
+      "holdout_pf": 6.416,
+      "prospective_n": 1,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(0.953); OOS1_decay(0.754); OOS2_decay(1.025); weak_pooled_OOS_PF(0.96)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F01_FROZEN_V41_S1_PARTIAL_BE",
+      "created_utc": "2026-12-04T22:45:54.410485+00:00",
+      "strategy_name": "F01_FROZEN_V41_S1_PARTIAL_BE",
+      "holdout_touched": false,
+      "is_pf": 1.106,
+      "is_n": 222,
+      "oos1_pf": 1.117,
+      "oos2_pf": 0.904,
+      "holdout_pf": 1.864,
+      "prospective_n": 4,
+      "verdict": "REJECTED",
+      "rationale": "weak_IS_PF(1.106); OOS2_decay(0.904); weak_pooled_OOS_PF(1.071)",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "PARTIAL_BE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "FINAL_F01_FROZEN_V41_S1_SINGLE",
+      "created_utc": "2026-12-04T22:45:51.475288+00:00",
+      "strategy_name": "F01_FROZEN_V41_S1_SINGLE",
+      "holdout_touched": false,
+      "is_pf": 1.27,
+      "is_n": 222,
+      "oos1_pf": 0.868,
+      "oos2_pf": 0.84,
+      "holdout_pf": 1.686,
+      "prospective_n": 4,
+      "verdict": "FROZEN_BASELINE",
+      "rationale": "Production baseline: IS_PF=1.27, OOS1_PF=0.868, OOS2_PF=0.84, POOLED_OOS_PF=0.904",
+      "params": {
+        "cooldown_bars": 3,
+        "tp_mode": "SINGLE"
+      },
+      "datasets_accessed": [
+        "IS_TRAIN",
+        "OOS_WALK_1",
+        "OOS_WALK_2",
+        "FROZEN_UNSEEN",
+        "PROSPECTIVE_BIQUOTE"
+      ]
+    },
+    {
+      "exp_id": "V4_PORTFOLIO_V7_REGIME_ROUTED_CONC2",
+      "created_utc": "2026-12-04T21:01:10.694723+00:00",
+      "strategy_name": "V7_REGIME_ROUTED_PORTFOLIO",
+      "holdout_touched": true,
+      "is_pf": 1.152,
+      "is_n": 351,
+      "oos1_pf": 1.062,
+      "oos2_pf": 1.179,
+      "holdout_pf": 1.903,
+      "prospective_n": 2,
+      "verdict": "RESEARCH_PORTFOLIO_PENDING_30D_FORWARD",
+      "rationale": "Combines ONLY IS-qualified sleeves with ADX>=20 routing on research sleeves.",
+      "params": {
+        "max_concurrent": 2,
+        "qualified_sleeves": [
+          "S1_M5_DISP_ACTIVE",
+          "V2_M5_DISP_CONT_STRUCTURAL",
+          "V3_VOL_ADAPTIVE_ENTRY"
+        ],
+        "regime_rule": "S1_always + V2/V3_ADX>=20"
+      },
+      "datasets_accessed": [
+        "18M_IS_TRAIN",
+        "18M_OOS_WALK_1",
+        "18M_OOS_WALK_2",
+        "40D_UNSEEN_HOLDOUT",
+        "BIQUOTE_PROSPECTIVE"
+      ]
+    },
+    {
+      "exp_id": "V4_SLEEVE_06_V6_EARLY_DISPLACEMENT_M5",
+      "created_utc": "2026-12-04T21:01:10.453998+00:00",
+      "strategy_name": "V6_EARLY_DISPLACEMENT_M5",
+      "holdout_touched": true,
+      "is_pf": 0.985,
+      "is_n": 371,
+      "oos1_pf": 0.996,
+      "oos2_pf": 1.127,
+      "holdout_pf": 2.514,
+      "prospective_n": 2,
+      "verdict": "REJECTED_IN_IS",
+      "rationale": "IS Net=-3.69R, OOS1=-0.58R, OOS2=+13.15R, Unseen=+11.11R",
+      "params": {
+        "cost_rule": "BID_ASK_PLUS_037",
+        "selection_gate": "IS_PF>=1.05_AND_N>=30"
+      },
+      "datasets_accessed": [
+        "18M_IS_TRAIN",
+        "18M_OOS_WALK_1",
+        "18M_OOS_WALK_2",
+        "40D_UNSEEN_HOLDOUT",
+        "BIQUOTE_PROSPECTIVE"
+      ]
+    },
+    {
+      "exp_id": "V4_SLEEVE_05_V5_LIQUIDITY_SWEEP_REVERSAL",
+      "created_utc": "2026-12-04T21:01:09.950959+00:00",
+      "strategy_name": "V5_LIQUIDITY_SWEEP_REVERSAL",
+      "holdout_touched": true,
+      "is_pf": 0.495,
+      "is_n": 22,
+      "oos1_pf": 0.267,
+      "oos2_pf": 1.409,
+      "holdout_pf": 0.0,
+      "prospective_n": 1,
+      "verdict": "REJECTED_IN_IS",
+      "rationale": "IS Net=-9.32R, OOS1=-10.37R, OOS2=+2.78R, Unseen=-2.27R",
+      "params": {
+        "cost_rule": "BID_ASK_PLUS_037",
+        "selection_gate": "IS_PF>=1.05_AND_N>=30"
+      },
+      "datasets_accessed": [
+        "18M_IS_TRAIN",
+        "18M_OOS_WALK_1",
+        "18M_OOS_WALK_2",
+        "40D_UNSEEN_HOLDOUT",
+        "BIQUOTE_PROSPECTIVE"
+      ]
+    },
+    {
+      "exp_id": "V4_SLEEVE_04_V4_LONDON_NY_ORB_CONTINUATION",
+      "created_utc": "2026-12-04T21:01:09.853571+00:00",
+      "strategy_name": "V4_LONDON_NY_ORB_CONTINUATION",
+      "holdout_touched": true,
+      "is_pf": 0.754,
+      "is_n": 300,
+      "oos1_pf": 1.211,
+      "oos2_pf": 1.177,
+      "holdout_pf": 1.982,
+      "prospective_n": 1,
+      "verdict": "REJECTED_IN_IS",
+      "rationale": "IS Net=-55.18R, OOS1=+22.80R, OOS2=+11.76R, Unseen=+9.52R",
+      "params": {
+        "cost_rule": "BID_ASK_PLUS_037",
+        "selection_gate": "IS_PF>=1.05_AND_N>=30"
+      },
+      "datasets_accessed": [
+        "18M_IS_TRAIN",
+        "18M_OOS_WALK_1",
+        "18M_OOS_WALK_2",
+        "40D_UNSEEN_HOLDOUT",
+        "BIQUOTE_PROSPECTIVE"
+      ]
+    },
+    {
+      "exp_id": "V4_SLEEVE_03_V3_VOL_ADAPTIVE_ENTRY",
+      "created_utc": "2026-12-04T21:01:09.725133+00:00",
+      "strategy_name": "V3_VOL_ADAPTIVE_ENTRY",
+      "holdout_touched": true,
+      "is_pf": 1.062,
+      "is_n": 117,
+      "oos1_pf": 0.786,
+      "oos2_pf": 0.814,
+      "holdout_pf": 0.683,
+      "prospective_n": 0,
+      "verdict": "IS_QUALIFIED_SHADOW_CANDIDATE",
+      "rationale": "IS Net=+4.83R, OOS1=-15.46R, OOS2=-7.89R, Unseen=-2.70R",
+      "params": {
+        "cost_rule": "BID_ASK_PLUS_037",
+        "selection_gate": "IS_PF>=1.05_AND_N>=30"
+      },
+      "datasets_accessed": [
+        "18M_IS_TRAIN",
+        "18M_OOS_WALK_1",
+        "18M_OOS_WALK_2",
+        "40D_UNSEEN_HOLDOUT",
+        "BIQUOTE_PROSPECTIVE"
+      ]
+    },
+    {
+      "exp_id": "V4_SLEEVE_02_V2_M5_DISP_CONT_STRUCTURAL",
+      "created_utc": "2026-12-04T21:01:09.584850+00:00",
+      "strategy_name": "V2_M5_DISP_CONT_STRUCTURAL",
+      "holdout_touched": true,
+      "is_pf": 1.073,
+      "is_n": 162,
+      "oos1_pf": 1.221,
+      "oos2_pf": 0.997,
+      "holdout_pf": 1.975,
+      "prospective_n": 0,
+      "verdict": "IS_QUALIFIED_SHADOW_CANDIDATE",
+      "rationale": "IS Net=+7.53R, OOS1=+15.02R, OOS2=-0.15R, Unseen=+5.77R",
+      "params": {
+        "cost_rule": "BID_ASK_PLUS_037",
+        "selection_gate": "IS_PF>=1.05_AND_N>=30"
+      },
+      "datasets_accessed": [
+        "18M_IS_TRAIN",
+        "18M_OOS_WALK_1",
+        "18M_OOS_WALK_2",
+        "40D_UNSEEN_HOLDOUT",
+        "BIQUOTE_PROSPECTIVE"
+      ]
+    },
+    {
+      "exp_id": "V4_SLEEVE_01_S1_M5_DISP_ACTIVE",
+      "created_utc": "2026-12-04T21:01:09.477144+00:00",
+      "strategy_name": "S1_M5_DISP_ACTIVE",
+      "holdout_touched": true,
+      "is_pf": 1.301,
+      "is_n": 177,
+      "oos1_pf": 0.937,
+      "oos2_pf": 1.219,
+      "holdout_pf": 2.267,
+      "prospective_n": 2,
+      "verdict": "PRODUCTION_FROZEN_V4_1",
+      "rationale": "IS Net=+26.93R, OOS1=-6.09R, OOS2=+12.25R, Unseen=+8.81R",
+      "params": {
+        "cost_rule": "BID_ASK_PLUS_037",
+        "selection_gate": "IS_PF>=1.05_AND_N>=30"
+      },
+      "datasets_accessed": [
+        "18M_IS_TRAIN",
+        "18M_OOS_WALK_1",
+        "18M_OOS_WALK_2",
+        "40D_UNSEEN_HOLDOUT",
+        "BIQUOTE_PROSPECTIVE"
+      ]
+    }
+  ]
+}

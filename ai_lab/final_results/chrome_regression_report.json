@@ -1,0 +1,671 @@
+{
+  "gold_desk_url": "http://127.0.0.1:5045",
+  "ai_center_url": "http://127.0.0.1:5046",
+  "checks": {
+    "header_telemetry": {
+      "prodConfig": "CONFIG: SCALPER_ONLY",
+      "realMoney": "REAL MONEY EXECUTION: DISABLED",
+      "provider": "PROVIDER: BIQUOTE (ScoreCM.com)",
+      "market": "MARKET: OPEN",
+      "quoteUtc": "QUOTE UTC: 2026-12-07T18:07:41Z",
+      "closedM5": "CLOSED M5: 2026-12-07T18:00:00Z @ $3753.00",
+      "autoText": "OFF"
+    },
+    "scan_now_clicked": true,
+    "auto_toggle": {
+      "mid": "ON (AUTO)",
+      "end": "OFF"
+    },
+    "smc_timeframes": {
+      "1m": {
+        "exists": true,
+        "width": 1498,
+        "height": 647,
+        "cssW": 1498,
+        "cssH": 647,
+        "distinct_buckets": 66,
+        "non_dark_samples": 4684
+      },
+      "5m": {
+        "exists": true,
+        "width": 1498,
+        "height": 647,
+        "cssW": 1498,
+        "cssH": 647,
+        "distinct_buckets": 22,
+        "non_dark_samples": 31543
+      },
+      "15m": {
+        "exists": true,
+        "width": 1498,
+        "height": 647,
+        "cssW": 1498,
+        "cssH": 647,
+        "distinct_buckets": 103,
+        "non_dark_samples": 16107
+      },
+      "1H": {
+        "exists": true,
+        "width": 1498,
+        "height": 647,
+        "cssW": 1498,
+        "cssH": 647,
+        "distinct_buckets": 154,
+        "non_dark_samples": 40000
+      },
+      "4H": {
+        "exists": true,
+        "width": 1498,
+        "height": 647,
+        "cssW": 1498,
+        "cssH": 647,
+        "distinct_buckets": 89,
+        "non_dark_samples": 740
+      },
+      "D": {
+        "exists": true,
+        "width": 1498,
+        "height": 647,
+        "cssW": 1498,
+        "cssH": 647,
+        "distinct_buckets": 60,
+        "non_dark_samples": 303
+      }
+    },
+    "smc_lwc_canvas": {
+      "exists": true,
+      "width": 1430,
+      "height": 618,
+      "cssW": 1430,
+      "cssH": 618,
+      "distinct_buckets": 5,
+      "non_dark_samples": 1969
+    },
+    "smc_indicators_popover": {
+      "opened": true
+    },
+    "smc_details_toggle": true,
+    "dock": {
+      "tabs": {
+        "positions": {
+          "active": true
+        },
+        "journal": {
+          "active": true
+        },
+        "orderflow": {
+          "active": true,
+          "of_profile": {
+            "exists": true,
+            "width": 170,
+            "height": 150,
+            "cssW": 172,
+            "cssH": 152,
+            "distinct_buckets": 1,
+            "non_dark_samples": 0
+          },
+          "of_cvd": {
+            "exists": true,
+            "width": 300,
+            "height": 150,
+            "cssW": 302,
+            "cssH": 152,
+            "distinct_buckets": 1,
+            "non_dark_samples": 0
+          }
+        },
+        "agent-comms": {
+          "active": true
+        },
+        "logs": {
+          "active": true
+        }
+      },
+      "collapsed": true,
+      "re_expanded": true
+    },
+    "diag_view": {
+      "buy_banner": "BLOCKED: 4H trend ke liye 200+ candles chahiye (mile 191)",
+      "sell_banner": "BLOCKED: 4H trend ke liye 200+ candles chahiye (mile 191)"
+    },
+    "floor": {
+      "inspector": {
+        "SENTINEL": {
+          "clicked": true,
+          "inspector_len": 788,
+          "title": "Sentinel CLEAR"
+        },
+        "SCOUT": {
+          "clicked": true,
+          "inspector_len": 1037,
+          "title": "Scout SCANNING"
+        },
+        "COMMANDER": {
+          "clicked": true,
+          "inspector_len": 1010,
+          "title": "Commander WAIT \u00b7 35%"
+        },
+        "VAULT": {
+          "clicked": true,
+          "inspector_len": 1004,
+          "title": "Market Vault PAPER FEED"
+        }
+      }
+    },
+    "heatmap": {
+      "timeframes": {
+        "1m": {
+          "exists": true,
+          "width": 1526,
+          "height": 879,
+          "cssW": 1526,
+          "cssH": 879,
+          "distinct_buckets": 449,
+          "non_dark_samples": 25349
+        },
+        "5m": {
+          "exists": true,
+          "width": 1526,
+          "height": 879,
+          "cssW": 1526,
+          "cssH": 879,
+          "distinct_buckets": 258,
+          "non_dark_samples": 24327
+        },
+        "15m": {
+          "exists": true,
+          "width": 1526,
+          "height": 879,
+          "cssW": 1526,
+          "cssH": 879,
+          "distinct_buckets": 157,
+          "non_dark_samples": 15662
+        },
+        "30m": {
+          "exists": true,
+          "width": 1526,
+          "height": 879,
+          "cssW": 1526,
+          "cssH": 879,
+          "distinct_buckets": 290,
+          "non_dark_samples": 19754
+        },
+        "1h": {
+          "exists": true,
+          "width": 1526,
+          "height": 879,
+          "cssW": 1526,
+          "cssH": 879,
+          "distinct_buckets": 43,
+          "non_dark_samples": 21015
+        },
+        "4h": {
+          "exists": true,
+          "width": 1526,
+          "height": 879,
+          "cssW": 1526,
+          "cssH": 879,
+          "distinct_buckets": 462,
+          "non_dark_samples": 11797
+        },
+        "d": {
+          "exists": true,
+          "width": 1526,
+          "height": 913,
+          "cssW": 1526,
+          "cssH": 879,
+          "distinct_buckets": 430,
+          "non_dark_samples": 20933
+        }
+      },
+      "layers_toggled": [
+        "heat",
+        "spikes",
+        "sweeps",
+        "absorptions",
+        "ema",
+        "vwap",
+        "walls"
+      ],
+      "estop": {
+        "mid": "EMERGENCY STOP: ON (RESUME)",
+        "end": "Emergency Stop: OFF"
+      },
+      "status_text": "15M \u00b7 Biquote Live (XAUUSD OTC)"
+    },
+    "settings": {
+      "prodCfg": "SCALPER_ONLY (PRODUCTION)",
+      "mode": "biquote",
+      "options": [
+        "biquote",
+        "auto",
+        "web",
+        "oanda",
+        "demo"
+      ],
+      "demo_signal_card_shown_under_scalper_only": false,
+      "note": "Under frozen SCALPER_ONLY policy, Track A bull_setup preview is non-actionable so signal-approved stays hidden."
+    },
+    "ai_control_center": {
+      "pillAi": "OLLAMA LIVE (gemma2:2b, qwen2.5:3b, qwen2.5:0.5b, qwen2.5:1.5b)",
+      "pillRam": "CPU 22% | Free RAM 3.31 / 23.95 GB",
+      "pillUpdated": "Sync 11:08:31 PM",
+      "cardCount": 16,
+      "hasUndefined": false,
+      "hasNaN": false,
+      "overflow1920": false,
+      "overflow1366": false
+    }
+  },
+  "layout_checks": [
+    {
+      "label": "chart_tv_1920",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "docOverflowX": false,
+      "hdrOverlap": false,
+      "hdrOverflowRight": false,
+      "policyVisible": true,
+      "telemetryVisible": true,
+      "policyRect": {
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "right": 1920,
+        "bottom": 76,
+        "w": 1920,
+        "h": 28
+      },
+      "telemetryRect": {
+        "visible": true,
+        "x": 0,
+        "y": 76,
+        "right": 1920,
+        "bottom": 102,
+        "w": 1920,
+        "h": 26
+      },
+      "hdrSymRect": {
+        "visible": true,
+        "x": 164,
+        "y": 13,
+        "right": 1463,
+        "bottom": 35,
+        "w": 1299,
+        "h": 22
+      },
+      "hdrRightRect": {
+        "visible": true,
+        "x": 1479,
+        "y": 10,
+        "right": 1908,
+        "bottom": 38,
+        "w": 429,
+        "h": 28
+      }
+    },
+    {
+      "label": "diag_1920",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "docOverflowX": false,
+      "hdrOverlap": false,
+      "hdrOverflowRight": false,
+      "policyVisible": true,
+      "telemetryVisible": true,
+      "policyRect": {
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "right": 1920,
+        "bottom": 76,
+        "w": 1920,
+        "h": 28
+      },
+      "telemetryRect": {
+        "visible": true,
+        "x": 0,
+        "y": 76,
+        "right": 1920,
+        "bottom": 102,
+        "w": 1920,
+        "h": 26
+      },
+      "hdrSymRect": {
+        "visible": true,
+        "x": 164,
+        "y": 13,
+        "right": 1463,
+        "bottom": 35,
+        "w": 1299,
+        "h": 22
+      },
+      "hdrRightRect": {
+        "visible": true,
+        "x": 1479,
+        "y": 10,
+        "right": 1908,
+        "bottom": 38,
+        "w": 429,
+        "h": 28
+      }
+    },
+    {
+      "label": "floor_studio_1920",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "docOverflowX": false,
+      "hdrOverlap": false,
+      "hdrOverflowRight": false,
+      "policyVisible": true,
+      "telemetryVisible": true,
+      "policyRect": {
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "right": 1920,
+        "bottom": 76,
+        "w": 1920,
+        "h": 28
+      },
+      "telemetryRect": {
+        "visible": true,
+        "x": 0,
+        "y": 76,
+        "right": 1920,
+        "bottom": 102,
+        "w": 1920,
+        "h": 26
+      },
+      "hdrSymRect": {
+        "visible": true,
+        "x": 164,
+        "y": 13,
+        "right": 1463,
+        "bottom": 35,
+        "w": 1299,
+        "h": 22
+      },
+      "hdrRightRect": {
+        "visible": true,
+        "x": 1479,
+        "y": 10,
+        "right": 1908,
+        "bottom": 38,
+        "w": 429,
+        "h": 28
+      }
+    },
+    {
+      "label": "floor_dark_1366",
+      "viewport": [
+        1366,
+        768
+      ],
+      "docOverflowX": false,
+      "hdrOverlap": false,
+      "hdrOverflowRight": false,
+      "policyVisible": true,
+      "telemetryVisible": true,
+      "policyRect": {
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "right": 1366,
+        "bottom": 76,
+        "w": 1366,
+        "h": 28
+      },
+      "telemetryRect": {
+        "visible": true,
+        "x": 0,
+        "y": 76,
+        "right": 1366,
+        "bottom": 102,
+        "w": 1366,
+        "h": 26
+      },
+      "hdrSymRect": {
+        "visible": true,
+        "x": 54,
+        "y": 13,
+        "right": 909,
+        "bottom": 35,
+        "w": 855,
+        "h": 22
+      },
+      "hdrRightRect": {
+        "visible": true,
+        "x": 925,
+        "y": 10,
+        "right": 1354,
+        "bottom": 38,
+        "w": 429,
+        "h": 28
+      }
+    },
+    {
+      "label": "heatmap_1920",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "docOverflowX": false,
+      "hdrOverlap": false,
+      "hdrOverflowRight": false,
+      "policyVisible": true,
+      "telemetryVisible": true,
+      "policyRect": {
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "right": 1920,
+        "bottom": 76,
+        "w": 1920,
+        "h": 28
+      },
+      "telemetryRect": {
+        "visible": true,
+        "x": 0,
+        "y": 76,
+        "right": 1920,
+        "bottom": 102,
+        "w": 1920,
+        "h": 26
+      },
+      "hdrSymRect": {
+        "visible": true,
+        "x": 164,
+        "y": 13,
+        "right": 1455,
+        "bottom": 35,
+        "w": 1291,
+        "h": 22
+      },
+      "hdrRightRect": {
+        "visible": true,
+        "x": 1471,
+        "y": 10,
+        "right": 1908,
+        "bottom": 38,
+        "w": 437,
+        "h": 28
+      }
+    },
+    {
+      "label": "heatmap_1366",
+      "viewport": [
+        1366,
+        768
+      ],
+      "docOverflowX": false,
+      "hdrOverlap": false,
+      "hdrOverflowRight": false,
+      "policyVisible": true,
+      "telemetryVisible": true,
+      "policyRect": {
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "right": 1366,
+        "bottom": 76,
+        "w": 1366,
+        "h": 28
+      },
+      "telemetryRect": {
+        "visible": true,
+        "x": 0,
+        "y": 76,
+        "right": 1366,
+        "bottom": 102,
+        "w": 1366,
+        "h": 26
+      },
+      "hdrSymRect": {
+        "visible": true,
+        "x": 54,
+        "y": 13,
+        "right": 901,
+        "bottom": 35,
+        "w": 847,
+        "h": 22
+      },
+      "hdrRightRect": {
+        "visible": true,
+        "x": 917,
+        "y": 10,
+        "right": 1354,
+        "bottom": 38,
+        "w": 437,
+        "h": 28
+      }
+    },
+    {
+      "label": "settings_1920",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "docOverflowX": false,
+      "hdrOverlap": false,
+      "hdrOverflowRight": false,
+      "policyVisible": true,
+      "telemetryVisible": true,
+      "policyRect": {
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "right": 1920,
+        "bottom": 76,
+        "w": 1920,
+        "h": 28
+      },
+      "telemetryRect": {
+        "visible": true,
+        "x": 0,
+        "y": 76,
+        "right": 1920,
+        "bottom": 102,
+        "w": 1920,
+        "h": 26
+      },
+      "hdrSymRect": {
+        "visible": true,
+        "x": 164,
+        "y": 13,
+        "right": 1463,
+        "bottom": 35,
+        "w": 1299,
+        "h": 22
+      },
+      "hdrRightRect": {
+        "visible": true,
+        "x": 1479,
+        "y": 10,
+        "right": 1908,
+        "bottom": 38,
+        "w": 429,
+        "h": 28
+      }
+    },
+    {
+      "label": "smc_chart_1024",
+      "viewport": [
+        1024,
+        768
+      ],
+      "docOverflowX": false,
+      "hdrOverlap": false,
+      "hdrOverflowRight": false,
+      "policyVisible": true,
+      "telemetryVisible": true,
+      "policyRect": {
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "right": 1024,
+        "bottom": 76,
+        "w": 1024,
+        "h": 28
+      },
+      "telemetryRect": {
+        "visible": true,
+        "x": 0,
+        "y": 76,
+        "right": 1024,
+        "bottom": 102,
+        "w": 1024,
+        "h": 26
+      },
+      "hdrSymRect": {
+        "visible": true,
+        "x": 54,
+        "y": 13,
+        "right": 567,
+        "bottom": 35,
+        "w": 513,
+        "h": 22
+      },
+      "hdrRightRect": {
+        "visible": true,
+        "x": 583,
+        "y": 10,
+        "right": 1012,
+        "bottom": 38,
+        "w": 429,
+        "h": 28
+      }
+    }
+  ],
+  "console_errors_local": [],
+  "console_errors_3p": [
+    {
+      "text": "Permissions policy violation: unload is not allowed in this document.",
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/51676.7e76e117d2d6405c30e5.js"
+    },
+    {
+      "text": "Permissions policy violation: unload is not allowed in this document.",
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/51676.7e76e117d2d6405c30e5.js"
+    }
+  ],
+  "page_errors": [],
+  "network_errors_local": [],
+  "network_errors_3p": [],
+  "screenshots": [
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\01_main_smc_chart_1920.png",
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\02_agents_diagnostics_1920.png",
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\03_floor_studio_1920.png",
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\04_floor_dark_1366.png",
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\05_heatmap_15m_1920.png",
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\06_heatmap_1366.png",
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\07_settings_1920.png",
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\09_responsive_1024.png",
+    "C:\\Users\\shayan.shaikh\\Downloads\\Gold-Desk-Independent-UI-Audit-Patch\\ai_lab\\final_results\\screenshots\\08_ai_control_center_1920.png"
+  ]
+}

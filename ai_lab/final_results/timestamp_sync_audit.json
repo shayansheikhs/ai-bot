@@ -1,0 +1,40 @@
+{
+  "checked_utc": "2026-12-05T00:22:28.498259+00:00",
+  "provider": "biquote",
+  "transport_mode": "BIQUOTE_STREAMING",
+  "market_state": "closed",
+  "real_money_execution_disabled": true,
+  "production_config": "SCALPER_ONLY",
+  "live_tick": {
+    "bid": 3795.01,
+    "ask": 3795.15,
+    "spread": 0.14,
+    "source_time_iso": "2026-12-04T21:57:39Z",
+    "time_epoch": 1796421459,
+    "age_sec": 8687.93
+  },
+  "scanner": {
+    "last_scan_time_pkt": "2026-12-05 00:22:13",
+    "scanner_heartbeat_utc": "2026-12-04T23:54:02Z",
+    "total_scans": 86
+  },
+  "smc_chart_5m": {
+    "candles_count": 300,
+    "last_bar_epoch": 1796421000,
+    "last_bar_utc": "2026-12-04T21:50:00+00:00",
+    "last_close": 3794.915,
+    "monotonic_strictly_increasing": true,
+    "no_future_bars": true
+  },
+  "heatmap_5m": {
+    "candles_count": 120,
+    "last_bar_epoch": 1796421000,
+    "last_bar_utc": "2026-12-04T21:50:00+00:00",
+    "last_close": 3794.91,
+    "monotonic_strictly_increasing": true,
+    "no_future_bars": true
+  },
+  "chart_vs_heatmap_bar_delta_sec": 0,
+  "tick_vs_closed_m5_bar_lag_sec": 459,
+  "sync_ok": true
+}

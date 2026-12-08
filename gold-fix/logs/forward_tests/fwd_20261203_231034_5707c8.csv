@@ -1,0 +1,1 @@
+signal_id,ts_utc,ts_pkt,fill_ts_utc,side,strategy,session,market_regime,entry,sl,tp1,tp2,spread_at_signal,slippage_assumption_usd,status,entry_filled,r_realized,mfe_r,mae_r,rejection_or_expiry_reason,outcome_note

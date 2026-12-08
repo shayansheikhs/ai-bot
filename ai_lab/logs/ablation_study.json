@@ -1,0 +1,809 @@
+{
+  "generated_utc": "2026-12-04T00:32:30.982745+00:00",
+  "protocol": "Strict IS (<2026-02-06) -> OOS (>=2026-02-06) -> Untouched RECENT_40D with Path-Dependent Cooldown",
+  "HISTORICAL_18M": {
+    "split_date_utc": "2026-02-06",
+    "IS": {
+      "BASELINE_SAFETY_ONLY": {
+        "trades": 177,
+        "signals_per_active_day": 0.73,
+        "win_rate_pct": 44.07,
+        "profit_factor": 1.301,
+        "expectancy_r": 0.1521,
+        "net_r": 26.93,
+        "max_dd_r": 13.79,
+        "max_losing_streak": 7
+      },
+      "PHASE1_10ROLE_STRICT": {
+        "trades": 153,
+        "signals_per_active_day": 0.63,
+        "win_rate_pct": 43.14,
+        "profit_factor": 1.241,
+        "expectancy_r": 0.124,
+        "net_r": 18.97,
+        "max_dd_r": 10.65,
+        "max_losing_streak": 7
+      },
+      "ABLATE_NO_ADX_GATE": {
+        "trades": 177,
+        "signals_per_active_day": 0.73,
+        "win_rate_pct": 44.07,
+        "profit_factor": 1.301,
+        "expectancy_r": 0.1521,
+        "net_r": 26.93,
+        "max_dd_r": 13.79,
+        "max_losing_streak": 7
+      },
+      "ADD_STRICT_H4_ALIGN_VETO": {
+        "trades": 155,
+        "signals_per_active_day": 0.64,
+        "win_rate_pct": 42.58,
+        "profit_factor": 1.176,
+        "expectancy_r": 0.0915,
+        "net_r": 14.18,
+        "max_dd_r": 11.95,
+        "max_losing_streak": 7
+      },
+      "ADD_RVOL_115_VETO": {
+        "trades": 146,
+        "signals_per_active_day": 0.61,
+        "win_rate_pct": 45.21,
+        "profit_factor": 1.319,
+        "expectancy_r": 0.1565,
+        "net_r": 22.85,
+        "max_dd_r": 9.63,
+        "max_losing_streak": 7
+      },
+      "ADD_EFF_055_VETO": {
+        "trades": 173,
+        "signals_per_active_day": 0.72,
+        "win_rate_pct": 43.35,
+        "profit_factor": 1.275,
+        "expectancy_r": 0.1405,
+        "net_r": 24.31,
+        "max_dd_r": 14.19,
+        "max_losing_streak": 7
+      },
+      "ADD_COST_RATIO_022_VETO": {
+        "trades": 177,
+        "signals_per_active_day": 0.73,
+        "win_rate_pct": 44.07,
+        "profit_factor": 1.301,
+        "expectancy_r": 0.1521,
+        "net_r": 26.93,
+        "max_dd_r": 13.79,
+        "max_losing_streak": 7
+      },
+      "ADVISORY_ONLY_NO_VETO": {
+        "trades": 177,
+        "signals_per_active_day": 0.73,
+        "win_rate_pct": 44.07,
+        "profit_factor": 1.301,
+        "expectancy_r": 0.1521,
+        "net_r": 26.93,
+        "max_dd_r": 13.79,
+        "max_losing_streak": 7
+      },
+      "ALL_AGREE_STRICT_VETO": {
+        "trades": 121,
+        "signals_per_active_day": 0.5,
+        "win_rate_pct": 42.98,
+        "profit_factor": 1.219,
+        "expectancy_r": 0.1114,
+        "net_r": 13.48,
+        "max_dd_r": 10.27,
+        "max_losing_streak": 7
+      }
+    },
+    "OOS": {
+      "BASELINE_SAFETY_ONLY": {
+        "trades": 263,
+        "signals_per_active_day": 1.09,
+        "win_rate_pct": 38.4,
+        "profit_factor": 1.04,
+        "expectancy_r": 0.0234,
+        "net_r": 6.16,
+        "max_dd_r": 18.38,
+        "max_losing_streak": 9
+      },
+      "PHASE1_10ROLE_STRICT": {
+        "trades": 238,
+        "signals_per_active_day": 0.99,
+        "win_rate_pct": 37.82,
+        "profit_factor": 1.054,
+        "expectancy_r": 0.0317,
+        "net_r": 7.54,
+        "max_dd_r": 15.46,
+        "max_losing_streak": 7
+      },
+      "ABLATE_NO_ADX_GATE": {
+        "trades": 263,
+        "signals_per_active_day": 1.09,
+        "win_rate_pct": 38.4,
+        "profit_factor": 1.04,
+        "expectancy_r": 0.0234,
+        "net_r": 6.16,
+        "max_dd_r": 18.38,
+        "max_losing_streak": 9
+      },
+      "ADD_STRICT_H4_ALIGN_VETO": {
+        "trades": 263,
+        "signals_per_active_day": 1.09,
+        "win_rate_pct": 38.4,
+        "profit_factor": 1.04,
+        "expectancy_r": 0.0234,
+        "net_r": 6.16,
+        "max_dd_r": 18.38,
+        "max_losing_streak": 9
+      },
+      "ADD_RVOL_115_VETO": {
+        "trades": 235,
+        "signals_per_active_day": 0.98,
+        "win_rate_pct": 39.15,
+        "profit_factor": 1.053,
+        "expectancy_r": 0.0306,
+        "net_r": 7.2,
+        "max_dd_r": 12.22,
+        "max_losing_streak": 7
+      },
+      "ADD_EFF_055_VETO": {
+        "trades": 259,
+        "signals_per_active_day": 1.07,
+        "win_rate_pct": 38.61,
+        "profit_factor": 1.031,
+        "expectancy_r": 0.0181,
+        "net_r": 4.7,
+        "max_dd_r": 18.2,
+        "max_losing_streak": 9
+      },
+      "ADD_COST_RATIO_022_VETO": {
+        "trades": 263,
+        "signals_per_active_day": 1.09,
+        "win_rate_pct": 38.4,
+        "profit_factor": 1.04,
+        "expectancy_r": 0.0234,
+        "net_r": 6.16,
+        "max_dd_r": 18.38,
+        "max_losing_streak": 9
+      },
+      "ADVISORY_ONLY_NO_VETO": {
+        "trades": 263,
+        "signals_per_active_day": 1.09,
+        "win_rate_pct": 38.4,
+        "profit_factor": 1.04,
+        "expectancy_r": 0.0234,
+        "net_r": 6.16,
+        "max_dd_r": 18.38,
+        "max_losing_streak": 9
+      },
+      "ALL_AGREE_STRICT_VETO": {
+        "trades": 202,
+        "signals_per_active_day": 0.84,
+        "win_rate_pct": 38.61,
+        "profit_factor": 1.042,
+        "expectancy_r": 0.0247,
+        "net_r": 4.98,
+        "max_dd_r": 16.96,
+        "max_losing_streak": 7
+      }
+    },
+    "corr_matrix_18m_is": {
+      "adx_1h": {
+        "adx_1h": 1.0,
+        "atr_1h": 0.282,
+        "rvol15": -0.074,
+        "eff5": 0.02,
+        "cost_to_risk": -0.172,
+        "adverse_score": -0.413,
+        "net_r": -0.128
+      },
+      "atr_1h": {
+        "adx_1h": 0.282,
+        "atr_1h": 1.0,
+        "rvol15": -0.172,
+        "eff5": -0.025,
+        "cost_to_risk": -0.563,
+        "adverse_score": -0.125,
+        "net_r": -0.04
+      },
+      "rvol15": {
+        "adx_1h": -0.074,
+        "atr_1h": -0.172,
+        "rvol15": 1.0,
+        "eff5": -0.055,
+        "cost_to_risk": -0.023,
+        "adverse_score": -0.237,
+        "net_r": 0.054
+      },
+      "eff5": {
+        "adx_1h": 0.02,
+        "atr_1h": -0.025,
+        "rvol15": -0.055,
+        "eff5": 1.0,
+        "cost_to_risk": 0.143,
+        "adverse_score": -0.097,
+        "net_r": -0.058
+      },
+      "cost_to_risk": {
+        "adx_1h": -0.172,
+        "atr_1h": -0.563,
+        "rvol15": -0.023,
+        "eff5": 0.143,
+        "cost_to_risk": 1.0,
+        "adverse_score": 0.135,
+        "net_r": -0.024
+      },
+      "adverse_score": {
+        "adx_1h": -0.413,
+        "atr_1h": -0.125,
+        "rvol15": -0.237,
+        "eff5": -0.097,
+        "cost_to_risk": 0.135,
+        "adverse_score": 1.0,
+        "net_r": 0.097
+      },
+      "net_r": {
+        "adx_1h": -0.128,
+        "atr_1h": -0.04,
+        "rvol15": 0.054,
+        "eff5": -0.058,
+        "cost_to_risk": -0.024,
+        "adverse_score": 0.097,
+        "net_r": 1.0
+      }
+    }
+  },
+  "RECENT_40D": {
+    "active_days": 105,
+    "policies": {
+      "BASELINE_SAFETY_ONLY": {
+        "trades": 118,
+        "signals_per_active_day": 1.12,
+        "win_rate_pct": 44.07,
+        "profit_factor": 1.334,
+        "expectancy_r": 0.178,
+        "net_r": 21.01,
+        "max_dd_r": 8.0,
+        "max_losing_streak": 5
+      },
+      "PHASE1_10ROLE_STRICT": {
+        "trades": 103,
+        "signals_per_active_day": 0.98,
+        "win_rate_pct": 42.72,
+        "profit_factor": 1.268,
+        "expectancy_r": 0.1484,
+        "net_r": 15.29,
+        "max_dd_r": 11.03,
+        "max_losing_streak": 5
+      },
+      "ABLATE_NO_ADX_GATE": {
+        "trades": 118,
+        "signals_per_active_day": 1.12,
+        "win_rate_pct": 44.07,
+        "profit_factor": 1.334,
+        "expectancy_r": 0.178,
+        "net_r": 21.01,
+        "max_dd_r": 8.0,
+        "max_losing_streak": 5
+      },
+      "ADD_STRICT_H4_ALIGN_VETO": {
+        "trades": 74,
+        "signals_per_active_day": 0.7,
+        "win_rate_pct": 50.0,
+        "profit_factor": 1.594,
+        "expectancy_r": 0.2696,
+        "net_r": 19.95,
+        "max_dd_r": 8.0,
+        "max_losing_streak": 5
+      },
+      "ADD_RVOL_115_VETO": {
+        "trades": 102,
+        "signals_per_active_day": 0.97,
+        "win_rate_pct": 43.14,
+        "profit_factor": 1.276,
+        "expectancy_r": 0.1532,
+        "net_r": 15.62,
+        "max_dd_r": 9.51,
+        "max_losing_streak": 5
+      },
+      "ADD_EFF_055_VETO": {
+        "trades": 116,
+        "signals_per_active_day": 1.1,
+        "win_rate_pct": 44.83,
+        "profit_factor": 1.38,
+        "expectancy_r": 0.1994,
+        "net_r": 23.13,
+        "max_dd_r": 8.0,
+        "max_losing_streak": 5
+      },
+      "ADD_COST_RATIO_022_VETO": {
+        "trades": 118,
+        "signals_per_active_day": 1.12,
+        "win_rate_pct": 44.07,
+        "profit_factor": 1.334,
+        "expectancy_r": 0.178,
+        "net_r": 21.01,
+        "max_dd_r": 8.0,
+        "max_losing_streak": 5
+      },
+      "ADVISORY_ONLY_NO_VETO": {
+        "trades": 118,
+        "signals_per_active_day": 1.12,
+        "win_rate_pct": 44.07,
+        "profit_factor": 1.334,
+        "expectancy_r": 0.178,
+        "net_r": 21.01,
+        "max_dd_r": 8.0,
+        "max_losing_streak": 5
+      },
+      "ALL_AGREE_STRICT_VETO": {
+        "trades": 85,
+        "signals_per_active_day": 0.81,
+        "win_rate_pct": 44.71,
+        "profit_factor": 1.336,
+        "expectancy_r": 0.1824,
+        "net_r": 15.5,
+        "max_dd_r": 11.59,
+        "max_losing_streak": 4
+      }
+    },
+    "rejected_trades_detail": [
+      {
+        "time_utc": "2026-08-13T12:55:00+00:00",
+        "side": "BUY",
+        "entry": 4398.07,
+        "sl": 4379.07,
+        "tp": 4445.57,
+        "risk_usd": 19.0,
+        "adx_1h": 13.76,
+        "atr_1h": 17.08,
+        "rvol15": 2.01,
+        "eff5": 0.773,
+        "cost_to_risk": 0.035,
+        "h4_trend": "NEUTRAL",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.035
+      },
+      {
+        "time_utc": "2026-08-26T07:00:00+00:00",
+        "side": "BUY",
+        "entry": 4636.86,
+        "sl": 4625.57,
+        "tp": 4665.09,
+        "risk_usd": 11.29,
+        "adx_1h": 13.95,
+        "atr_1h": 18.28,
+        "rvol15": 1.07,
+        "eff5": 0.948,
+        "cost_to_risk": 0.059,
+        "h4_trend": "NEUTRAL",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.059
+      },
+      {
+        "time_utc": "2026-09-10T12:25:00+00:00",
+        "side": "SELL",
+        "entry": 4365.2,
+        "sl": 4379.15,
+        "tp": 4330.32,
+        "risk_usd": 13.95,
+        "adx_1h": 11.24,
+        "atr_1h": 17.54,
+        "rvol15": 1.52,
+        "eff5": 0.656,
+        "cost_to_risk": 0.048,
+        "h4_trend": "NEUTRAL",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 2.452
+      },
+      {
+        "time_utc": "2026-09-10T12:30:00+00:00",
+        "side": "SELL",
+        "entry": 4354.29,
+        "sl": 4379.15,
+        "tp": 4292.14,
+        "risk_usd": 24.86,
+        "adx_1h": 11.24,
+        "atr_1h": 17.54,
+        "rvol15": 1.43,
+        "eff5": 0.654,
+        "cost_to_risk": 0.027,
+        "h4_trend": "NEUTRAL",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 0.889
+      },
+      {
+        "time_utc": "2026-09-22T07:30:00+00:00",
+        "side": "SELL",
+        "entry": 4313.02,
+        "sl": 4325.59,
+        "tp": 4281.6,
+        "risk_usd": 12.57,
+        "adx_1h": 13.65,
+        "atr_1h": 16.24,
+        "rvol15": 1.27,
+        "eff5": 0.53,
+        "cost_to_risk": 0.053,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.053
+      },
+      {
+        "time_utc": "2026-09-22T07:50:00+00:00",
+        "side": "SELL",
+        "entry": 4304.87,
+        "sl": 4324.07,
+        "tp": 4256.87,
+        "risk_usd": 19.2,
+        "adx_1h": 13.65,
+        "atr_1h": 16.24,
+        "rvol15": 1.39,
+        "eff5": 0.873,
+        "cost_to_risk": 0.035,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.035
+      },
+      {
+        "time_utc": "2026-09-22T09:25:00+00:00",
+        "side": "SELL",
+        "entry": 4315.79,
+        "sl": 4332.3,
+        "tp": 4274.52,
+        "risk_usd": 16.51,
+        "adx_1h": 15.8,
+        "atr_1h": 18.78,
+        "rvol15": 1.57,
+        "eff5": 0.93,
+        "cost_to_risk": 0.041,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.041
+      },
+      {
+        "time_utc": "2026-09-23T07:10:00+00:00",
+        "side": "SELL",
+        "entry": 4326.14,
+        "sl": 4338.48,
+        "tp": 4295.29,
+        "risk_usd": 12.34,
+        "adx_1h": 11.53,
+        "atr_1h": 15.05,
+        "rvol15": 1.26,
+        "eff5": 0.85,
+        "cost_to_risk": 0.054,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 2.446
+      },
+      {
+        "time_utc": "2026-10-01T17:50:00+00:00",
+        "side": "SELL",
+        "entry": 4172.53,
+        "sl": 4187.27,
+        "tp": 4135.68,
+        "risk_usd": 14.74,
+        "adx_1h": 13.85,
+        "atr_1h": 17.29,
+        "rvol15": 1.02,
+        "eff5": 0.963,
+        "cost_to_risk": 0.045,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 0.833
+      },
+      {
+        "time_utc": "2026-10-02T10:10:00+00:00",
+        "side": "SELL",
+        "entry": 4174.17,
+        "sl": 4188.9,
+        "tp": 4137.35,
+        "risk_usd": 14.73,
+        "adx_1h": 8.43,
+        "atr_1h": 15.55,
+        "rvol15": 1.31,
+        "eff5": 0.778,
+        "cost_to_risk": 0.045,
+        "h4_trend": "BEAR",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.045
+      },
+      {
+        "time_utc": "2026-10-02T14:25:00+00:00",
+        "side": "SELL",
+        "entry": 4177.57,
+        "sl": 4198.1,
+        "tp": 4126.24,
+        "risk_usd": 20.53,
+        "adx_1h": 10.74,
+        "atr_1h": 20.24,
+        "rvol15": 1.67,
+        "eff5": 0.936,
+        "cost_to_risk": 0.033,
+        "h4_trend": "BEAR",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 2.468
+      },
+      {
+        "time_utc": "2026-10-02T15:20:00+00:00",
+        "side": "SELL",
+        "entry": 4139.99,
+        "sl": 4161.44,
+        "tp": 4086.36,
+        "risk_usd": 21.45,
+        "adx_1h": 9.97,
+        "atr_1h": 21.75,
+        "rvol15": 1.33,
+        "eff5": 0.741,
+        "cost_to_risk": 0.031,
+        "h4_trend": "BEAR",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 0.023
+      },
+      {
+        "time_utc": "2026-10-02T15:50:00+00:00",
+        "side": "SELL",
+        "entry": 4132.68,
+        "sl": 4148.94,
+        "tp": 4092.03,
+        "risk_usd": 16.26,
+        "adx_1h": 9.97,
+        "atr_1h": 21.75,
+        "rvol15": 1.22,
+        "eff5": 0.608,
+        "cost_to_risk": 0.041,
+        "h4_trend": "BEAR",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.041
+      },
+      {
+        "time_utc": "2026-10-05T13:40:00+00:00",
+        "side": "SELL",
+        "entry": 4140.59,
+        "sl": 4155.69,
+        "tp": 4102.84,
+        "risk_usd": 15.1,
+        "adx_1h": 8.81,
+        "atr_1h": 16.0,
+        "rvol15": 1.27,
+        "eff5": 0.871,
+        "cost_to_risk": 0.044,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -0.084
+      },
+      {
+        "time_utc": "2026-10-13T13:55:00+00:00",
+        "side": "SELL",
+        "entry": 4170.94,
+        "sl": 4190.98,
+        "tp": 4120.84,
+        "risk_usd": 20.04,
+        "adx_1h": 15.63,
+        "atr_1h": 10.93,
+        "rvol15": 2.29,
+        "eff5": 0.909,
+        "cost_to_risk": 0.033,
+        "h4_trend": "BEAR",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 0.348
+      },
+      {
+        "time_utc": "2026-10-21T14:05:00+00:00",
+        "side": "SELL",
+        "entry": 4124.76,
+        "sl": 4139.88,
+        "tp": 4086.96,
+        "risk_usd": 15.12,
+        "adx_1h": 14.48,
+        "atr_1h": 12.54,
+        "rvol15": 1.72,
+        "eff5": 0.606,
+        "cost_to_risk": 0.044,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.044
+      },
+      {
+        "time_utc": "2026-10-29T15:15:00+00:00",
+        "side": "SELL",
+        "entry": 4021.74,
+        "sl": 4035.05,
+        "tp": 3988.46,
+        "risk_usd": 13.31,
+        "adx_1h": 15.45,
+        "atr_1h": 16.74,
+        "rvol15": 1.08,
+        "eff5": 0.929,
+        "cost_to_risk": 0.05,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 0.082
+      },
+      {
+        "time_utc": "2026-10-29T16:05:00+00:00",
+        "side": "SELL",
+        "entry": 4017.17,
+        "sl": 4027.34,
+        "tp": 3991.74,
+        "risk_usd": 10.17,
+        "adx_1h": 15.06,
+        "atr_1h": 16.17,
+        "rvol15": 1.41,
+        "eff5": 0.917,
+        "cost_to_risk": 0.066,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.066
+      },
+      {
+        "time_utc": "2026-11-17T09:15:00+00:00",
+        "side": "SELL",
+        "entry": 3861.89,
+        "sl": 3875.55,
+        "tp": 3827.74,
+        "risk_usd": 13.66,
+        "adx_1h": 15.23,
+        "atr_1h": 14.8,
+        "rvol15": 1.14,
+        "eff5": 0.999,
+        "cost_to_risk": 0.049,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -0.59
+      },
+      {
+        "time_utc": "2026-11-17T13:35:00+00:00",
+        "side": "SELL",
+        "entry": 3844.14,
+        "sl": 3862.12,
+        "tp": 3799.19,
+        "risk_usd": 17.98,
+        "adx_1h": 11.54,
+        "atr_1h": 14.68,
+        "rvol15": 1.64,
+        "eff5": 1.0,
+        "cost_to_risk": 0.037,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": -1.037
+      },
+      {
+        "time_utc": "2026-11-24T13:40:00+00:00",
+        "side": "SELL",
+        "entry": 3619.7,
+        "sl": 3634.11,
+        "tp": 3583.67,
+        "risk_usd": 14.41,
+        "adx_1h": 15.36,
+        "atr_1h": 19.62,
+        "rvol15": 1.48,
+        "eff5": 0.614,
+        "cost_to_risk": 0.046,
+        "h4_trend": "BEAR",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 2.454
+      },
+      {
+        "time_utc": "2026-11-24T13:55:00+00:00",
+        "side": "SELL",
+        "entry": 3617.99,
+        "sl": 3632.48,
+        "tp": 3581.76,
+        "risk_usd": 14.49,
+        "adx_1h": 15.36,
+        "atr_1h": 19.62,
+        "rvol15": 1.34,
+        "eff5": 0.694,
+        "cost_to_risk": 0.046,
+        "h4_trend": "BEAR",
+        "h1_trend": "BULL",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 2.454
+      },
+      {
+        "time_utc": "2026-11-24T15:55:00+00:00",
+        "side": "SELL",
+        "entry": 3571.45,
+        "sl": 3596.32,
+        "tp": 3509.27,
+        "risk_usd": 24.87,
+        "adx_1h": 13.96,
+        "atr_1h": 20.06,
+        "rvol15": 1.26,
+        "eff5": 0.597,
+        "cost_to_risk": 0.027,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 0.521
+      },
+      {
+        "time_utc": "2026-11-24T16:15:00+00:00",
+        "side": "SELL",
+        "entry": 3563.19,
+        "sl": 3584.47,
+        "tp": 3509.99,
+        "risk_usd": 21.28,
+        "adx_1h": 15.94,
+        "atr_1h": 22.64,
+        "rvol15": 1.23,
+        "eff5": 0.789,
+        "cost_to_risk": 0.031,
+        "h4_trend": "BEAR",
+        "h1_trend": "BEAR",
+        "veto_reasons": [
+          "Role1 ADX<16"
+        ],
+        "actual_net_r": 0.086
+      }
+    ]
+  }
+}

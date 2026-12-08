@@ -1,0 +1,20 @@
+
+==== no trend filter ====
+base           A n= 590  7.5/d WR=32.0% R= -52.8 PF=0.87 DD= 61.3 | B n= 666  8.3/d WR=32.0% R= -59.2 PF=0.87 DD= 69.2 | ex-'tight' sigs traded 299, now wins 0
+retest_reject  A n= 470  5.9/d WR=33.4% R= -21.5 PF=0.93 DD= 53.7 | B n= 522  6.5/d WR=30.1% R= -74.4 PF=0.80 DD= 73.4 | ex-'tight' sigs traded 127, now wins 0
+choch2         A n= 324  4.1/d WR=32.7% R= -27.6 PF=0.87 DD= 37.5 | B n= 379  4.7/d WR=30.3% R= -49.3 PF=0.81 DD= 53.5 | ex-'tight' sigs traded 42, now wins 0
+deep           A n= 582  7.4/d WR=31.3% R= -66.7 PF=0.84 DD= 78.2 | B n= 656  8.2/d WR=33.1% R= -40.1 PF=0.91 DD= 49.4 | ex-'tight' sigs traded 279, now wins 4
+m1_choch       A n= 526  6.7/d WR=32.5% R= -41.0 PF=0.89 DD= 53.0 | B n= 574  7.2/d WR=32.1% R= -55.6 PF=0.87 DD= 68.4 | ex-'tight' sigs traded 166, now wins 23
+resweep        A n= 314  4.0/d WR=30.3% R= -44.1 PF=0.81 DD= 60.0 | B n= 344  4.3/d WR=36.6% R= +18.7 PF=1.08 DD= 16.6 | ex-'tight' sigs traded 87, now wins 20
+deep_m1        A n= 517  6.5/d WR=33.5% R= -25.4 PF=0.93 DD= 49.5 | B n= 570  7.1/d WR=32.5% R= -48.5 PF=0.88 DD= 62.0 | ex-'tight' sigs traded 163, now wins 24
+
+==== WITH D1-trend filter ====
+base           A n= 292  3.7/d WR=33.6% R= -12.4 PF=0.94 DD= 25.8 | B n= 330  4.1/d WR=36.1% R=  +8.8 PF=1.04 DD= 23.7 | ex-'tight' sigs traded 142, now wins 0
+retest_reject  A n= 225  2.8/d WR=32.0% R= -19.2 PF=0.88 DD= 24.7 | B n= 260  3.2/d WR=33.8% R=  -9.5 PF=0.95 DD= 19.7 | ex-'tight' sigs traded 64, now wins 0
+choch2         A n= 174  2.2/d WR=28.2% R= -37.6 PF=0.69 DD= 38.8 | B n= 198  2.5/d WR=31.8% R= -20.2 PF=0.85 DD= 25.1 | ex-'tight' sigs traded 27, now wins 0
+deep           A n= 283  3.6/d WR=31.8% R= -27.8 PF=0.86 DD= 36.9 | B n= 320  4.0/d WR=38.1% R= +27.9 PF=1.14 DD= 16.2 | ex-'tight' sigs traded 134, now wins 2
+m1_choch       A n= 264  3.3/d WR=34.1% R=  -8.5 PF=0.95 DD= 18.9 | B n= 278  3.5/d WR=34.2% R=  -9.5 PF=0.95 DD= 24.0 | ex-'tight' sigs traded 81, now wins 8
+resweep        A n= 164  2.1/d WR=32.3% R= -12.3 PF=0.89 DD= 32.4 | B n= 182  2.3/d WR=36.3% R=  +7.0 PF=1.06 DD= 13.8 | ex-'tight' sigs traded 49, now wins 10
+deep_m1        A n= 254  3.2/d WR=35.4% R=  +2.2 PF=1.01 DD= 18.9 | B n= 277  3.5/d WR=33.9% R= -11.5 PF=0.94 DD= 25.2 | ex-'tight' sigs traded 80, now wins 8
+
+candidates (signals) base: 1256

@@ -1,0 +1,124 @@
+{
+  "generated_utc": "2026-12-03T22:54:53Z",
+  "biquote_history_bounds": {
+    "M5": {
+      "bars": 288,
+      "start_utc": "2026-12-02T20:55:00Z",
+      "end_utc": "2026-12-03T21:50:00Z"
+    },
+    "M15": {
+      "bars": 192,
+      "start_utc": "2026-12-01T19:45:00Z",
+      "end_utc": "2026-12-03T21:30:00Z"
+    },
+    "H1": {
+      "bars": 168,
+      "start_utc": "2026-11-24T08:00:00Z",
+      "end_utc": "2026-12-03T20:00:00Z"
+    },
+    "H4": {
+      "bars": 180,
+      "start_utc": "2026-10-23T16:00:00Z",
+      "end_utc": "2026-12-03T16:00:00Z"
+    },
+    "D1": {
+      "bars": 499,
+      "start_utc": "2025-04-27T00:00:00Z",
+      "end_utc": "2026-12-02T00:00:00Z"
+    }
+  },
+  "overlaps": [
+    {
+      "comparison": "Biquote D1 vs Dukascopy 18M CSV (resampled D1)",
+      "overlap_bars": 480,
+      "overlap_start_utc": "2025-05-01T00:00:00Z",
+      "overlap_end_utc": "2026-11-15T00:00:00Z",
+      "close_mean_abs_diff_usd": 0.61,
+      "close_median_abs_diff_usd": 0.31,
+      "close_max_abs_diff_usd": 15.715,
+      "range_mean_abs_diff_usd": 2.761,
+      "tick_vol_to_ref_vol_median_ratio": 6140.9
+    },
+    {
+      "comparison": "Biquote H4 vs Dukascopy 18M CSV (resampled H4)",
+      "overlap_bars": 96,
+      "overlap_start_utc": "2026-10-23T16:00:00Z",
+      "overlap_end_utc": "2026-11-15T20:00:00Z",
+      "close_mean_abs_diff_usd": 0.357,
+      "close_median_abs_diff_usd": 0.329,
+      "close_max_abs_diff_usd": 1.638,
+      "range_mean_abs_diff_usd": 0.48,
+      "tick_vol_to_ref_vol_median_ratio": 3003.8
+    },
+    {
+      "comparison": "Biquote H4 vs Dukascopy 40D CSV (resampled H4)",
+      "overlap_bars": 169,
+      "overlap_start_utc": "2026-10-23T16:00:00Z",
+      "overlap_end_utc": "2026-12-01T20:00:00Z",
+      "close_mean_abs_diff_usd": 0.416,
+      "close_median_abs_diff_usd": 0.3,
+      "close_max_abs_diff_usd": 16.936,
+      "range_mean_abs_diff_usd": 0.6,
+      "tick_vol_to_ref_vol_median_ratio": 2662.6
+    }
+  ],
+  "s1_biquote_available_m5_simulation": {
+    "signals": 6,
+    "trades": [
+      {
+        "bar_utc": "2026-12-03T01:50:00Z",
+        "side": "BUY",
+        "entry": 3653.75,
+        "sl": 3638.55,
+        "tp1": 3676.55,
+        "status": "EXPIRED",
+        "r_realized": 0.0
+      },
+      {
+        "bar_utc": "2026-12-03T02:45:00Z",
+        "side": "BUY",
+        "entry": 3669.69,
+        "sl": 3654.41,
+        "tp1": 3692.61,
+        "status": "LOSS_SL",
+        "r_realized": -1.024
+      },
+      {
+        "bar_utc": "2026-12-03T06:15:00Z",
+        "side": "BUY",
+        "entry": 3655.69,
+        "sl": 3643.95,
+        "tp1": 3673.3,
+        "status": "EXPIRED",
+        "r_realized": 0.0
+      },
+      {
+        "bar_utc": "2026-12-03T10:50:00Z",
+        "side": "BUY",
+        "entry": 3733.11,
+        "sl": 3711.87,
+        "tp1": 3764.97,
+        "status": "WIN_TP1",
+        "r_realized": 1.483
+      },
+      {
+        "bar_utc": "2026-12-03T11:10:00Z",
+        "side": "BUY",
+        "entry": 3738.73,
+        "sl": 3721.41,
+        "tp1": 3764.71,
+        "status": "LOSS_SL",
+        "r_realized": -1.021
+      },
+      {
+        "bar_utc": "2026-12-03T12:15:00Z",
+        "side": "BUY",
+        "entry": 3740.62,
+        "sl": 3723.63,
+        "tp1": 3766.11,
+        "status": "EXPIRED",
+        "r_realized": 0.0
+      }
+    ]
+  }
+}

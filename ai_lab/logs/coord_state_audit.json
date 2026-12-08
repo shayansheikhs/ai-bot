@@ -1,0 +1,42 @@
+{
+  "XAUUSD:BUY:SWEEP_MSS_FVG_RETEST": {
+    "setup_id": "XAUUSD:BUY:SWEEP_MSS_FVG_RETEST:NONE",
+    "state": "IDLE",
+    "previous_state": "IDLE",
+    "scan_count": 2,
+    "created_at_ts": 1796341859,
+    "retest_at_ts": null,
+    "confirmed_at_ts": null,
+    "transition_legal": true,
+    "duplicate_blocked": false,
+    "transition_history": [
+      "IDLE"
+    ],
+    "stages_completed": [],
+    "blockers": [
+      "CENTRAL_RISK_GATE_BLOCKED",
+      "NO_HTF_BIAS"
+    ],
+    "updated_utc": "2026-12-03T23:54:21Z"
+  },
+  "XAUUSD:SELL:SWEEP_MSS_FVG_RETEST": {
+    "setup_id": "XAUUSD:SELL:SWEEP_MSS_FVG_RETEST:NONE",
+    "state": "IDLE",
+    "previous_state": "IDLE",
+    "scan_count": 2,
+    "created_at_ts": 1796341859,
+    "retest_at_ts": null,
+    "confirmed_at_ts": null,
+    "transition_legal": true,
+    "duplicate_blocked": false,
+    "transition_history": [
+      "IDLE"
+    ],
+    "stages_completed": [],
+    "blockers": [
+      "CENTRAL_RISK_GATE_BLOCKED",
+      "NO_HTF_BIAS"
+    ],
+    "updated_utc": "2026-12-03T23:54:21Z"
+  }
+}

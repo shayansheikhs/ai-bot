@@ -1,0 +1,462 @@
+{
+  "audit_utc": "2026-12-03T23:54:21.646162+00:00",
+  "production_config": "SCALPER_ONLY",
+  "strategy_version": "v4.1",
+  "strategy_version_frozen": true,
+  "live_tick": {
+    "provider": "biquote",
+    "symbol": "XAUUSD",
+    "canonical_symbol": "XAU_USD",
+    "bid": 3731.762,
+    "ask": 3731.902,
+    "mid": 3731.832,
+    "spread": 0.14,
+    "time": 1796342059,
+    "time_exact": 1796342059.0,
+    "source_time_iso": "2026-12-03T23:54:19Z",
+    "age_sec": 0.32,
+    "provider_quote_age_sec": 0,
+    "provider_stale": false,
+    "is_stale": false,
+    "market_state": "open",
+    "tradeable": true,
+    "source": "ScoreCM.com",
+    "exchange": "OTC",
+    "day_high": 3778.072,
+    "day_low": 3637.583,
+    "direction": "DOWN",
+    "day_diff_percent": 3.7967,
+    "source_class": "VERIFIED_BIQUOTE_LIVE",
+    "volume_source": "BIQUOTE_TICK_VOLUME_ONLY (mt5/broker tickVolume; actual volume=0; NOT COMEX/exchange volume or order-flow delta)",
+    "transport_mode": "BIQUOTE_REST_POLLING"
+  },
+  "data_quality": {
+    "ok": true,
+    "state": "BIQUOTE_REST_POLLING",
+    "block_reason": null,
+    "connection_status": "BIQUOTE_REST_POLLING",
+    "transport_mode": "BIQUOTE_REST_POLLING",
+    "tick": {
+      "provider": "biquote",
+      "symbol": "XAUUSD",
+      "canonical_symbol": "XAU_USD",
+      "bid": 3731.762,
+      "ask": 3731.902,
+      "mid": 3731.832,
+      "spread": 0.14,
+      "time": 1796342059,
+      "time_exact": 1796342059.0,
+      "source_time_iso": "2026-12-03T23:54:19Z",
+      "age_sec": 0.8,
+      "provider_quote_age_sec": 0,
+      "provider_stale": false,
+      "is_stale": false,
+      "market_state": "open",
+      "tradeable": true,
+      "source": "ScoreCM.com",
+      "exchange": "OTC",
+      "day_high": 3778.072,
+      "day_low": 3637.583,
+      "direction": "DOWN",
+      "day_diff_percent": 3.7967,
+      "source_class": "VERIFIED_BIQUOTE_LIVE",
+      "volume_source": "BIQUOTE_TICK_VOLUME_ONLY (mt5/broker tickVolume; actual volume=0; NOT COMEX/exchange volume or order-flow delta)",
+      "transport_mode": "BIQUOTE_REST_POLLING"
+    },
+    "warmup": {
+      "ready": true,
+      "m5_bars": 12,
+      "m15_bars": 25,
+      "h1_bars": 80,
+      "h4_bars": 180,
+      "h4_ema200_ready": false,
+      "note": "OK_H1_TREND_FALLBACK (H4 rolling window < 200 bars)"
+    }
+  },
+  "biquote_live_tf_spans": {
+    "M1": {
+      "count": 304,
+      "oldest_utc": "2026-12-03T17:48:00+00:00",
+      "newest_utc": "2026-12-03T23:53:00+00:00",
+      "span_hours": 6.08
+    },
+    "M5": {
+      "count": 288,
+      "oldest_utc": "2026-12-02T21:50:00+00:00",
+      "newest_utc": "2026-12-03T23:45:00+00:00",
+      "span_hours": 25.92
+    },
+    "M15": {
+      "count": 192,
+      "oldest_utc": "2026-12-01T20:45:00+00:00",
+      "newest_utc": "2026-12-03T23:30:00+00:00",
+      "span_hours": 50.75
+    },
+    "M30": {
+      "count": 192,
+      "oldest_utc": "2026-11-27T16:30:00+00:00",
+      "newest_utc": "2026-12-03T23:00:00+00:00",
+      "span_hours": 150.5
+    },
+    "H1": {
+      "count": 168,
+      "oldest_utc": "2026-11-24T09:00:00+00:00",
+      "newest_utc": "2026-12-03T21:00:00+00:00",
+      "span_hours": 228.0
+    },
+    "H4": {
+      "count": 180,
+      "oldest_utc": "2026-10-23T16:00:00+00:00",
+      "newest_utc": "2026-12-03T16:00:00+00:00",
+      "span_hours": 984.0
+    },
+    "D1": {
+      "count": 499,
+      "oldest_utc": "2025-04-27T00:00:00+00:00",
+      "newest_utc": "2026-12-02T00:00:00+00:00",
+      "span_hours": 14016.0
+    }
+  },
+  "desk_db_permanent_archive": {
+    "D1": {
+      "count": 499,
+      "oldest_utc": "2025-04-27T00:00:00+00:00",
+      "newest_utc": "2026-12-02T00:00:00+00:00",
+      "span_hours": 14016.0
+    },
+    "H1": {
+      "count": 168,
+      "oldest_utc": "2026-11-24T09:00:00+00:00",
+      "newest_utc": "2026-12-03T21:00:00+00:00",
+      "span_hours": 228.0
+    },
+    "H4": {
+      "count": 180,
+      "oldest_utc": "2026-10-23T16:00:00+00:00",
+      "newest_utc": "2026-12-03T16:00:00+00:00",
+      "span_hours": 984.0
+    },
+    "M1": {
+      "count": 316,
+      "oldest_utc": "2026-12-03T17:33:00+00:00",
+      "newest_utc": "2026-12-03T23:50:00+00:00",
+      "span_hours": 6.28
+    },
+    "M15": {
+      "count": 193,
+      "oldest_utc": "2026-12-01T20:30:00+00:00",
+      "newest_utc": "2026-12-03T23:30:00+00:00",
+      "span_hours": 51.0
+    },
+    "M30": {
+      "count": 192,
+      "oldest_utc": "2026-11-27T16:30:00+00:00",
+      "newest_utc": "2026-12-03T23:00:00+00:00",
+      "span_hours": 150.5
+    },
+    "M5": {
+      "count": 291,
+      "oldest_utc": "2026-12-02T21:35:00+00:00",
+      "newest_utc": "2026-12-03T23:45:00+00:00",
+      "span_hours": 26.17
+    }
+  },
+  "h4_warmup_math": {
+    "ema_slow_required": 200,
+    "h4_bars_available_live_rest": 180,
+    "h4_bars_in_desk_db": 180,
+    "h4_bars_missing_for_ema200": 20,
+    "trading_hours_needed_at_4h_per_bar": 80,
+    "approx_trading_days_needed_23h_day": 3.48,
+    "h4_oldest_utc": "2026-10-23T16:00:00+00:00",
+    "lower_tfs_before_h4_oldest": {
+      "M1": {
+        "oldest_utc": "2026-12-03T17:48:00+00:00",
+        "covers_earlier_than_h4_oldest": false
+      },
+      "M5": {
+        "oldest_utc": "2026-12-02T21:50:00+00:00",
+        "covers_earlier_than_h4_oldest": false
+      },
+      "M15": {
+        "oldest_utc": "2026-12-01T20:45:00+00:00",
+        "covers_earlier_than_h4_oldest": false
+      },
+      "M30": {
+        "oldest_utc": "2026-11-27T16:30:00+00:00",
+        "covers_earlier_than_h4_oldest": false
+      },
+      "H1": {
+        "oldest_utc": "2026-11-24T09:00:00+00:00",
+        "covers_earlier_than_h4_oldest": false
+      }
+    },
+    "can_reconstruct_200_h4_from_lower_biquote_tfs": false
+  },
+  "trend_and_indicator_state": {
+    "h4_trend_compute_h4_trend": "NEUTRAL",
+    "h4_ema50": 3656.569,
+    "h4_ema200": null,
+    "h1_trend_compute_h1_trend": "BULL",
+    "h1_ema20": 3720.226,
+    "h1_ema50": 3683.037,
+    "atr_1h": 22.803,
+    "adx_1h": 40.09,
+    "rvol_15m": 0.505
+  },
+  "s1_m5_disp_active_diagnostics": {
+    "live_evaluate_scalper_signal": null,
+    "direct_detect_s1_candidate": null,
+    "recent_m5_bars": [
+      {
+        "time_utc": "2026-12-03T23:25:00+00:00",
+        "open": 3731.282,
+        "high": 3732.998,
+        "low": 3730.791,
+        "close": 3732.709,
+        "body": 1.427,
+        "range": 2.207,
+        "efficiency": 0.647,
+        "broke_6bar_high": false,
+        "broke_6bar_low": false,
+        "min_body_needed_disp": 5.017
+      },
+      {
+        "time_utc": "2026-12-03T23:30:00+00:00",
+        "open": 3732.77,
+        "high": 3733.073,
+        "low": 3726.758,
+        "close": 3727.443,
+        "body": 5.327,
+        "range": 6.315,
+        "efficiency": 0.844,
+        "broke_6bar_high": false,
+        "broke_6bar_low": false,
+        "min_body_needed_disp": 5.017
+      },
+      {
+        "time_utc": "2026-12-03T23:35:00+00:00",
+        "open": 3727.271,
+        "high": 3728.328,
+        "low": 3726.467,
+        "close": 3727.42,
+        "body": 0.149,
+        "range": 1.861,
+        "efficiency": 0.08,
+        "broke_6bar_high": false,
+        "broke_6bar_low": false,
+        "min_body_needed_disp": 5.017
+      },
+      {
+        "time_utc": "2026-12-03T23:40:00+00:00",
+        "open": 3727.69,
+        "high": 3729.071,
+        "low": 3726.475,
+        "close": 3727.671,
+        "body": 0.019,
+        "range": 2.596,
+        "efficiency": 0.007,
+        "broke_6bar_high": false,
+        "broke_6bar_low": false,
+        "min_body_needed_disp": 5.017
+      },
+      {
+        "time_utc": "2026-12-03T23:45:00+00:00",
+        "open": 3727.574,
+        "high": 3732.78,
+        "low": 3727.446,
+        "close": 3732.78,
+        "body": 5.206,
+        "range": 5.334,
+        "efficiency": 0.976,
+        "broke_6bar_high": false,
+        "broke_6bar_low": false,
+        "min_body_needed_disp": 5.017
+      }
+    ],
+    "h1_fallback_verification_with_h4_neutral": {
+      "triggered": true,
+      "candidate_direction": "BUY",
+      "note": "Proves detect_s1_m5_disp_candidate accepts trend_4h='NEUTRAL' + trend_1h='BULL'/'BEAR' without H4>=200."
+    }
+  },
+  "track_a_coordinator_diagnostics": {
+    "buy_decision": "BLOCKED: 4H trend ke liye 200+ candles chahiye (mile 180)",
+    "buy_smc_tradable": null,
+    "buy_smc_reason": null,
+    "sell_decision": "BLOCKED: 4H trend ke liye 200+ candles chahiye (mile 180)",
+    "sell_smc_tradable": null,
+    "sell_smc_reason": null,
+    "forward_test_log_attribution_root_cause": "In forward_test.py lines 780-809, when scalper candidate is None in SCALPER_ONLY mode, rej_reason falls back to Track A's ab_res['decision'], which is produced by agent_3_smc_structure.py line 1620 ('BLOCKED: 4H trend ke liye 200+ candles chahiye (mile 180)'). That Track A string does NOT mean S1_M5_DISP_ACTIVE was blocked by H4<200."
+  },
+  "all_strategy_families_diagnostics": {
+    "LIQUIDITY_REVERSAL": {
+      "strategy_id": "LIQUIDITY_REVERSAL",
+      "name": "Liquidity Sweep + Reclaim + MSS Reversal",
+      "version": "2.0",
+      "category": "reversal",
+      "executable": true,
+      "detected": false,
+      "status": "WAITING FOR CONFIRMATION",
+      "side": null,
+      "stage": "IDLE",
+      "rejection_reasons": [
+        "No recent 16-bar M15 liquidity sweep + reclaim"
+      ],
+      "entry": null,
+      "sl": null,
+      "tp1": null,
+      "tp2": null,
+      "sl_dist": null,
+      "net_rr": null,
+      "order_type": "LIMIT",
+      "expiry_bars": 6,
+      "limit_bars": 6,
+      "meta": {}
+    },
+    "MOMENTUM_CONTINUATION": {
+      "strategy_id": "MOMENTUM_CONTINUATION",
+      "name": "Momentum BOS + HL/LH Pullback Continuation",
+      "version": "2.0",
+      "category": "continuation",
+      "executable": true,
+      "detected": false,
+      "status": "WAITING FOR CONFIRMATION",
+      "side": null,
+      "stage": "IDLE",
+      "rejection_reasons": [
+        "4H (NEUTRAL_RANGE) and 1H (BULL) directional momentum not aligned"
+      ],
+      "entry": null,
+      "sl": null,
+      "tp1": null,
+      "tp2": null,
+      "sl_dist": null,
+      "net_rr": null,
+      "order_type": "LIMIT",
+      "expiry_bars": 4,
+      "limit_bars": 4,
+      "meta": {}
+    },
+    "BREAKOUT_RETEST": {
+      "strategy_id": "BREAKOUT_RETEST",
+      "name": "Range Breakout + Retest Confirmation",
+      "version": "2.0",
+      "category": "breakout",
+      "executable": true,
+      "detected": false,
+      "status": "WAITING FOR RETEST",
+      "side": "SELL",
+      "stage": "RETEST_PENDING",
+      "rejection_reasons": [
+        "SELL breakout detected; awaiting retest/hold at $3737.54"
+      ],
+      "entry": null,
+      "sl": null,
+      "tp1": null,
+      "tp2": null,
+      "sl_dist": null,
+      "net_rr": null,
+      "order_type": "LIMIT",
+      "expiry_bars": 6,
+      "limit_bars": 6,
+      "meta": {}
+    },
+    "INTRADAY_TRANSITION": {
+      "strategy_id": "INTRADAY_TRANSITION",
+      "name": "Intraday H4-Neutral/Emerging Structure Transition",
+      "version": "2.0",
+      "category": "continuation",
+      "executable": true,
+      "detected": false,
+      "status": "WAITING FOR CONFIRMATION",
+      "side": "SELL",
+      "stage": "STRUCTURE_CONFIRMED",
+      "rejection_reasons": [
+        "Confirmed HL (for BUY) / LH (for SELL) pending on M15"
+      ],
+      "entry": null,
+      "sl": null,
+      "tp1": null,
+      "tp2": null,
+      "sl_dist": null,
+      "net_rr": null,
+      "order_type": "LIMIT",
+      "expiry_bars": 6,
+      "limit_bars": 6,
+      "meta": {}
+    },
+    "OB_FVG_CONTINUATION": {
+      "strategy_id": "OB_FVG_CONTINUATION",
+      "name": "Order Block / FVG Mitigated Pullback Continuation",
+      "version": "2.0",
+      "category": "continuation",
+      "executable": true,
+      "detected": false,
+      "status": "REJECTED",
+      "side": "BUY",
+      "stage": "RISK_REJECTED",
+      "rejection_reasons": [
+        "SL distance $9.77 outside ATR bounds"
+      ],
+      "entry": null,
+      "sl": null,
+      "tp1": null,
+      "tp2": null,
+      "sl_dist": null,
+      "net_rr": null,
+      "order_type": "LIMIT",
+      "expiry_bars": 6,
+      "limit_bars": 6,
+      "meta": {}
+    },
+    "RANGE_REVERSAL": {
+      "strategy_id": "RANGE_REVERSAL",
+      "name": "Range Boundary Rejection / Failed Breakout Reversal",
+      "version": "2.0",
+      "category": "mean_reversion",
+      "executable": true,
+      "detected": false,
+      "status": "WAITING FOR CONFIRMATION",
+      "side": null,
+      "stage": "IDLE",
+      "rejection_reasons": [
+        "ADX 40.0 > 22.0 (trending regime, range fade disabled)"
+      ],
+      "entry": null,
+      "sl": null,
+      "tp1": null,
+      "tp2": null,
+      "sl_dist": null,
+      "net_rr": null,
+      "order_type": "LIMIT",
+      "expiry_bars": 4,
+      "limit_bars": 4,
+      "meta": {}
+    },
+    "S1_M5_DISP_ACTIVE": {
+      "strategy_id": "S1_M5_DISP_ACTIVE",
+      "name": "Scalper M5 Displacement Impulse (S1)",
+      "version": "4.0",
+      "category": "scalper",
+      "executable": true,
+      "detected": false,
+      "status": "REJECTED",
+      "side": null,
+      "stage": "VOLUME_FILTER",
+      "rejection_reasons": [
+        "RVOL15 0.51x < 1.0x required"
+      ],
+      "entry": null,
+      "sl": null,
+      "tp1": null,
+      "tp2": null,
+      "sl_dist": null,
+      "net_rr": null,
+      "order_type": "LIMIT",
+      "expiry_bars": 4,
+      "limit_bars": 4,
+      "meta": {}
+    }
+  }
+}

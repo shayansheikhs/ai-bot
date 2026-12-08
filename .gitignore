@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python caches & temporary artifacts
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.tmp
+*.stale
+*.log
+
+# Virtual environments & Node dependencies
+.venv/
+venv/
+node_modules/
+
+# Runtime SQLite databases & transient logs/archives
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.zip
+ai_lab/logs/biquote_ticks.jsonl
+gold-fix/signals_log_backup_*.csv
+gold-fix/research/track_a_replay_cache.json

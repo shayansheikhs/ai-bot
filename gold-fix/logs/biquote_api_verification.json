@@ -1,0 +1,648 @@
+{
+  "generated_utc": "2026-12-03T22:54:40Z",
+  "checks": [
+    {
+      "label": "health",
+      "method": "GET",
+      "url": "https://biquote.io/health",
+      "ts_utc": "2026-12-03T22:54:32Z",
+      "status_code": 200,
+      "latency_ms": 567.36,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "sample": {
+        "status": "healthy",
+        "timestamp": "2026-12-03T22:54:33.219081Z",
+        "redis": {
+          "connected": true,
+          "endpoints": [
+            "Unspecified/redis:6379"
+          ]
+        },
+        "signalR": {
+          "connectionCount": 480,
+          "topSymbolSubscriptions": {
+            "XAUUSD": 325,
+            "EURUSD": 218,
+            "USDJPY": 206,
+            "GBPUSD": 193,
+            "AUDUSD": 168,
+            "XAGUSD": 167,
+            "USDCHF": 151,
+            "USDCAD": 148,
+            "NZDUSD": 127,
+            "USOIL": 123
+          }
+        }
+      }
+    },
+    {
+      "label": "xauusd_tick",
+      "method": "GET",
+      "url": "https://biquote.io/api/XAUUSD",
+      "ts_utc": "2026-12-03T22:54:33Z",
+      "status_code": 200,
+      "latency_ms": 192.21,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "sample": {
+        "symbol": "XAUUSD",
+        "bid": 3733.352,
+        "ask": 3733.492,
+        "last": 0.0,
+        "volume": 0,
+        "timestamp": "2026-12-03T21:57:55Z",
+        "source": "ScoreCM.com",
+        "exchange": "OTC",
+        "high": 3778.072,
+        "low": 3637.583,
+        "direction": "DOWN",
+        "dayDiffPercent": 3.8409,
+        "description": "Gold vs US Dollar",
+        "time": "2026.12.03 21:57:55",
+        "spread": 0.14,
+        "mid": 3733.422,
+        "stale": true,
+        "quoteAgeSeconds": 3398,
+        "marketState": "closed",
+        "lastQuoteAt": "2026-12-03T21:57:55Z"
+      }
+    },
+    {
+      "label": "xauusd_strict_live",
+      "method": "GET",
+      "url": "https://biquote.io/api/XAUUSD?allowStale=false",
+      "ts_utc": "2026-12-03T22:54:33Z",
+      "status_code": 404,
+      "latency_ms": 185.17,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "sample": {
+        "message": "No tick data available for 'XAUUSD'"
+      }
+    },
+    {
+      "label": "xau_usd_unnormalized",
+      "method": "GET",
+      "url": "https://biquote.io/api/XAU_USD",
+      "ts_utc": "2026-12-03T22:54:33Z",
+      "status_code": 404,
+      "latency_ms": 157.06,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "sample": {
+        "message": "No tick data available for 'XAU_USD'"
+      }
+    },
+    {
+      "label": "xauusd_symbol_meta",
+      "method": "GET",
+      "url": "https://biquote.io/api/symbols/XAUUSD",
+      "ts_utc": "2026-12-03T22:54:33Z",
+      "status_code": 200,
+      "latency_ms": 186.15,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "sample": {
+        "name": "XAUUSD",
+        "description": "Gold / US Dollar",
+        "exchange": "OTC",
+        "type": "Commodity",
+        "digits": 2,
+        "tickSize": 0.01,
+        "tickValue": 1,
+        "contractSize": 100,
+        "currency": "USD",
+        "source": "ScoreCM.com",
+        "isActive": true,
+        "hasData": false
+      }
+    },
+    {
+      "label": "symbols_search_gold",
+      "method": "GET",
+      "url": "https://biquote.io/api/symbols/search?q=gold",
+      "ts_utc": "2026-12-03T22:54:33Z",
+      "status_code": 200,
+      "latency_ms": 149.74,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "sample": {
+        "count": 15,
+        "first_3": [
+          {
+            "name": "GOLDMAN",
+            "description": "GOLDMAN",
+            "exchange": "NYSE",
+            "type": "Stock",
+            "digits": 5,
+            "tickSize": 1e-05,
+            "tickValue": 1e-05,
+            "contractSize": 1,
+            "currency": "USD",
+            "source": "MT5-2",
+            "isActive": true,
+            "hasData": false
+          },
+          {
+            "name": "GOLDFIELDS",
+            "description": "GOLDFIELDS",
+            "exchange": "NYSE",
+            "type": "Stock",
+            "digits": 5,
+            "tickSize": 1e-05,
+            "tickValue": 1e-05,
+            "contractSize": 1,
+            "currency": "USD",
+            "source": "MT5-2",
+            "isActive": true,
+            "hasData": false
+          },
+          {
+            "name": "GSUSDT",
+            "description": "Goldman Sachs",
+            "exchange": "stocks",
+            "type": "Stock",
+            "digits": 2,
+            "tickSize": 0.01,
+            "tickValue": 0.01,
+            "contractSize": 1,
+            "currency": "USD",
+            "source": "aggr",
+            "isActive": true,
+            "hasData": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "active_symbols",
+      "method": "GET",
+      "url": "https://biquote.io/api/active",
+      "ts_utc": "2026-12-03T22:54:34Z",
+      "status_code": 200,
+      "latency_ms": 438.0,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "sample": {
+        "count": 552,
+        "first_3": [
+          {
+            "name": "TWSTUSDT",
+            "description": "Twist Bioscience",
+            "type": "Stock",
+            "exchange": "stocks",
+            "source": "aggr"
+          },
+          {
+            "name": "ALTINTRY_HRM",
+            "description": "Has Alt\u0131n / TRY",
+            "type": "Commodity",
+            "exchange": "kapalicarsi",
+            "source": "haremaltin"
+          },
+          {
+            "name": "ATA5ESKI_HRM",
+            "description": "Eski Ata5 Alt\u0131n / TRY",
+            "type": "Commodity",
+            "exchange": "kapalicarsi",
+            "source": "haremaltin"
+          }
+        ]
+      }
+    },
+    {
+      "label": "calendar_upcoming_high",
+      "method": "GET",
+      "url": "https://biquote.io/api/calendar/upcoming?limit=5&importance=high",
+      "ts_utc": "2026-12-03T22:54:34Z",
+      "status_code": 200,
+      "latency_ms": 186.0,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "no-cache"
+      },
+      "sample": {
+        "count": 5,
+        "first_3": [
+          {
+            "id": "a:277614",
+            "eventId": "a:840030015",
+            "time": "2026-12-04T13:30:00Z",
+            "period": "2026-11-01T00:00:00Z",
+            "countryCode": "US",
+            "currency": "USD",
+            "name": "Unemployment Rate",
+            "importance": "high",
+            "type": "indicator",
+            "sector": "jobs",
+            "unit": "percent",
+            "multiplier": "none",
+            "digits": 1,
+            "actual": null,
+            "forecast": 4.1,
+            "previous": 4.1,
+            "revisedPrevious": null,
+            "revision": 0,
+            "timeMode": "exact",
+            "sourceUrl": "https://www.bls.gov",
+            "source": "biquote"
+          },
+          {
+            "id": "a:277626",
+            "eventId": "a:840030016",
+            "time": "2026-12-04T13:30:00Z",
+            "period": "2026-11-01T00:00:00Z",
+            "countryCode": "US",
+            "currency": "USD",
+            "name": "Nonfarm Payrolls",
+            "importance": "high",
+            "type": "indicator",
+            "sector": "jobs",
+            "unit": "job",
+            "multiplier": "thousands",
+            "digits": 0,
+            "actual": null,
+            "forecast": 37,
+            "previous": 165,
+            "revisedPrevious": null,
+            "revision": 0,
+            "timeMode": "exact",
+            "sourceUrl": "https://www.bls.gov",
+            "source": "biquote"
+          },
+          {
+            "id": "a:277650",
+            "eventId": "a:840030018",
+            "time": "2026-12-04T13:30:00Z",
+            "period": "2026-11-01T00:00:00Z",
+            "countryCode": "US",
+            "currency": "USD",
+            "name": "Average Hourly Earnings m/m",
+            "importance": "high",
+            "type": "indicator",
+            "sector": "jobs",
+            "unit": "percent",
+            "multiplier": "none",
+            "digits": 1,
+            "actual": null,
+            "forecast": 0.2,
+            "previous": 0.4,
+            "revisedPrevious": null,
+            "revision": 0,
+            "timeMode": "exact",
+            "sourceUrl": "https://www.bls.gov",
+            "source": "biquote"
+          }
+        ]
+      }
+    },
+    {
+      "label": "xauusd_ohlc_5m_10",
+      "method": "GET",
+      "url": "https://biquote.io/api/XAUUSD/ohlc?interval=5m&limit=10",
+      "ts_utc": "2026-12-03T22:54:34Z",
+      "status_code": 200,
+      "latency_ms": 141.61,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "sample": {
+        "symbol": "XAUUSD",
+        "interval": "5m",
+        "bars_count": 11,
+        "first_2": [
+          {
+            "openTime": "2026-12-03T21:55:00Z",
+            "open": 3733.721,
+            "high": 3734.285,
+            "low": 3732.302,
+            "close": 3733.739,
+            "volume": 0,
+            "tickVolume": 217,
+            "isOpen": true
+          },
+          {
+            "openTime": "2026-12-03T21:50:00Z",
+            "open": 3732.441,
+            "high": 3734.381,
+            "low": 3731.443,
+            "close": 3733.743,
+            "volume": 0,
+            "tickVolume": 429,
+            "isOpen": false
+          }
+        ],
+        "last_1": [
+          {
+            "openTime": "2026-12-03T21:05:00Z",
+            "open": 3741.007,
+            "high": 3742.781,
+            "low": 3739.74,
+            "close": 3740.54,
+            "volume": 0,
+            "tickVolume": 415,
+            "isOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "swagger_openapi",
+      "method": "GET",
+      "url": "https://biquote.io/swagger/v1/swagger.json",
+      "ts_utc": "2026-12-03T22:54:34Z",
+      "status_code": 200,
+      "latency_ms": 164.2,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json;charset=utf-8"
+      },
+      "sample": {
+        "openapi": "3.0.1",
+        "info": {
+          "title": "biquote - Free Market Data API",
+          "description": "Free REST and WebSocket (SignalR) API for live and historical forex, metals, crypto, stock and index prices: quotes, OHLC candles, market movers and an economic calendar. No API key required.",
+          "termsOfService": "https://biquote.io/terms.html",
+          "contact": {
+            "name": "biquote",
+            "url": "https://biquote.io",
+            "email": "support@biquote.io"
+          },
+          "version": "v1.0"
+        },
+        "paths_count": 33,
+        "sample_paths": [
+          "/Health",
+          "/Health/live",
+          "/Health/ready",
+          "/api/Calendar",
+          "/api/Calendar/countries",
+          "/api/Calendar/upcoming",
+          "/api/Calendar/{eventId}/history",
+          "/api/Market/gainers",
+          "/api/Market/losers",
+          "/api/Market/most-active",
+          "/api/Market/summary",
+          "/api/News/hn",
+          "/api/News/market",
+          "/api/Symbols",
+          "/api/Symbols/search",
+          "/api/Symbols/{name}",
+          "/api/active",
+          "/api/demo/account",
+          "/api/demo/account/reset",
+          "/api/demo/accounts"
+        ]
+      }
+    },
+    {
+      "label": "terms_of_use",
+      "method": "GET",
+      "url": "https://biquote.io/terms.html",
+      "ts_utc": "2026-12-03T22:54:35Z",
+      "status_code": 200,
+      "latency_ms": 150.04,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "text/html",
+        "Cache-Control": "public, max-age=300"
+      },
+      "sample": {
+        "text_len": 6785,
+        "preview": "Terms of Use | biquote biquote Markets Calendar API Playground Guides Widgets Docs live TR Home / Terms Terms of Use People keep emailing to ask whether they're allowed to use biquote in their project. The answer is almost always yes \u00e2\u0080\u0094 this page is that answer, in writing. By using the biquote website, API, streams or widgets (the \"service\") you agree to these terms. Last updated 30 September 2026. What you may do Subject to these terms, and only to the extent we are able to grant it, you may use the service for both commercial and non-commercial projects, at no cost and with no key or signup: Use the data in your product. Desktop apps, web apps, dashboards, bots, research pipelines \u00e2\u0080\u0094 anything where biquote data is an input to what you build. Display it. Show current and historical prices to your users, including paying and authenticated users. Store it for your product. Cache or sav"
+      }
+    },
+    {
+      "label": "signalr_negotiate",
+      "method": "POST",
+      "url": "https://biquote.io/hubs/tick/negotiate?negotiateVersion=1",
+      "ts_utc": "2026-12-03T22:54:35Z",
+      "status_code": 200,
+      "latency_ms": 154.5,
+      "headers": {
+        "Server": "nginx/1.28.3 (Ubuntu)",
+        "Content-Type": "application/json"
+      },
+      "sample": {
+        "negotiateVersion": 1,
+        "connectionId": "M8kbw7BFEWmm4ReMfAKzhw",
+        "connectionToken": "6PVYzFspVcnw_h_TalXBsg",
+        "availableTransports": [
+          {
+            "transport": "WebSockets",
+            "transferFormats": [
+              "Text",
+              "Binary"
+            ]
+          },
+          {
+            "transport": "ServerSentEvents",
+            "transferFormats": [
+              "Text"
+            ]
+          },
+          {
+            "transport": "LongPolling",
+            "transferFormats": [
+              "Text",
+              "Binary"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "signalr_live_test": {
+    "supported": true,
+    "ok": true,
+    "frames": [
+      {
+        "type": 1,
+        "target": "ReceiveTick",
+        "arguments": [
+          {
+            "symbol": "BTCUSD",
+            "bid": 53497.82,
+            "ask": 53502.3,
+            "last": 0.0,
+            "volume": 0,
+            "timestamp": "2026-12-03T22:54:35Z",
+            "source": "Broker 1",
+            "high": 59568.4,
+            "low": 50721.92,
+            "direction": "UP",
+            "dayDiffPercent": -10.2821,
+            "description": "Bitcoin vs US Dollar",
+            "time": "2026.12.03 22:54:35",
+            "exchange": "CRYPTO",
+            "spread": 4.48,
+            "mid": 53500.06
+          }
+        ]
+      },
+      {
+        "type": 1,
+        "target": "ReceiveTick",
+        "arguments": [
+          {
+            "symbol": "XAUUSD",
+            "bid": 3733.352,
+            "ask": 3733.492,
+            "last": 0.0,
+            "volume": 0,
+            "timestamp": "2026-12-03T21:57:55Z",
+            "source": "ScoreCM.com",
+            "high": 3778.072,
+            "low": 3637.583,
+            "direction": "DOWN",
+            "dayDiffPercent": 3.8409,
+            "description": "Gold vs US Dollar",
+            "time": "2026.12.03 21:57:55",
+            "exchange": "OTC",
+            "spread": 0.14,
+            "mid": 3733.422
+          }
+        ]
+      },
+      {
+        "type": 1,
+        "target": "ReceiveSubscriptionState",
+        "arguments": [
+          [
+            {
+              "symbol": "XAUUSD",
+              "state": "closed",
+              "quoteAgeSeconds": 3401,
+              "seeded": true
+            },
+            {
+              "symbol": "BTCUSD",
+              "state": "open",
+              "quoteAgeSeconds": 1,
+              "seeded": true
+            }
+          ]
+        ]
+      },
+      {
+        "type": 3,
+        "invocationId": "1",
+        "result": null
+      },
+      {
+        "type": 1,
+        "target": "ReceiveTick",
+        "arguments": [
+          {
+            "symbol": "BTCUSD",
+            "bid": 53499.06,
+            "ask": 53503.54,
+            "last": 0.0,
+            "volume": 0,
+            "timestamp": "2026-12-03T22:54:36Z",
+            "source": "Broker 1",
+            "high": 59568.4,
+            "low": 50721.92,
+            "direction": "UP",
+            "dayDiffPercent": -10.28,
+            "description": "Bitcoin vs US Dollar",
+            "time": "2026.12.03 22:54:36",
+            "exchange": "CRYPTO",
+            "spread": 4.48,
+            "mid": 53501.3
+          }
+        ]
+      },
+      {
+        "type": 1,
+        "target": "ReceiveTick",
+        "arguments": [
+          {
+            "symbol": "BTCUSD",
+            "bid": 53499.05,
+            "ask": 53503.53,
+            "last": 0.0,
+            "volume": 0,
+            "timestamp": "2026-12-03T22:54:37Z",
+            "source": "Broker 1",
+            "high": 59568.4,
+            "low": 50721.92,
+            "direction": "DOWN",
+            "dayDiffPercent": -10.28,
+            "description": "Bitcoin vs US Dollar",
+            "time": "2026.12.03 22:54:37",
+            "exchange": "CRYPTO",
+            "spread": 4.48,
+            "mid": 53501.29
+          }
+        ]
+      },
+      {
+        "type": 1,
+        "target": "ReceiveTick",
+        "arguments": [
+          {
+            "symbol": "BTCUSD",
+            "bid": 53499.04,
+            "ask": 53503.52,
+            "last": 0.0,
+            "volume": 0,
+            "timestamp": "2026-12-03T22:54:38Z",
+            "source": "Broker 1",
+            "high": 59568.4,
+            "low": 50721.92,
+            "direction": "DOWN",
+            "dayDiffPercent": -10.2801,
+            "description": "Bitcoin vs US Dollar",
+            "time": "2026.12.03 22:54:38",
+            "exchange": "CRYPTO",
+            "spread": 4.48,
+            "mid": 53501.28
+          }
+        ]
+      },
+      {
+        "type": 1,
+        "target": "ReceiveTick",
+        "arguments": [
+          {
+            "symbol": "BTCUSD",
+            "bid": 53498.66,
+            "ask": 53503.14,
+            "last": 0.0,
+            "volume": 0,
+            "timestamp": "2026-12-03T22:54:39Z",
+            "source": "Broker 1",
+            "high": 59568.4,
+            "low": 50721.92,
+            "direction": "DOWN",
+            "dayDiffPercent": -10.2807,
+            "description": "Bitcoin vs US Dollar",
+            "time": "2026.12.03 22:54:39",
+            "exchange": "CRYPTO",
+            "spread": 4.48,
+            "mid": 53500.9
+          }
+        ]
+      }
+    ],
+    "handshake": "{}\u001e"
+  }
+}

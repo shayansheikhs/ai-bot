@@ -1,0 +1,689 @@
+{
+  "generated_utc": "2026-12-04T20:28:11.287959+00:00",
+  "run_id": "fwd_20261203_233538_40c8b9",
+  "key_finding": "All 4 missed_move_events (16:15:09Z..16:30:10Z, +26.33..+27.82 pts) are overlapping 5-minute snapshots of ONE single bullish breakout (15:59Z base $3732.732 -> 16:21Z peak $3760.551). S1_M5_DISP_ACTIVE ALREADY detected this wave TWICE live at 16:07:05Z (BUY LIMIT 3739.15) and 16:10:16Z (BUY LIMIT 3749.53), both expiring unfilled because Ask never dropped back to the 50% retest limit.",
+  "m5_timeline_1550_to_1640": [
+    {
+      "time_utc": "2026-12-04T15:50:00Z",
+      "ts": 1796399400,
+      "open": 3739.31,
+      "high": 3741.503,
+      "low": 3735.794,
+      "close": 3735.937,
+      "body_pts": 3.373,
+      "rvol15": 1.038,
+      "h1_trend": "BULL",
+      "atr_1h": 24.63,
+      "adx_1h": 27.23,
+      "h4_bars_available": 185,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T15:55:00Z",
+      "ts": 1796399700,
+      "open": 3736.374,
+      "high": 3739.538,
+      "low": 3732.732,
+      "close": 3732.996,
+      "body_pts": 3.378,
+      "rvol15": 1.038,
+      "h1_trend": "BULL",
+      "atr_1h": 24.63,
+      "adx_1h": 27.23,
+      "h4_bars_available": 185,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T16:00:00Z",
+      "ts": 1796400000,
+      "open": 3732.742,
+      "high": 3746.629,
+      "low": 3732.742,
+      "close": 3743.428,
+      "body_pts": 10.686,
+      "rvol15": 1.038,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T16:05:00Z",
+      "ts": 1796400300,
+      "open": 3743.326,
+      "high": 3755.219,
+      "low": 3743.326,
+      "close": 3753.659,
+      "body_pts": 10.333,
+      "rvol15": 1.109,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": true,
+      "s1_entry": 3749.53,
+      "s1_sl": 3725.43,
+      "s1_tp2": 3809.78
+    },
+    {
+      "time_utc": "2026-12-04T16:10:00Z",
+      "ts": 1796400600,
+      "open": 3753.472,
+      "high": 3756.084,
+      "low": 3749.823,
+      "close": 3755.18,
+      "body_pts": 1.708,
+      "rvol15": 1.109,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T16:15:00Z",
+      "ts": 1796400900,
+      "open": 3755.29,
+      "high": 3760.033,
+      "low": 3754.303,
+      "close": 3756.258,
+      "body_pts": 0.968,
+      "rvol15": 1.109,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T16:20:00Z",
+      "ts": 1796401200,
+      "open": 3755.906,
+      "high": 3760.551,
+      "low": 3754.437,
+      "close": 3756.91,
+      "body_pts": 1.004,
+      "rvol15": 0.889,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T16:25:00Z",
+      "ts": 1796401500,
+      "open": 3756.891,
+      "high": 3758.102,
+      "low": 3751.7,
+      "close": 3752.919,
+      "body_pts": 3.972,
+      "rvol15": 0.889,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T16:30:00Z",
+      "ts": 1796401800,
+      "open": 3753.021,
+      "high": 3755.494,
+      "low": 3748.63,
+      "close": 3750.206,
+      "body_pts": 2.815,
+      "rvol15": 0.889,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T16:35:00Z",
+      "ts": 1796402100,
+      "open": 3750.158,
+      "high": 3752.63,
+      "low": 3749.56,
+      "close": 3750.601,
+      "body_pts": 0.443,
+      "rvol15": 0.707,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    },
+    {
+      "time_utc": "2026-12-04T16:40:00Z",
+      "ts": 1796402400,
+      "open": 3750.332,
+      "high": 3752.862,
+      "low": 3749.842,
+      "close": 3750.275,
+      "body_pts": 0.057,
+      "rvol15": 0.707,
+      "h1_trend": "BULL",
+      "atr_1h": 25.5,
+      "adx_1h": 28.32,
+      "h4_bars_available": 186,
+      "s1_candidate": false,
+      "s1_entry": null,
+      "s1_sl": null,
+      "s1_tp2": null
+    }
+  ],
+  "post_1605_archive_high": 3789.724,
+  "post_1605_archive_low": 3743.326,
+  "events_forensic": [
+    {
+      "move_id": "MOVE_1796400600",
+      "ts_utc": "2026-12-04T16:15:09Z",
+      "move_pts": 26.33,
+      "atr_1h": 25.31,
+      "legacy_classification": "JUSTIFIED_REJECTION",
+      "forensic_classification": "SAME_SINGLE_IMPULSE_WAVE_LIMIT_UNFILLED",
+      "policy_blocked_strategies": [],
+      "per_strategy_rejections": {
+        "LIQUIDITY_REVERSAL": {
+          "detected": false,
+          "stage": "SETUP_DETECTED",
+          "reasons": [
+            "MSS confirmed; awaiting displacement impulse"
+          ]
+        },
+        "MOMENTUM_CONTINUATION": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "4H (NEUTRAL_RANGE) and 1H (BULL) directional momentum not aligned"
+          ]
+        },
+        "BREAKOUT_RETEST": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "No compact consolidation box (84.5 vs 64.0)"
+          ]
+        },
+        "INTRADAY_TRANSITION": {
+          "detected": false,
+          "stage": "STRUCTURE_CONFIRMED",
+          "reasons": [
+            "Confirmed HL (for BUY) / LH (for SELL) pending on M15"
+          ]
+        },
+        "OB_FVG_CONTINUATION": {
+          "detected": false,
+          "stage": "RETEST_PENDING",
+          "reasons": [
+            "8 chart zone(s) found \u2014 top OB rejected: Chart OB [$3712.23-$3722.55] awaiting pullback retest (1.53x ATR away)"
+          ]
+        },
+        "RANGE_REVERSAL": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "ADX 27.3 > 22.0 (trending regime, range fade disabled)"
+          ]
+        },
+        "S1_M5_DISP_ACTIVE": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "Awaiting M5 displacement breaking 6-bar extreme aligned with 4H=NEUTRAL/1H=BULL"
+          ]
+        }
+      },
+      "h4_bars_at_event": 186,
+      "m15_latest": {
+        "time_utc": "2026-12-04T16:15:00Z",
+        "ts": 1796400900,
+        "open": 3755.29,
+        "high": 3760.551,
+        "low": 3751.7,
+        "close": 3752.919,
+        "vol": 3265.0
+      },
+      "m1_15m_range_low": 3738.806,
+      "m1_15m_range_high": 3756.623,
+      "earliest_setup_already_triggered_by_s1": true,
+      "prior_live_s1_signals": [
+        {
+          "signal_id": "SCALPER_S1_BUY_1796400000",
+          "ts_utc": "2026-12-04T16:07:05Z",
+          "entry": 3739.15,
+          "sl": 3723.9,
+          "tp1": 3762.03,
+          "status": "EXPIRED"
+        },
+        {
+          "signal_id": "SCALPER_S1_BUY_1796400300",
+          "ts_utc": "2026-12-04T16:10:16Z",
+          "entry": 3749.53,
+          "sl": 3725.43,
+          "tp1": 3785.68,
+          "status": "EXPIRED"
+        }
+      ],
+      "alternative_entry_m1_simulations": {
+        "EARLIEST_1605Z_CONFIRMED_MARKET": {
+          "filled": true,
+          "fill_ts": "2026-12-04T16:05:00Z",
+          "act_entry": 3743.466,
+          "outcome": "WIN_TP",
+          "net_r": 1.9953,
+          "cost_r": 0.0303,
+          "mfe_r": 2.14,
+          "mae_r": 0.01
+        },
+        "EARLIEST_1605Z_SHALLOW_25PCT_LIMIT": {
+          "filled": false,
+          "outcome": "EXPIRED_UNFILLED",
+          "min_ask_in_window": 3743.466,
+          "miss_distance_usd": 0.306
+        },
+        "EVENT_TIME_MARKET_CHASE": {
+          "filled": true,
+          "fill_ts": "2026-12-04T16:15:00Z",
+          "act_entry": 3755.43,
+          "outcome": "WIN_TP",
+          "net_r": 1.908,
+          "cost_r": 0.0486,
+          "mfe_r": 1.96,
+          "mae_r": 0.89
+        }
+      },
+      "ai_pre_analysis_assessment": "AI pre-analysis had NO hidden structural edge to invent at 16:15Z-16:30Z (the rally had already run +$26-$27). Pre-signal structural readiness before 16:05Z could ONLY flag shallow-retest velocity risk if momentum body/ATR >= 0.45."
+    },
+    {
+      "move_id": "MOVE_1796400900",
+      "ts_utc": "2026-12-04T16:20:05Z",
+      "move_pts": 27.3,
+      "atr_1h": 25.31,
+      "legacy_classification": "JUSTIFIED_REJECTION",
+      "forensic_classification": "SAME_SINGLE_IMPULSE_WAVE_LIMIT_UNFILLED",
+      "policy_blocked_strategies": [
+        "LIQUIDITY_REVERSAL"
+      ],
+      "per_strategy_rejections": {
+        "LIQUIDITY_REVERSAL": {
+          "detected": true,
+          "stage": "ENTRY_CONFIRMED",
+          "reasons": []
+        },
+        "MOMENTUM_CONTINUATION": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "4H (NEUTRAL_RANGE) and 1H (BULL) directional momentum not aligned"
+          ]
+        },
+        "BREAKOUT_RETEST": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "No compact consolidation box (100.4 vs 64.0)"
+          ]
+        },
+        "INTRADAY_TRANSITION": {
+          "detected": false,
+          "stage": "STRUCTURE_CONFIRMED",
+          "reasons": [
+            "Confirmed HL (for BUY) / LH (for SELL) pending on M15"
+          ]
+        },
+        "OB_FVG_CONTINUATION": {
+          "detected": false,
+          "stage": "RETEST_PENDING",
+          "reasons": [
+            "9 chart zone(s) found \u2014 top OB rejected: Chart OB [$3712.23-$3722.55] awaiting pullback retest (1.58x ATR away)"
+          ]
+        },
+        "RANGE_REVERSAL": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "ADX 27.3 > 22.0 (trending regime, range fade disabled)"
+          ]
+        },
+        "S1_M5_DISP_ACTIVE": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "Awaiting M5 displacement breaking 6-bar extreme aligned with 4H=NEUTRAL/1H=BULL"
+          ]
+        }
+      },
+      "h4_bars_at_event": 186,
+      "m15_latest": {
+        "time_utc": "2026-12-04T16:15:00Z",
+        "ts": 1796400900,
+        "open": 3755.29,
+        "high": 3760.551,
+        "low": 3751.7,
+        "close": 3752.919,
+        "vol": 3265.0
+      },
+      "m1_15m_range_low": 3746.964,
+      "m1_15m_range_high": 3760.185,
+      "earliest_setup_already_triggered_by_s1": true,
+      "prior_live_s1_signals": [
+        {
+          "signal_id": "SCALPER_S1_BUY_1796400000",
+          "ts_utc": "2026-12-04T16:07:05Z",
+          "entry": 3739.15,
+          "sl": 3723.9,
+          "tp1": 3762.03,
+          "status": "EXPIRED"
+        },
+        {
+          "signal_id": "SCALPER_S1_BUY_1796400300",
+          "ts_utc": "2026-12-04T16:10:16Z",
+          "entry": 3749.53,
+          "sl": 3725.43,
+          "tp1": 3785.68,
+          "status": "EXPIRED"
+        }
+      ],
+      "alternative_entry_m1_simulations": {
+        "EARLIEST_1605Z_CONFIRMED_MARKET": {
+          "filled": true,
+          "fill_ts": "2026-12-04T16:05:00Z",
+          "act_entry": 3743.466,
+          "outcome": "WIN_TP",
+          "net_r": 1.9953,
+          "cost_r": 0.0303,
+          "mfe_r": 2.14,
+          "mae_r": 0.01
+        },
+        "EARLIEST_1605Z_SHALLOW_25PCT_LIMIT": {
+          "filled": false,
+          "outcome": "EXPIRED_UNFILLED",
+          "min_ask_in_window": 3743.466,
+          "miss_distance_usd": 0.306
+        },
+        "EVENT_TIME_MARKET_CHASE": {
+          "filled": true,
+          "fill_ts": "2026-12-04T16:20:00Z",
+          "act_entry": 3756.046,
+          "outcome": "LOSS_SL",
+          "net_r": -1.0988,
+          "cost_r": 0.0988,
+          "mfe_r": 1.2,
+          "mae_r": 1.16
+        }
+      },
+      "ai_pre_analysis_assessment": "AI pre-analysis had NO hidden structural edge to invent at 16:15Z-16:30Z (the rally had already run +$26-$27). Pre-signal structural readiness before 16:05Z could ONLY flag shallow-retest velocity risk if momentum body/ATR >= 0.45."
+    },
+    {
+      "move_id": "MOVE_1796401200",
+      "ts_utc": "2026-12-04T16:25:15Z",
+      "move_pts": 27.82,
+      "atr_1h": 25.31,
+      "legacy_classification": "JUSTIFIED_REJECTION",
+      "forensic_classification": "SAME_SINGLE_IMPULSE_WAVE_LIMIT_UNFILLED",
+      "policy_blocked_strategies": [
+        "LIQUIDITY_REVERSAL"
+      ],
+      "per_strategy_rejections": {
+        "LIQUIDITY_REVERSAL": {
+          "detected": true,
+          "stage": "ENTRY_CONFIRMED",
+          "reasons": []
+        },
+        "MOMENTUM_CONTINUATION": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "4H (NEUTRAL_RANGE) and 1H (BULL) directional momentum not aligned"
+          ]
+        },
+        "BREAKOUT_RETEST": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "No compact consolidation box (100.4 vs 64.0)"
+          ]
+        },
+        "INTRADAY_TRANSITION": {
+          "detected": false,
+          "stage": "STRUCTURE_CONFIRMED",
+          "reasons": [
+            "Confirmed HL (for BUY) / LH (for SELL) pending on M15"
+          ]
+        },
+        "OB_FVG_CONTINUATION": {
+          "detected": false,
+          "stage": "RETEST_PENDING",
+          "reasons": [
+            "9 chart zone(s) found \u2014 top OB rejected: Chart OB [$3712.23-$3722.55] awaiting pullback retest (1.6x ATR away)"
+          ]
+        },
+        "RANGE_REVERSAL": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "ADX 27.3 > 22.0 (trending regime, range fade disabled)"
+          ]
+        },
+        "S1_M5_DISP_ACTIVE": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "Awaiting M5 displacement breaking 6-bar extreme aligned with 4H=NEUTRAL/1H=BULL"
+          ]
+        }
+      },
+      "h4_bars_at_event": 186,
+      "m15_latest": {
+        "time_utc": "2026-12-04T16:15:00Z",
+        "ts": 1796400900,
+        "open": 3755.29,
+        "high": 3760.551,
+        "low": 3751.7,
+        "close": 3752.919,
+        "vol": 3265.0
+      },
+      "m1_15m_range_low": 3751.42,
+      "m1_15m_range_high": 3760.551,
+      "earliest_setup_already_triggered_by_s1": true,
+      "prior_live_s1_signals": [
+        {
+          "signal_id": "SCALPER_S1_BUY_1796400000",
+          "ts_utc": "2026-12-04T16:07:05Z",
+          "entry": 3739.15,
+          "sl": 3723.9,
+          "tp1": 3762.03,
+          "status": "EXPIRED"
+        },
+        {
+          "signal_id": "SCALPER_S1_BUY_1796400300",
+          "ts_utc": "2026-12-04T16:10:16Z",
+          "entry": 3749.53,
+          "sl": 3725.43,
+          "tp1": 3785.68,
+          "status": "EXPIRED"
+        }
+      ],
+      "alternative_entry_m1_simulations": {
+        "EARLIEST_1605Z_CONFIRMED_MARKET": {
+          "filled": true,
+          "fill_ts": "2026-12-04T16:05:00Z",
+          "act_entry": 3743.466,
+          "outcome": "WIN_TP",
+          "net_r": 1.9953,
+          "cost_r": 0.0303,
+          "mfe_r": 2.14,
+          "mae_r": 0.01
+        },
+        "EARLIEST_1605Z_SHALLOW_25PCT_LIMIT": {
+          "filled": false,
+          "outcome": "EXPIRED_UNFILLED",
+          "min_ask_in_window": 3743.466,
+          "miss_distance_usd": 0.306
+        },
+        "EVENT_TIME_MARKET_CHASE": {
+          "filled": true,
+          "fill_ts": "2026-12-04T16:25:00Z",
+          "act_entry": 3757.031,
+          "outcome": "LOSS_SL",
+          "net_r": -1.0806,
+          "cost_r": 0.0806,
+          "mfe_r": 0.23,
+          "mae_r": 1.16
+        }
+      },
+      "ai_pre_analysis_assessment": "AI pre-analysis had NO hidden structural edge to invent at 16:15Z-16:30Z (the rally had already run +$26-$27). Pre-signal structural readiness before 16:05Z could ONLY flag shallow-retest velocity risk if momentum body/ATR >= 0.45."
+    },
+    {
+      "move_id": "MOVE_1796401500",
+      "ts_utc": "2026-12-04T16:30:10Z",
+      "move_pts": 27.81,
+      "atr_1h": 25.31,
+      "legacy_classification": "JUSTIFIED_REJECTION",
+      "forensic_classification": "SAME_SINGLE_IMPULSE_WAVE_LIMIT_UNFILLED",
+      "policy_blocked_strategies": [
+        "LIQUIDITY_REVERSAL"
+      ],
+      "per_strategy_rejections": {
+        "LIQUIDITY_REVERSAL": {
+          "detected": true,
+          "stage": "ENTRY_CONFIRMED",
+          "reasons": []
+        },
+        "MOMENTUM_CONTINUATION": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "4H (NEUTRAL_RANGE) and 1H (BULL) directional momentum not aligned"
+          ]
+        },
+        "BREAKOUT_RETEST": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "No compact consolidation box (100.4 vs 64.0)"
+          ]
+        },
+        "INTRADAY_TRANSITION": {
+          "detected": false,
+          "stage": "STRUCTURE_CONFIRMED",
+          "reasons": [
+            "Confirmed HL (for BUY) / LH (for SELL) pending on M15"
+          ]
+        },
+        "OB_FVG_CONTINUATION": {
+          "detected": false,
+          "stage": "RETEST_PENDING",
+          "reasons": [
+            "9 chart zone(s) found \u2014 top OB rejected: Chart OB [$3712.23-$3722.55] awaiting pullback retest (1.44x ATR away)"
+          ]
+        },
+        "RANGE_REVERSAL": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "ADX 27.3 > 22.0 (trending regime, range fade disabled)"
+          ]
+        },
+        "S1_M5_DISP_ACTIVE": {
+          "detected": false,
+          "stage": "IDLE",
+          "reasons": [
+            "Awaiting M5 displacement breaking 6-bar extreme aligned with 4H=NEUTRAL/1H=BULL"
+          ]
+        }
+      },
+      "h4_bars_at_event": 186,
+      "m15_latest": {
+        "time_utc": "2026-12-04T16:30:00Z",
+        "ts": 1796401800,
+        "open": 3753.021,
+        "high": 3755.494,
+        "low": 3748.63,
+        "close": 3750.275,
+        "vol": 2665.0
+      },
+      "m1_15m_range_low": 3751.7,
+      "m1_15m_range_high": 3760.551,
+      "earliest_setup_already_triggered_by_s1": true,
+      "prior_live_s1_signals": [
+        {
+          "signal_id": "SCALPER_S1_BUY_1796400000",
+          "ts_utc": "2026-12-04T16:07:05Z",
+          "entry": 3739.15,
+          "sl": 3723.9,
+          "tp1": 3762.03,
+          "status": "EXPIRED"
+        },
+        {
+          "signal_id": "SCALPER_S1_BUY_1796400300",
+          "ts_utc": "2026-12-04T16:10:16Z",
+          "entry": 3749.53,
+          "sl": 3725.43,
+          "tp1": 3785.68,
+          "status": "EXPIRED"
+        }
+      ],
+      "alternative_entry_m1_simulations": {
+        "EARLIEST_1605Z_CONFIRMED_MARKET": {
+          "filled": true,
+          "fill_ts": "2026-12-04T16:05:00Z",
+          "act_entry": 3743.466,
+          "outcome": "WIN_TP",
+          "net_r": 1.9953,
+          "cost_r": 0.0303,
+          "mfe_r": 2.14,
+          "mae_r": 0.01
+        },
+        "EARLIEST_1605Z_SHALLOW_25PCT_LIMIT": {
+          "filled": false,
+          "outcome": "EXPIRED_UNFILLED",
+          "min_ask_in_window": 3743.466,
+          "miss_distance_usd": 0.306
+        },
+        "EVENT_TIME_MARKET_CHASE": {
+          "filled": true,
+          "fill_ts": "2026-12-04T16:30:00Z",
+          "act_entry": 3753.161,
+          "outcome": "LOSS_SL",
+          "net_r": -1.1069,
+          "cost_r": 0.1069,
+          "mfe_r": 0.67,
+          "mae_r": 1.22
+        }
+      },
+      "ai_pre_analysis_assessment": "AI pre-analysis had NO hidden structural edge to invent at 16:15Z-16:30Z (the rally had already run +$26-$27). Pre-signal structural readiness before 16:05Z could ONLY flag shallow-retest velocity risk if momentum body/ATR >= 0.45."
+    }
+  ]
+}

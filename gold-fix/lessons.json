@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "generated": "2026-11-04",
+  "rules": [
+    {
+      "id": "counter_trend_d1",
+      "reason_urdu": "Daily (D1) trend ke khilaf reversal trade - zyada tar SL",
+      "condition": [
+        {
+          "feature": "with_d1",
+          "op": "==",
+          "value": false
+        }
+      ],
+      "action": "block",
+      "enabled": true,
+      "proposed": false,
+      "evidence": {
+        "source": "research/forensics_trades.csv (Dukascopy May-Nov 2026, HF engine, RR 1:2, $0.30 cost)",
+        "A_May_Aug": {
+          "matching_trades": {
+            "n": 298,
+            "wr": 30.5,
+            "R": -40.4,
+            "pf": 0.81
+          },
+          "all": {
+            "n": 590,
+            "wr": 32.0,
+            "R": -52.8,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 292,
+            "wr": 33.6,
+            "R": -12.4,
+            "pf": 0.94
+          }
+        },
+        "B_Aug_Nov": {
+          "matching_trades": {
+            "n": 336,
+            "wr": 28.0,
+            "R": -68.0,
+            "pf": 0.73
+          },
+          "all": {
+            "n": 666,
+            "wr": 32.0,
+            "R": -59.2,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 330,
+            "wr": 36.1,
+            "R": 8.8,
+            "pf": 1.04
+          }
+        },
+        "improves_both_halves": true
+      }
+    },
+    {
+      "id": "late_ny_rollover",
+      "reason_urdu": "22:00-03:00 PKT (late NY / rollover) mein trade - kamzor nateeje",
+      "condition": [
+        {
+          "feature": "pkt_hour",
+          "op": "in",
+          "value": [
+            22,
+            23,
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "action": "warn",
+      "enabled": true,
+      "proposed": false,
+      "evidence": {
+        "source": "research/forensics_trades.csv (Dukascopy May-Nov 2026, HF engine, RR 1:2, $0.30 cost)",
+        "A_May_Aug": {
+          "matching_trades": {
+            "n": 101,
+            "wr": 33.7,
+            "R": -7.0,
+            "pf": 0.9
+          },
+          "all": {
+            "n": 590,
+            "wr": 32.0,
+            "R": -52.8,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 489,
+            "wr": 31.7,
+            "R": -45.8,
+            "pf": 0.87
+          }
+        },
+        "B_Aug_Nov": {
+          "matching_trades": {
+            "n": 109,
+            "wr": 26.6,
+            "R": -31.4,
+            "pf": 0.62
+          },
+          "all": {
+            "n": 666,
+            "wr": 32.0,
+            "R": -59.2,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 557,
+            "wr": 33.0,
+            "R": -27.8,
+            "pf": 0.93
+          }
+        },
+        "improves_both_halves": false
+      }
+    },
+    {
+      "id": "big_displacement_late",
+      "reason_urdu": "CHoCH candle 0.5x ATR se bari - entry der se, move pehle hi ho chuka",
+      "condition": [
+        {
+          "feature": "disp_atr",
+          "op": ">",
+          "value": 0.5
+        }
+      ],
+      "action": "block",
+      "enabled": true,
+      "proposed": false,
+      "evidence": {
+        "source": "research/forensics_trades.csv (Dukascopy May-Nov 2026, HF engine, RR 1:2, $0.30 cost)",
+        "A_May_Aug": {
+          "matching_trades": {
+            "n": 54,
+            "wr": 33.3,
+            "R": -5.7,
+            "pf": 0.84
+          },
+          "all": {
+            "n": 590,
+            "wr": 32.0,
+            "R": -52.8,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 536,
+            "wr": 31.9,
+            "R": -47.1,
+            "pf": 0.88
+          }
+        },
+        "B_Aug_Nov": {
+          "matching_trades": {
+            "n": 34,
+            "wr": 20.6,
+            "R": -14.9,
+            "pf": 0.46
+          },
+          "all": {
+            "n": 666,
+            "wr": 32.0,
+            "R": -59.2,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 632,
+            "wr": 32.6,
+            "R": -44.2,
+            "pf": 0.9
+          }
+        },
+        "improves_both_halves": true
+      }
+    },
+    {
+      "id": "major_sweep_reversal",
+      "reason_urdu": "Major level (PDH/PDL/Asian) sweep par reversal minor se bhi kharab nikla",
+      "condition": [
+        {
+          "feature": "sweep",
+          "op": "==",
+          "value": "major"
+        }
+      ],
+      "action": "warn",
+      "enabled": true,
+      "proposed": false,
+      "evidence": {
+        "source": "research/forensics_trades.csv (Dukascopy May-Nov 2026, HF engine, RR 1:2, $0.30 cost)",
+        "A_May_Aug": {
+          "matching_trades": {
+            "n": 81,
+            "wr": 27.2,
+            "R": -24.5,
+            "pf": 0.6
+          },
+          "all": {
+            "n": 590,
+            "wr": 32.0,
+            "R": -52.8,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 509,
+            "wr": 32.8,
+            "R": -28.3,
+            "pf": 0.92
+          }
+        },
+        "B_Aug_Nov": {
+          "matching_trades": {
+            "n": 115,
+            "wr": 30.4,
+            "R": -17.4,
+            "pf": 0.79
+          },
+          "all": {
+            "n": 666,
+            "wr": 32.0,
+            "R": -59.2,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 551,
+            "wr": 32.3,
+            "R": -41.8,
+            "pf": 0.89
+          }
+        },
+        "improves_both_halves": true,
+        "override": "Desk REQUIRE_MAJOR_LIQUIDITY=True hai - block se desk ka har signal ruk jata. Is liye sirf warn."
+      }
+    },
+    {
+      "id": "late_fill",
+      "reason_urdu": "Limit 2+ candles der se fill hua (Aug-Nov mein kharab, May-Aug mein nahi)",
+      "condition": [
+        {
+          "feature": "fill_delay",
+          "op": ">",
+          "value": 2
+        }
+      ],
+      "action": "warn",
+      "enabled": true,
+      "proposed": false,
+      "evidence": {
+        "source": "research/forensics_trades.csv (Dukascopy May-Nov 2026, HF engine, RR 1:2, $0.30 cost)",
+        "A_May_Aug": {
+          "matching_trades": {
+            "n": 117,
+            "wr": 35.0,
+            "R": 1.2,
+            "pf": 1.02
+          },
+          "all": {
+            "n": 590,
+            "wr": 32.0,
+            "R": -52.8,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 473,
+            "wr": 31.3,
+            "R": -54.0,
+            "pf": 0.84
+          }
+        },
+        "B_Aug_Nov": {
+          "matching_trades": {
+            "n": 111,
+            "wr": 21.6,
+            "R": -43.8,
+            "pf": 0.52
+          },
+          "all": {
+            "n": 666,
+            "wr": 32.0,
+            "R": -59.2,
+            "pf": 0.87
+          },
+          "after_rule": {
+            "n": 555,
+            "wr": 34.1,
+            "R": -15.4,
+            "pf": 0.96
+          }
+        },
+        "improves_both_halves": false
+      }
+    },
+    {
+      "id": "counter_trend_flip",
+      "reason_urdu": "Sweep D1 aur H4 dono ke khilaf ho to reversal ki jagah trend ki taraf (continuation) socheyn",
+      "condition": [
+        {
+          "feature": "with_d1",
+          "op": "==",
+          "value": false
+        },
+        {
+          "feature": "with_h4",
+          "op": "==",
+          "value": false
+        }
+      ],
+      "action": "flip",
+      "enabled": false,
+      "proposed": false,
+      "evidence": {
+        "source": "research/families_results.txt",
+        "note": "Sweep-continuation RR 1:1.5: WR 43.6%/44.7%, PF 1.09/1.13, ~3.5/din. Edge chhota - default off (ENABLE_SWEEP_CONTINUATION)."
+      }
+    }
+  ]
+}

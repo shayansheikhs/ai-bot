@@ -1,0 +1,104 @@
+ALL n=233 win= 35.6% avgR=+0.134 totR=+31.25 PF=1.30
+  exit R              n=233 win= 35.6% avgR=+0.134 totR=+31.25 PF=1.30
+  exit R_nobe         n=233 win= 42.9% avgR=+0.123 totR=+28.71 PF=1.25
+  exit R_be15         n=233 win= 41.6% avgR=+0.125 totR=+29.10 PF=1.26
+  exit R_partial      n=233 win= 39.5% avgR=+0.107 totR=+25.01 PF=1.24
+  exit R_tp1only      n=233 win= 44.6% avgR=+0.074 totR=+17.15 PF=1.15
+  exit R_fixed2R      n=233 win= 42.9% avgR=+0.054 totR=+12.53 PF=1.11
+  exit R_fixed1R      n=233 win= 49.4% avgR=+0.003 totR= +0.73 PF=1.01
+  exit R_timestop4h   n=233 win= 45.9% avgR=-0.061 totR=-14.17 PF=0.76
+--- side (R)
+  BUY          n=137 win= 36.5% avgR=+0.133 totR=+18.26 PF=1.31
+  SELL         n= 96 win= 34.4% avgR=+0.135 totR=+12.98 PF=1.29
+--- half (R)
+  H1           n= 85 win= 34.1% avgR=-0.056 totR= -4.74 PF=0.88
+  H2           n=148 win= 36.5% avgR=+0.243 totR=+35.98 PF=1.56
+--- 4H trend vs side (R)
+  counter      n= 20 win= 30.0% avgR=-0.089 totR= -1.77 PF=0.83
+  neutral      n=109 win= 34.9% avgR=+0.140 totR=+15.27 PF=1.32
+  with         n=104 win= 37.5% avgR=+0.171 totR=+17.75 PF=1.39
+--- D1 bias agrees (R)
+  False        n= 95 win= 35.8% avgR=+0.140 totR=+13.32 PF=1.34
+  True         n=138 win= 35.5% avgR=+0.130 totR=+17.93 PF=1.28
+--- zone premium/discount (R)
+  ok           n= 60 win= 30.0% avgR=+0.073 totR= +4.38 PF=1.16
+  wrong        n=173 win= 37.6% avgR=+0.155 totR=+26.87 PF=1.35
+--- major level (strict) (R)
+  False        n=153 win= 35.9% avgR=+0.146 totR=+22.38 PF=1.33
+  True         n= 80 win= 35.0% avgR=+0.111 totR= +8.86 PF=1.24
+--- RVOL (R)
+  <0.95        n= 16 win= 31.2% avgR=-0.114 totR= -1.83 PF=0.80
+  <1.2         n= 28 win= 28.6% avgR=-0.151 totR= -4.24 PF=0.74
+  >=1.2        n=189 win= 37.0% avgR=+0.197 totR=+37.31 PF=1.48
+--- session (R)
+  ASIAN        n= 75 win= 37.3% avgR=+0.182 totR=+13.63 PF=1.45
+  LONDON       n= 26 win= 34.6% avgR=-0.012 totR= -0.32 PF=0.97
+  NEW YORK     n= 82 win= 40.2% avgR=+0.303 totR=+24.82 PF=1.72
+  OFF-SESSION  n= 50 win= 26.0% avgR=-0.137 totR= -6.87 PF=0.74
+--- killzone (R)
+  False        n=125 win= 32.8% avgR=+0.054 totR= +6.75 PF=1.12
+  True         n=108 win= 38.9% avgR=+0.227 totR=+24.49 PF=1.53
+--- hour UTC (R)
+  0            n= 50 win= 42.0% avgR=+0.288 totR=+14.38 PF=1.79
+  12           n= 60 win= 38.3% avgR=+0.324 totR=+19.47 PF=1.75
+  15           n= 42 win= 35.7% avgR=+0.061 totR= +2.55 PF=1.13
+  18           n=  9 win= 44.4% avgR=+0.477 totR= +4.29 PF=3.10
+  21           n=  6 win= 16.7% avgR=-0.146 totR= -0.87 PF=0.72
+  3            n= 25 win= 28.0% avgR=-0.030 totR= -0.75 PF=0.94
+  6            n= 23 win= 30.4% avgR=-0.147 totR= -3.38 PF=0.74
+  9            n= 18 win= 27.8% avgR=-0.246 totR= -4.43 PF=0.53
+--- dow (R)
+  Fri          n= 44 win= 38.6% avgR=+0.370 totR=+16.30 PF=1.85
+  Mon          n= 46 win= 37.0% avgR=-0.066 totR= -3.02 PF=0.86
+  Sun          n=  2 win= 50.0% avgR=+0.608 totR= +1.22 PF=2.21
+  Thu          n= 41 win= 31.7% avgR=+0.054 totR= +2.20 PF=1.14
+  Tue          n= 47 win= 40.4% avgR=+0.233 totR=+10.96 PF=1.56
+  Wed          n= 53 win= 30.2% avgR=+0.068 totR= +3.58 PF=1.14
+--- SL/ATR (R)
+  <=1.25       n=  3 win= 33.3% avgR=+0.037 totR= +0.11 PF=1.06
+  >1.25        n=230 win= 35.7% avgR=+0.135 totR=+31.13 PF=1.31
+--- TP1 R (R)
+  <=2          n=125 win= 32.8% avgR=+0.054 totR= +6.75 PF=1.12
+  <=3          n=108 win= 38.9% avgR=+0.227 totR=+24.49 PF=1.53
+--- plan (R)
+  SWING_1H     n=233 win= 35.6% avgR=+0.134 totR=+31.25 PF=1.30
+--- order (R)
+  MARKET       n=233 win= 35.6% avgR=+0.134 totR=+31.25 PF=1.30
+--- grade (R)
+  GRADE A      n=176 win= 36.9% avgR=+0.140 totR=+24.55 PF=1.31
+  GRADE A+     n= 57 win= 31.6% avgR=+0.117 totR= +6.69 PF=1.26
+--- BOS (R)
+  False        n=202 win= 35.6% avgR=+0.102 totR=+20.50 PF=1.23
+  True         n= 31 win= 35.5% avgR=+0.347 totR=+10.74 PF=1.85
+--- fvg_fresh (R)
+  False        n= 70 win= 38.6% avgR=+0.260 totR=+18.18 PF=1.55
+  True         n=163 win= 34.4% avgR=+0.080 totR=+13.07 PF=1.19
+--- MFE>=1R (R)
+  False        n=133 win= 11.3% avgR=-0.736 totR=-97.87 PF=0.05
+  True         n=100 win= 68.0% avgR=+1.291 totR=+129.12 PF=468.81
+
+==== robustness per half
+all                                    R       H1: n= 85 win= 34.1% avgR=-0.056 totR= -4.74 PF=0.88 | H2: n=148 win= 36.5% avgR=+0.243 totR=+35.98 PF=1.56
+all                                    R_nobe  H1: n= 85 win= 41.2% avgR=-0.049 totR= -4.20 PF=0.90 | H2: n=148 win= 43.9% avgR=+0.222 totR=+32.92 PF=1.46
+rvol>=1.2                              R       H1: n= 66 win= 36.4% avgR=-0.000 totR= -0.03 PF=1.00 | H2: n=123 win= 37.4% avgR=+0.304 totR=+37.34 PF=1.76
+rvol>=1.2                              R_nobe  H1: n= 66 win= 43.9% avgR=+0.004 totR= +0.25 PF=1.01 | H2: n=123 win= 45.5% avgR=+0.270 totR=+33.18 PF=1.58
+killzone                               R       H1: n= 44 win= 31.8% avgR=-0.049 totR= -2.16 PF=0.89 | H2: n= 64 win= 43.8% avgR=+0.416 totR=+26.65 PF=2.01
+killzone                               R_nobe  H1: n= 44 win= 38.6% avgR=-0.076 totR= -3.36 PF=0.85 | H2: n= 64 win= 48.4% avgR=+0.395 totR=+25.28 PF=1.86
+NY+ASIAN                               R       H1: n= 54 win= 35.2% avgR=-0.112 totR= -6.07 PF=0.76 | H2: n=103 win= 40.8% avgR=+0.432 totR=+44.51 PF=2.14
+NY+ASIAN                               R_nobe  H1: n= 54 win= 44.4% avgR=-0.107 totR= -5.80 PF=0.79 | H2: n=103 win= 48.5% avgR=+0.414 totR=+42.59 PF=1.94
+not OFF/LON                            R       H1: n= 54 win= 35.2% avgR=-0.112 totR= -6.07 PF=0.76 | H2: n=103 win= 40.8% avgR=+0.432 totR=+44.51 PF=2.14
+not OFF/LON                            R_nobe  H1: n= 54 win= 44.4% avgR=-0.107 totR= -5.80 PF=0.79 | H2: n=103 win= 48.5% avgR=+0.414 totR=+42.59 PF=1.94
+zone ok                                R       H1: n= 18 win= 22.2% avgR=-0.129 totR= -2.33 PF=0.70 | H2: n= 42 win= 33.3% avgR=+0.160 totR= +6.70 PF=1.35
+zone ok                                R_nobe  H1: n= 18 win= 27.8% avgR=-0.284 totR= -5.12 PF=0.52 | H2: n= 42 win= 42.9% avgR=+0.137 totR= +5.74 PF=1.26
+zone wrong                             R       H1: n= 67 win= 37.3% avgR=-0.036 totR= -2.41 PF=0.92 | H2: n=106 win= 37.7% avgR=+0.276 totR=+29.28 PF=1.65
+zone wrong                             R_nobe  H1: n= 67 win= 44.8% avgR=+0.014 totR= +0.91 PF=1.03 | H2: n=106 win= 44.3% avgR=+0.256 totR=+27.17 PF=1.54
+major                                  R       H1: n= 39 win= 35.9% avgR=-0.044 totR= -1.73 PF=0.90 | H2: n= 41 win= 34.1% avgR=+0.258 totR=+10.59 PF=1.57
+major                                  R_nobe  H1: n= 39 win= 41.0% avgR=-0.054 totR= -2.09 PF=0.89 | H2: n= 41 win= 39.0% avgR=+0.192 totR= +7.86 PF=1.35
+no counter4h                           R       H1: n= 81 win= 33.3% avgR=-0.074 totR= -6.02 PF=0.84 | H2: n=132 win= 37.9% avgR=+0.296 totR=+39.03 PF=1.70
+no counter4h                           R_nobe  H1: n= 81 win= 40.7% avgR=-0.068 totR= -5.48 PF=0.87 | H2: n=132 win= 46.2% avgR=+0.283 totR=+37.39 PF=1.60
+rvol1.2+notOFF/LON                     R       H1: n= 43 win= 37.2% avgR=-0.065 totR= -2.80 PF=0.85 | H2: n= 92 win= 42.4% avgR=+0.522 totR=+47.99 PF=2.47
+rvol1.2+notOFF/LON                     R_nobe  H1: n= 43 win= 46.5% avgR=-0.065 totR= -2.80 PF=0.87 | H2: n= 92 win= 50.0% avgR=+0.489 totR=+44.97 PF=2.16
+rvol1.2+notOFF/LON+no counter          R       H1: n= 41 win= 39.0% avgR=-0.019 totR= -0.79 PF=0.95 | H2: n= 82 win= 43.9% avgR=+0.596 totR=+48.85 PF=2.74
+rvol1.2+notOFF/LON+no counter          R_nobe  H1: n= 41 win= 48.8% avgR=-0.019 totR= -0.78 PF=0.96 | H2: n= 82 win= 52.4% avgR=+0.564 totR=+46.26 PF=2.36
+current-like (zone ok+major+rvol.95)   R       H1: n=  7 win= 28.6% avgR=-0.234 totR= -1.64 PF=0.60 | H2: n= 13 win= 38.5% avgR=+0.389 totR= +5.06 PF=1.83
+current-like (zone ok+major+rvol.95)   R_nobe  H1: n=  7 win= 28.6% avgR=-0.377 totR= -2.64 PF=0.48 | H2: n= 13 win= 46.2% avgR=+0.363 totR= +4.71 PF=1.73

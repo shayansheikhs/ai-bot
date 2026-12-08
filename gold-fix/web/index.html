@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gold Desk · XAUUSD Terminal</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Institutional SMC Gold Trading Desk">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="agent_floor.css">
+  <link rel="stylesheet" href="heatmap_view.css">
+</head>
+<body>
+<div class="term">
+
+  <!-- ===== Header ===== -->
+  <header class="hdr">
+    <div class="hdr-brand"><span class="logo">AU</span><span class="brand-name">Gold Desk</span></div>
+
+    <div class="hdr-sym">
+      <span class="dot" id="market-status-dot"></span>
+      <span class="sym" id="ticker-symbol">XAUUSD</span>
+      <div class="quote"><span class="q-lbl">BID</span><span class="num" id="ui-bid">--</span></div>
+      <div class="quote"><span class="q-lbl">ASK</span><span class="num" id="ticker-price">--.--</span></div>
+      <span class="chip num" id="ticker-mid">Mid: --</span>
+      <span class="chip num" id="ticker-spread">Spread: --</span>
+      <span class="chip" id="ticker-session">SESSION: --</span>
+      <span class="chip chip-conn" id="ticker-feed">Connecting...</span>
+      <span class="chip" id="ticker-prod-config" title="Active Production Configuration Policy">CONFIG: SCALPER_ONLY</span>
+    </div>
+
+    <div class="hdr-right">
+      <div class="scan-timer" title="Next auto scan">
+        <span class="q-lbl">NEXT SCAN</span>
+        <span class="num"><span id="countdown-timer">60</span>s</span>
+        <div class="bar"><div class="bar-fill" id="countdown-progress"></div></div>
+      </div>
+      <button id="btn-scan-now" class="btn btn-primary" onclick="triggerManualScan()">
+        <svg class="icon-spin" id="scan-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+        <span id="scan-btn-text">Scan Now</span>
+      </button>
+      <button id="btn-auto-trade" class="btn btn-auto-trade off" onclick="toggleAutoExecution()" title="Auto execution">
+        <span class="auto-dot"></span><span>AUTO <b id="auto-status-text">OFF</b></span>
+      </button>
+      <div class="clock"><span class="num" id="ui-clock">--:--:--</span><span class="q-lbl">PKT</span></div>
+    </div>
+  </header>
+
+  <!-- ===== Production Policy & Environment Bar ===== -->
+  <div class="policy-bar" id="policy-bar">
+    <span class="policy-pill ok" id="badge-prod-config">CONFIG: SCALPER_ONLY</span>
+    <span class="policy-pill ok" id="badge-prod-strategy">STRATEGY: S1_M5_DISP_ACTIVE</span>
+    <span class="policy-pill" id="badge-strategy-version">VERSION: v4.1 (FROZEN)</span>
+    <span class="policy-pill warn" id="badge-env-mode">ENVIRONMENT: INITIALIZING...</span>
+    <span class="policy-pill lock" id="badge-real-money-lock">REAL MONEY EXECUTION: DISABLED</span>
+  </div>
+
+  <!-- ===== Provider Telemetry & Data Quality Bar ===== -->
+  <div class="telemetry-bar" id="telemetry-bar">
+    <span class="tele-pill" id="tele-provider">PROVIDER: --</span>
+    <span class="tele-pill" id="tele-mode">MODE: --</span>
+    <span class="tele-pill" id="tele-mkt-state">MARKET: --</span>
+    <span class="tele-pill" id="tele-age">AGE: --s</span>
+    <span class="tele-pill" id="tele-quote-utc">QUOTE UTC: --</span>
+    <span class="tele-pill" id="tele-dq">DQ: --</span>
+    <span class="tele-pill" id="tele-candle">CLOSED M5: --</span>
+    <span class="tele-pill" id="tele-tfs">TFs: --</span>
+    <span class="tele-pill" id="tele-vol">VOL: --</span>
+  </div>
+
+  <!-- ===== Sidebar ===== -->
+  <nav class="side">
+    <button class="nav-btn active" data-view="chart" title="Chart">
+      <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15v-4M12 15V8M16 15v-6"/></svg><span>Chart</span></button>
+    <button class="nav-btn" data-view="diag" title="Diagnostics">
+      <svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Agents</span></button>
+    <button class="nav-btn" data-view="floor" title="Virtual Agent Floor">
+      <svg viewBox="0 0 24 24"><path d="M12 3L3 8l9 5 9-5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 4.5 9-4.5"/></svg><span>Floor</span></button>
+    <button class="nav-btn" data-view="heatmap" title="Volume &amp; Liquidity Heatmap">
+      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="13" height="4" rx="1"/><rect x="3" y="16" width="16" height="4" rx="1"/></svg><span>Heatmap</span></button>
+    <button class="nav-btn" data-view="settings" title="Settings">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Settings</span></button>
+  </nav>
+
+  <!-- ===== Main ===== -->
+  <main class="main">
+
+    <!-- View: Chart -->
+    <section class="view active" id="view-chart">
+      <div class="panel chart-panel">
+        <div class="toolbar">
+          <div class="seg" id="chart-src-seg">
+            <button class="chart-tab" id="tab-btn-smc" onclick="showChartTab('smc')">SMC Chart</button>
+            <button class="chart-tab active" id="tab-btn-tv" onclick="showChartTab('tv')">TradingView</button>
+          </div>
+          <div class="tb-smc" id="tb-smc">
+            <span class="tb-sep"></span>
+            <div class="seg smc-tf" id="smc-tf">
+              <button data-tf="1m">1m</button><button data-tf="5m">5m</button><button data-tf="15m" class="active">15m</button><button data-tf="1H">1H</button><button data-tf="4H">4H</button><button data-tf="D">D</button>
+            </div>
+            <span class="tb-sep"></span>
+            <div class="pop-wrap">
+              <button class="btn btn-ghost" id="ind-btn" onclick="togglePop(event)">
+                <svg viewBox="0 0 24 24" width="14" height="14"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Indicators <span class="ind-count" id="ind-count"></span></button>
+              <div class="popover" id="smc-toggles">
+                <div class="pop-sec"><div class="pop-h">Structure</div>
+                  <label><input type="checkbox" data-k="swings" checked><span>Swings</span></label>
+                  <label><input type="checkbox" data-k="structure" checked><span>BOS / CHoCH</span></label>
+                  <label><input type="checkbox" data-k="trend" checked><span>Trend lines</span></label>
+                  <label><input type="checkbox" data-k="channel"><span>Channels</span></label>
+                  <label><input type="checkbox" data-k="labels" checked><span>Structure labels</span></label>
+                </div>
+                <div class="pop-sec"><div class="pop-h">Zones</div>
+                  <label><input type="checkbox" data-k="fvgs" checked><span>Fair value gaps</span></label>
+                  <label><input type="checkbox" data-k="obs" checked><span>Order blocks</span></label>
+                  <label><input type="checkbox" data-k="mitigated"><span>Mitigated zones</span></label>
+                  <label><input type="checkbox" data-k="breaker"><span>Breaker / Mitigation</span></label>
+                  <label><input type="checkbox" data-k="ote" checked><span>OTE 0.62–0.79</span></label>
+                  <label><input type="checkbox" data-k="pd"><span>Premium / Discount</span></label>
+                  <label><input type="checkbox" data-k="htf"><span>HTF FVG / OB</span></label>
+                  <label><input type="checkbox" data-k="voids"><span>Liquidity voids</span></label>
+                </div>
+                <div class="pop-sec"><div class="pop-h">Liquidity</div>
+                  <label><input type="checkbox" data-k="liq" checked><span>Asian / PD / PW</span></label>
+                  <label><input type="checkbox" data-k="eq"><span>EQH / EQL</span></label>
+                  <label><input type="checkbox" data-k="sweeps" checked><span>Sweeps</span></label>
+                  <label><input type="checkbox" data-k="idm"><span>Inducement</span></label>
+                  <label><input type="checkbox" data-k="sess"><span>Session H/L</span></label>
+                  <label><input type="checkbox" data-k="sesssw"><span>Session sweeps</span></label>
+                </div>
+                <div class="pop-sec"><div class="pop-h">Time &amp; Volume</div>
+                  <label><input type="checkbox" data-k="kz" checked><span>Killzones</span></label>
+                  <label><input type="checkbox" data-k="opens"><span>Opens (D / NY / W)</span></label>
+                  <label><input type="checkbox" data-k="poc"><span>POC / VAH / VAL</span></label>
+                  <label><input type="checkbox" data-k="plan" checked><span>Trade plan</span></label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tb-fill"></div>
+          <span class="tb-meta" id="smc-sub"></span>
+        </div>
+
+        <div class="smc-plan-bar" id="smc-plan-bar">
+          <button class="smc-plan-btn" id="smc-plan-btn" onclick="toggleSmcPlan()">Details &#9662;</button>
+          <div class="smc-plan-panel" id="smc-plan-panel">Loading...</div>
+        </div>
+
+        <div class="chart-body">
+          <div class="chart-pane" id="smc-chart-card" style="display:none;">
+            <div class="smc-wrap" id="smc-wrap">
+              <div id="smc-chart"></div>
+              <canvas id="smc-overlay"></canvas>
+            </div>
+          </div>
+          <div class="chart-pane" id="tv-chart-card">
+            <div id="tradingview_widget_box"></div>
+          </div>
+        </div>
+        <div class="smc-attrib">Charts by <a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView Lightweight Charts&trade;</a> · Apache-2.0</div>
+      </div>
+    </section>
+
+    <!-- View: Diagnostics -->
+    <section class="view" id="view-diag">
+      <div class="diag-grid">
+        <div class="panel">
+          <div class="panel-h"><span>Trade Setup Funnel</span><span class="muted num" id="funnel-pct-text">--</span></div>
+          <div class="funnel">
+            <div class="funnel-step pending" id="step-1"><div class="step-num">1</div><div class="step-info"><div class="step-title">Session &amp; News</div><div class="step-desc" id="step-1-desc">--</div></div><div class="step-icon">·</div></div>
+            <div class="funnel-step pending" id="step-2"><div class="step-num">2</div><div class="step-info"><div class="step-title">4H Trend Bias</div><div class="step-desc" id="step-2-desc">--</div></div><div class="step-icon">·</div></div>
+            <div class="funnel-step pending" id="step-3"><div class="step-num">3</div><div class="step-info"><div class="step-title">1H Dealing Range</div><div class="step-desc" id="step-3-desc">--</div></div><div class="step-icon">·</div></div>
+            <div class="funnel-step pending" id="step-4"><div class="step-num">4</div><div class="step-info"><div class="step-title">15M Liquidity Sweep</div><div class="step-desc" id="step-4-desc">--</div></div><div class="step-icon">·</div></div>
+            <div class="funnel-step pending" id="step-5"><div class="step-num">5</div><div class="step-info"><div class="step-title">CHoCH / MSS</div><div class="step-desc" id="step-5-desc">--</div></div><div class="step-icon">·</div></div>
+          </div>
+        </div>
+
+        <div class="agents">
+          <div class="panel agent-card" id="agent-1-card">
+            <div class="panel-h"><span><i class="ag-n">01</i> Session &amp; News</span><span class="agent-pill" id="agent-1-status">READY</span></div>
+            <div class="kv"><span>Killzone</span><b id="ag1-session">--</b></div>
+            <div class="kv"><span>USD high-impact news</span><b id="ag1-news">--</b></div>
+            <div class="spec-detail" id="ag1-reason">--</div>
+          </div>
+          <div class="panel agent-card" id="agent-2-card">
+            <div class="panel-h"><span><i class="ag-n">02</i> USD Gate (DXY)</span><span class="agent-pill" id="agent-2-status">READY</span></div>
+            <div class="kv"><span>Dollar correlation</span><b id="ag2-status">--</b></div>
+            <div class="kv"><span>DXY 1H trend</span><b id="ag2-trend">--</b></div>
+            <div class="spec-detail" id="ag2-reason">--</div>
+          </div>
+          <div class="panel agent-card" id="agent-3-card">
+            <div class="panel-h"><span><i class="ag-n">03</i> SMC Structure</span><span class="agent-pill" id="agent-3-status">READY</span></div>
+            <div class="kv"><span>4H bias</span><b id="ag3-trend">--</b></div>
+            <div class="kv"><span>1H range position</span><b class="num" id="ag3-range">--</b></div>
+            <div class="kv"><span>15M sweep &amp; MSS</span><b id="ag3-mss">--</b></div>
+            <div class="spec-detail" id="ag3-reason">--</div>
+          </div>
+          <div class="panel agent-card" id="agent-4-card">
+            <div class="panel-h"><span><i class="ag-n">04</i> Risk &amp; Sizing</span><span class="agent-pill" id="agent-4-status">READY</span></div>
+            <div class="kv"><span>1H ATR</span><b class="num" id="ag4-atr">--</b></div>
+            <div class="kv"><span>Allowed risk</span><b class="num" id="ag4-allowed">--</b></div>
+            <div class="kv"><span>Lot</span><b class="num" id="ag4-lot">--</b></div>
+            <div class="spec-detail" id="ag4-reason">--</div>
+          </div>
+        </div>
+
+        <!-- Multi-Agent Live Comms Terminal (Maker-Checker Room) -->
+        <div class="panel agent-comms-panel">
+          <div class="panel-h">
+            <span><span class="live-dot-pulse"></span> 🤖 Multi-Agent Live Comms Room (Maker-Checker Dialogue)</span>
+            <span class="badge-comms-status" id="agent-comms-status">Live Comms Active</span>
+          </div>
+          <div class="comms-terminal" id="diagAgentDialogueFeed">
+            <div class="comms-line comms-sys"><span class="comms-time">[Init]</span><span class="comms-sender sender-system">SYSTEM</span> <span class="comms-text">Multi-agent consensus engine online. Scout, Inspector, Sentinel &amp; Guardian ready.</span></div>
+          </div>
+        </div>
+
+        <div class="panel audit-panel">
+          <div class="panel-h">
+            <div class="seg">
+              <button class="tab-btn active" id="tab-buy" onclick="switchAuditTab('BUY')">BUY checklist</button>
+              <button class="tab-btn" id="tab-sell" onclick="switchAuditTab('SELL')">SELL checklist</button>
+            </div>
+          </div>
+          <div class="audit-decision-banner" id="audit-decision-text">Audit in progress...</div>
+          <div class="checklist" id="audit-checklist"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View: Settings -->
+    <section class="view" id="view-settings">
+      <div class="settings-grid">
+        <div class="panel">
+          <div class="panel-h"><span>Data source</span></div>
+          <div class="set-row">
+            <div><div class="set-t">Feed mode</div><div class="set-d">MT5 live terminal, TradingView spot (paper) ya demo simulation</div></div>
+            <select id="mode-selector" class="select" onchange="changeDataSource(this.value)">
+              <option value="biquote">Biquote Live (Free XAUUSD · No Key)</option>
+              <option value="auto">Live Broker (MT5 / Web)</option>
+              <option value="web">TradingView Live Spot</option>
+              <option value="oanda">OANDA Practice (Requires Key)</option>
+              <option value="demo">Demo Simulation</option>
+            </select>
+          </div>
+          <div class="set-row">
+            <div><div class="set-t">Auto execution</div><div class="set-d">Header ka AUTO button. Real account par config se block rehta hai.</div></div>
+            <span class="muted">Header &rarr; AUTO</span>
+          </div>
+          <div class="set-row">
+            <div><div class="set-t">Production configuration</div><div class="set-d" id="settings-prod-config-desc">Selected default: SCALPER_ONLY (S1_M5_DISP_ACTIVE actionable; Track A analysis-only).</div></div>
+            <span class="chip" id="settings-prod-config">SCALPER_ONLY</span>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-h"><span>Tools</span></div>
+          <div class="set-row"><div><div class="set-t">Alert sound</div><div class="set-d">Signal chime test karein</div></div><button class="btn btn-ghost" onclick="testSoundAlert()">Test sound</button></div>
+          <div class="set-row"><div><div class="set-t">Demo signal</div><div class="set-d">Approved signal card ka preview (sirf demo)</div></div><button class="btn btn-ghost" onclick="simulateDemoSetup()">Show demo signal</button></div>
+          <div class="set-row"><div><div class="set-t">Daily limits</div><div class="set-d">Daily loss/trade limit block reset karein</div></div><button class="btn btn-ghost btn-warn" onclick="resetDailyLimits()">Reset limits</button></div>
+        </div>
+        <div class="panel guide">
+          <div class="panel-h"><span>Desk guide</span></div>
+          <p>Desk sirf tab signal deta hai jab yeh sab poore hon:</p>
+          <ol>
+            <li><b>Market time:</b> market khuli ho aur koi badi US news na ho (London/NY best).</li>
+            <li><b>Range:</b> BUY discount (&lt;45%) mein, SELL premium (&gt;55%) mein.</li>
+            <li><b>Liquidity sweep</b> + reclaim, phir 15M CHoCH/MSS.</li>
+          </ol>
+          <p class="muted">Rozana 1–3 achhe signals kaafi hain. Har waqt trade zaroori nahi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Isometric Virtual Agent Floor View ===== -->
+    <section class="view" id="view-floor">
+      <div class="fl-topbar">
+        <div class="fl-topbar-left">
+          <span class="fl-hint">Click any agent desk or vault to inspect live audit &amp; Urdu comms</span>
+          <span class="fl-live-badge"><i class="fl-live-dot"></i><span id="floor-live-summary">Connecting...</span></span>
+        </div>
+        <div class="fl-topbar-right">
+          <div class="fl-pill-group" role="group" aria-label="Floor Audit Side">
+            <button type="button" class="fl-seg-btn fl-side-btn buy" data-side="BUY">BUY</button>
+            <button type="button" class="fl-seg-btn fl-side-btn sell active" data-side="SELL">SELL</button>
+          </div>
+          <div class="fl-pill-group" role="group" aria-label="Studio Theme">
+            <button type="button" class="fl-seg-btn fl-theme-btn active" data-theme="light">Studio</button>
+            <button type="button" class="fl-seg-btn fl-theme-btn" data-theme="dark">Dark</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="fl-stage-wrap">
+        <div class="fl-stage" id="floor-stage">
+          <svg id="floor-svg" viewBox="0 0 1200 610" preserveAspectRatio="xMidYMid meet"></svg>
+          <div class="fl-overlays" id="floor-overlays"></div>
+        </div>
+        <aside class="fl-inspector" id="floor-inspector" aria-live="polite"></aside>
+      </div>
+
+      <div class="fl-cards" id="floor-cards"></div>
+    </section>
+
+    <!-- ===== Dedicated Bookmap-Inspired OANDA Liquidity & Volume Heatmap View ===== -->
+    <section class="view" id="view-heatmap">
+      <div class="hm-toolbar">
+        <div class="hm-tb-left">
+          <span class="hm-title">XAU/USD LIQUIDITY &amp; VOLUME HEATMAP</span>
+          <span class="hm-honest-badge" title="OTC Gold: Uses Price-Based Liquidity Zones &amp; Broker Tick-Volume Concentration (No Fake COMEX L2 Order Book)">Estimated Liquidity · Broker Tick-Volume</span>
+          <div class="hm-tf-group">
+            <button type="button" class="hm-tf-btn" data-tf="1m">1m</button>
+            <button type="button" class="hm-tf-btn" data-tf="5m">5m</button>
+            <button type="button" class="hm-tf-btn active" data-tf="15m">15m</button>
+            <button type="button" class="hm-tf-btn" data-tf="30m">30m</button>
+            <button type="button" class="hm-tf-btn" data-tf="1h">1H</button>
+            <button type="button" class="hm-tf-btn" data-tf="4h">4H</button>
+            <button type="button" class="hm-tf-btn" data-tf="d">D</button>
+          </div>
+          <label class="hm-toggle"><input type="checkbox" data-hm-layer="heat" checked><span>Est. Liquidity Heat</span></label>
+          <label class="hm-toggle"><input type="checkbox" data-hm-layer="spikes" checked><span>Tick-Vol Spikes</span></label>
+          <label class="hm-toggle"><input type="checkbox" data-hm-layer="sweeps" checked><span>Sweep Alerts</span></label>
+          <label class="hm-toggle"><input type="checkbox" data-hm-layer="absorptions" checked><span>Pot. Absorption</span></label>
+          <label class="hm-toggle"><input type="checkbox" data-hm-layer="ema" checked><span>EMA 20/50</span></label>
+          <label class="hm-toggle"><input type="checkbox" data-hm-layer="vwap" checked><span>VWAP</span></label>
+          <label class="hm-toggle"><input type="checkbox" data-hm-layer="walls" checked><span>Liquidity Zones</span></label>
+        </div>
+        <div class="hm-tb-right">
+          <span class="hm-note" id="hm-upd">Loading...</span>
+          <button type="button" class="hm-estop-btn" id="hm-estop-btn" onclick="window.toggleEmergencyStop && window.toggleEmergencyStop()" title="Manual Emergency Stop Kill Switch">Emergency Stop: OFF</button>
+          <button type="button" class="btn btn-ghost" onclick="window.renderHeatmapView && window.renderHeatmapView(true)">Refresh</button>
+        </div>
+      </div>
+
+      <div class="hm-body">
+        <div class="hm-canvas-wrap">
+          <canvas id="hm-canvas"></canvas>
+          <div class="hm-legend">
+            <span class="hm-leg-item"><i class="hm-dot" style="background:#fde047;"></i>Est. POC / Pot. Absorption</span>
+            <span class="hm-leg-item"><i class="hm-dot" style="background:#38bdf8;"></i>Tick-Vol Spike (RVOL)</span>
+            <span class="hm-leg-item"><i class="hm-dot" style="background:#22d3ee;"></i>EMA 20</span>
+            <span class="hm-leg-item"><i class="hm-dot" style="background:#f59e0b;"></i>EMA 50</span>
+            <span class="hm-leg-item"><i class="hm-dot" style="background:#e879f9;"></i>Session VWAP</span>
+          </div>
+        </div>
+        <aside class="hm-side">
+          <div class="hm-card">
+            <div class="hm-card-h"><span>5-Tier AI Decision Engine</span><span class="hm-dec-pill" id="hm-dec-pill">--</span></div>
+            <div class="hm-note" id="hm-state-row" style="margin-bottom:4px;"><b>State:</b> <span class="hm-grey-pill" id="hm-state-pill">IDLE</span> · <span id="hm-state-next">--</span></div>
+            <div class="hm-kv-grid">
+              <div class="hm-kv"><span>Heuristic Score / Bias</span><b><span id="hm-conf">--</span> · <span id="hm-bias">--</span></b></div>
+              <div class="hm-kv"><span>R:R (TP1)</span><b id="hm-rr">--</b></div>
+              <div class="hm-kv"><span>Entry Zone</span><b id="hm-entry">--</b></div>
+              <div class="hm-kv"><span>Stop / Inval.</span><b id="hm-sl">--</b></div>
+            </div>
+            <div class="hm-note" style="font-size:10px;opacity:0.85;margin-top:3px;">Heuristic confluence score only — not a calibrated win probability.</div>
+            <div class="hm-list" style="margin-top:6px;">
+              <div class="hm-list-item"><b>Targets (TP1/TP2):</b> <span id="hm-tp">--</span></div>
+              <div class="hm-list-item"><b>Liquidity Zone:</b> <span id="hm-zone">--</span></div>
+              <div class="hm-list-item"><b>Sweep Status:</b> <span id="hm-sweep">--</span></div>
+              <div class="hm-list-item"><b>Absorption:</b> <span id="hm-abs">--</span></div>
+              <div class="hm-list-item"><b>Delta / CVD:</b> <span class="hm-grey-pill" id="hm-cvd-status">--</span></div>
+            </div>
+            <div class="hm-list" id="hm-evidence-list" style="margin-top:6px;"></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>COMEX GC Futures Order Flow</span><span class="hm-grey-pill" id="hm-comex-pill">UNAVAILABLE</span></div>
+            <div class="hm-list" id="hm-comex-box"><div class="hm-note">Checking COMEX GC Futures adapter...</div></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Multi-Timeframe Matrix (1m–D)</span><span class="hm-note" id="hm-mtf-sum">--</span></div>
+            <div class="hm-mtf-row" id="hm-mtf-row"></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Footprint &amp; Volume Nodes (HVN/LVN)</span><span class="hm-grey-pill" id="hm-fp-pill">--</span></div>
+            <div class="hm-kv-grid">
+              <div class="hm-kv"><span>Est. POC</span><b id="hm-poc">--</b></div>
+              <div class="hm-kv"><span>Tick RVOL</span><b id="hm-rvol">--</b></div>
+              <div class="hm-kv"><span>VAH / VAL (70%)</span><b><span id="hm-vah">--</span> / <span id="hm-val">--</span></b></div>
+              <div class="hm-kv"><span>Bid / Ask / Delta</span><b id="hm-fp-delta" style="color:#94a3b8;">Unavailable</b></div>
+            </div>
+            <div class="hm-list" id="hm-fp-nodes" style="margin-top:5px;"></div>
+            <div class="hm-note" id="hm-fp-note" style="margin-top:5px;">Broker Tick-Volume Data only.</div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Gold Sessions (NY DST)</span></div>
+            <div class="hm-list" id="hm-sess-list"><div class="hm-note">Loading sessions...</div></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Live Performance &amp; Expectancy</span><span class="hm-drift-pill" id="hm-drift-pill">--</span></div>
+            <div class="hm-kv-grid">
+              <div class="hm-kv"><span>Profit Factor</span><b id="hm-pf">--</b></div>
+              <div class="hm-kv"><span>Win Rate / Expectancy</span><b><span id="hm-win">--</span> · <span id="hm-exp">--</span></b></div>
+              <div class="hm-kv"><span>Net R / AvgRR</span><b><span id="hm-totr">--</span> · <span id="hm-avgrr">--</span></b></div>
+              <div class="hm-kv"><span>Sample</span><b id="hm-closed">--</b></div>
+            </div>
+            <div class="hm-list" id="hm-perf-sess" style="margin-top:5px;"></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Market Regime &amp; Multi-TF ATR</span><span class="hm-grey-pill" id="hm-reg-pill">--</span></div>
+            <div class="hm-list" id="hm-reg-box"><div class="hm-note">Loading regime &amp; ATR...</div></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>AI Explanation Panel</span></div>
+            <div class="hm-list" id="hm-ai-exp"><div class="hm-note">Loading analysis explanation...</div></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Economic Calendar (USD / Gold)</span><span class="hm-grey-pill" id="hm-cal-pill">--</span></div>
+            <div class="hm-list" id="hm-cal-list"><div class="hm-note">Checking calendar.json...</div></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Execution Quality, Risk Gates &amp; Integrity</span><span class="hm-grey-pill" id="hm-health-pill">--</span></div>
+            <div class="hm-list" id="hm-exec-box"></div>
+            <div class="hm-list" id="hm-risk-gate-box" style="margin-top:4px;"></div>
+            <div class="hm-list" id="hm-integrity-list" style="margin-top:5px;"></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Strategy Registry, Replay &amp; Watchdog</span><span class="hm-grey-pill" id="hm-strat-pill">--</span></div>
+            <div class="hm-list" id="hm-strat-box"><div class="hm-note">Loading strategy selection &amp; watchdog...</div></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>5-Strategy Live Status &amp; Zone Audits</span></div>
+            <div class="hm-list" id="hm-multi-strat-box"><div class="hm-note">Loading 5 strategy statuses...</div></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Strategy Execution &amp; Validation Diagnostics</span><span class="hm-grey-pill" id="hm-diag-pill">--</span></div>
+            <div class="hm-list" id="hm-diag-box"><div class="hm-note">Loading executable strategy diagnostics...</div></div>
+          </div>
+
+          <div class="hm-card">
+            <div class="hm-card-h"><span>Missed Opportunities (Hypothetical)</span><span class="hm-grey-pill" id="hm-missed-pill">--</span></div>
+            <div class="hm-list" id="hm-missed-box"><div class="hm-note">Tracking rejected candidates...</div></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Right panel ===== -->
+  <aside class="rail">
+    <div class="panel verdict" id="verdict-box">
+      <div class="verdict-status-badge" id="verdict-badge">MARKET WATCHING</div>
+      <div class="verdict-headline" id="verdict-headline">Evaluating market...</div>
+      <div class="verdict-explanation" id="verdict-explanation">--</div>
+      <div class="verdict-next-trigger" id="verdict-trigger">--</div>
+    </div>
+
+    <!-- Approved signal (app.js shows/hides) -->
+    <div class="panel signal-approved-card" id="signal-approved" style="display:none;">
+      <div id="sig-demo-banner" class="demo-signal-warning" style="display:none;">
+        <span>DEMO preview — live rate nahi</span>
+        <button class="btn-clear-signal" onclick="clearActiveSignal()">Dismiss</button>
+      </div>
+      <div class="signal-header">
+        <span class="signal-badge" id="sig-badge">APPROVED</span>
+        <span class="signal-grade" id="sig-grade">--</span>
+        <span class="signal-time" id="sig-time">--</span>
+      </div>
+      <div class="lvl-grid">
+        <div class="lvl"><span>Entry</span><b class="num" id="sig-entry">--</b></div>
+        <div class="lvl sl"><span>Stop</span><b class="num" id="sig-sl">--</b></div>
+        <div class="lvl tp"><span>TP1</span><b class="num" id="sig-tp1">--</b></div>
+        <div class="lvl tp"><span>TP2</span><b class="num" id="sig-tp2">--</b></div>
+      </div>
+      <div class="kv-row">
+        <div class="kv"><span>Lot</span><b class="num" id="sig-lot">--</b></div>
+        <div class="kv"><span>Risk</span><b class="num" id="sig-risk">--</b></div>
+        <div class="kv"><span>Margin</span><b class="num" id="sig-margin">--</b></div>
+        <div class="kv"><span>R:R</span><b class="num" id="sig-rr">--</b></div>
+      </div>
+      <div class="signal-reasons" id="sig-reasons"></div>
+      <button id="btn-exec-order" class="btn btn-exec" onclick="executeCurrentSignal()">
+        <span id="btn-exec-text">Open order ticket</span> <span class="muted">· <span id="exec-lot-preview">0.01</span> lot</span>
+      </button>
+    </div>
+
+    <div class="rail-h"><span>Trade plans</span><span class="muted" id="plan-src">15m · desk scan</span></div>
+    <div id="plan-cards"><div class="panel muted small">Plan data ka intezar...</div></div>
+  </aside>
+
+  <!-- ===== Bottom dock ===== -->
+  <section class="dock" id="dock">
+    <div class="dock-tabs">
+      <button class="dock-tab active" data-dock="positions">Positions <span class="cnt" id="positions-count">0 Open</span></button>
+      <button class="dock-tab" data-dock="journal">Journal <span class="cnt" id="journal-count">0</span></button>
+      <button class="dock-tab" data-dock="orderflow">Order Flow <span class="cnt">approx</span></button>
+      <button class="dock-tab" data-dock="agent-comms">🤖 Agent Comms <span class="cnt" id="dock-comms-count">Live</span></button>
+      <button class="dock-tab" data-dock="logs">Logs</button>
+      <div class="tb-fill"></div>
+      <span class="floating-pnl-pill num" id="total-floating-pnl">$0.00</span>
+      <button class="btn-icon" id="dock-collapse" title="Collapse">&#9662;</button>
+    </div>
+    <div class="dock-body">
+      <div class="dock-pane active" id="dock-positions">
+        <table class="data-table"><thead><tr><th>Ticket</th><th>Side</th><th>Lot</th><th>Open / Live</th><th>SL / TP</th><th>P&amp;L</th><th></th></tr></thead>
+          <tbody id="positions-table-body"><tr><td colspan="7" class="text-center text-muted">No open positions</td></tr></tbody></table>
+      </div>
+      <div class="dock-pane" id="dock-journal">
+        <table class="data-table"><thead><tr><th>Time (UTC)</th><th>Side</th><th>Grade</th><th>Entry</th><th>SL / TP1</th><th>Lot</th></tr></thead>
+          <tbody id="journal-table-body"><tr><td colspan="6" class="text-center text-muted">No signals yet</td></tr></tbody></table>
+      </div>
+      <div class="dock-pane" id="dock-orderflow">
+        <div class="of-wrap">
+          <div class="of-side">
+            <div class="of-levels num" id="of-levels">Volume profile data ka intezar...</div>
+            <div class="of-note" id="of-note">Tick volume / bar proxy — asli order book nahi.</div>
+          </div>
+          <div class="of-col"><div class="of-title">Session volume profile</div><canvas id="of-profile" width="170" height="150"></canvas></div>
+          <div class="of-col"><div class="of-title">CVD (Δ cumulative)</div><canvas id="of-cvd" width="300" height="150"></canvas></div>
+        </div>
+      </div>
+      <div class="dock-pane" id="dock-agent-comms">
+        <div class="log-tools">
+          <span class="muted small" style="margin-right:auto;padding-left:8px;">Maker-Checker Event Stream (Scout, Inspector, Sentinel, Guardian, Commander)</span>
+          <button class="btn-clear" onclick="clearAgentComms()">Clear</button>
+        </div>
+        <div class="comms-terminal" id="dockAgentDialogueFeed">
+          <div class="comms-line comms-sys"><span class="comms-time">[Init]</span><span class="comms-sender sender-system">SYSTEM</span> <span class="comms-text">Multi-agent network listening on agent_bus...</span></div>
+        </div>
+      </div>
+      <div class="dock-pane" id="dock-logs">
+        <div class="log-tools"><button class="btn-clear" onclick="clearLocalLogs()">Clear</button></div>
+        <div class="terminal-window num" id="terminal-feed"><div class="log-line text-muted">[System] Initializing console...</div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Order ticket modal -->
+<div class="modal-bg" id="ticket-modal" style="display:none;">
+  <div class="modal">
+    <div class="modal-h"><span id="tk-title">Order ticket</span><button class="btn-icon" onclick="ticketClose(false)">&#10005;</button></div>
+    <div class="tk-warn" id="tk-warn" style="display:none;">PAPER MODE — yeh order MT5 mein NAHI jayega (sirf simulation)</div>
+    <div class="tk-side" id="tk-side">BUY</div>
+    <div class="tk-grid">
+      <div class="kv"><span>Type</span><b id="tk-type">Market</b></div>
+      <div class="kv"><span>Lot</span><b class="num" id="tk-lot">--</b></div>
+      <div class="kv"><span>Entry (~)</span><b class="num" id="tk-entry">--</b></div>
+      <div class="kv sl"><span>Stop loss</span><b class="num" id="tk-sl">--</b></div>
+      <div class="kv tp"><span>TP1</span><b class="num" id="tk-tp1">--</b></div>
+      <div class="kv tp"><span>TP2</span><b class="num" id="tk-tp2">--</b></div>
+      <div class="kv"><span>Risk</span><b class="num" id="tk-risk">--</b></div>
+      <div class="kv"><span>R:R (TP1)</span><b class="num" id="tk-rr">--</b></div>
+    </div>
+    <div class="tk-note muted" id="tk-note"></div>
+    <div class="modal-f">
+      <button class="btn btn-ghost" onclick="ticketClose(false)">Cancel</button>
+      <button class="btn btn-exec" id="tk-confirm" onclick="ticketClose(true)">Place order</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script src="lightweight-charts.standalone.production.js"></script>
+<script src="smc_chart.js"></script>
+<script src="ui.js"></script>
+<script src="agent_floor.js"></script>
+<script src="heatmap_view.js"></script>
+</body>
+</html>

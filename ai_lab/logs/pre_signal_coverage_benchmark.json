@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-12-04T21:08:08.881644+00:00",
+  "replay_window": "STRICTLY_UNSEEN_HOLDOUT_2026-11-16_to_12-01",
+  "pre_signals_computed_cycles": 3228,
+  "actionable_candidates_detected": 52,
+  "candidates_with_fresh_ai_before_trigger": 52,
+  "candidates_expired_or_invalidated": 0,
+  "pre_trigger_coverage_pct": 100.0,
+  "det_scan_latency_ms": {
+    "p50": 0.002,
+    "p95": 0.011,
+    "p99": 0.022
+  },
+  "e2e_confirm_with_cached_ai_ms": {
+    "p50": 0.068,
+    "p95": 0.084,
+    "p99": 0.132
+  },
+  "live_service_snapshot": {
+    "cycles_completed": 1063,
+    "scanner_det_avg_ms": 120.81,
+    "e2e_signal_latency_avg_ms": 1618.25,
+    "e2e_signal_latency_last_ms": 1156.65,
+    "async_llm_last_ms": 9178.72,
+    "live_actionable_events": 0
+  }
+}

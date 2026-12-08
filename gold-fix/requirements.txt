@@ -1,0 +1,5 @@
+MetaTrader5>=5.0.45   # sirf Windows par install hota hai
+requests>=2.28.0      # ForexFactory live news feed & TradingView spot data
+tzdata>=2023.3        # Windows timezone database (America/New_York, Europe/London DST)
+PyYAML>=6.0           # config.yaml overrides load karne ke liye
+pytest                # sirf tests ke liye
