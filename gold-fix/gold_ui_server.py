@@ -694,6 +694,12 @@ def perform_scan():
                                 alerts_whatsapp.notify_signal(sc_sig, production_config=prod_cfg)
                         except Exception:
                             pass
+                        try:
+                            import alerts_email
+                            if alerts_email.is_configured():
+                                alerts_email.notify_signal(sc_sig, production_config=prod_cfg)
+                        except Exception:
+                            pass
                         with state_lock:
                             desk_state["scalper_signal"] = sc_sig
                             desk_state["active_signal"] = sc_sig
@@ -701,13 +707,23 @@ def perform_scan():
             except Exception as e_sc:
                 add_log(f"Scalper check warn: {e_sc}")
 
-        # Opt-in WhatsApp advisory Scenario A/B alerts (only when WHATSAPP_NOTIFY_SCENARIOS=1)
-        if os.environ.get("WHATSAPP_NOTIFY_SCENARIOS") == "1" and current_source is not None:
+        # Opt-in WhatsApp / Email advisory Scenario A/B alerts
+        if current_source is not None and (
+            os.environ.get("WHATSAPP_NOTIFY_SCENARIOS") == "1"
+            or os.environ.get("EMAIL_NOTIFY_SCENARIOS") == "1"
+        ):
             try:
-                import alerts_whatsapp
-                if alerts_whatsapp.is_configured():
-                    for sc_item in smc_chart.build_conditional_scenarios(current_source):
-                        alerts_whatsapp.notify_scenario(sc_item)
+                scenarios_list = smc_chart.build_conditional_scenarios(current_source)
+                if os.environ.get("WHATSAPP_NOTIFY_SCENARIOS") == "1":
+                    import alerts_whatsapp
+                    if alerts_whatsapp.is_configured():
+                        for sc_item in scenarios_list:
+                            alerts_whatsapp.notify_scenario(sc_item)
+                if os.environ.get("EMAIL_NOTIFY_SCENARIOS") == "1":
+                    import alerts_email
+                    if alerts_email.is_configured():
+                        for sc_item in scenarios_list:
+                            alerts_email.notify_scenario(sc_item)
             except Exception:
                 pass
 
@@ -866,10 +882,52 @@ def perform_scan():
         scan_lock.release()
 
 
+def _run_cloud_paper_tick(src):
+    """Run stateful PARTIAL_BE_V4 cloud paper trading + email/WhatsApp dispatch when GOLD_DESK_CLOUD_PAPER=1."""
+    if os.environ.get("GOLD_DESK_CLOUD_PAPER") != "1" or src is None:
+        return None
+    try:
+        import cloud_scan_and_paper as csp
+        res = csp.run_once(src=src, dry_run=False)
+        at = res.get("active_trade")
+        summary_at = None
+        if isinstance(at, dict):
+            summary_at = {
+                "key": at.get("key"),
+                "side": at.get("side"),
+                "status": at.get("status"),
+                "entry": at.get("entry"),
+                "sl": at.get("sl"),
+                "tp1": at.get("tp1"),
+                "tp2": at.get("tp2"),
+            }
+        with state_lock:
+            desk_state["cloud_paper"] = {
+                "exit_policy": res.get("exit_policy"),
+                "reason": res.get("reason"),
+                "trade_events": list(res.get("trade_events") or []),
+                "active_trade": summary_at,
+                "stats": dict(res.get("stats") or {}),
+            }
+        for ev in res.get("trade_events") or []:
+            add_log(f"[CLOUD PAPER] {ev}")
+        if isinstance(res.get("new_signal"), dict):
+            ns = res["new_signal"]
+            add_log(
+                f"[CLOUD PAPER] NEW SIGNAL: {ns.get('side')} @ {ns.get('entry')} | "
+                f"SL {ns.get('sl')} | TP1 {ns.get('tp1')} | TP2 {ns.get('tp2')} ({res.get('exit_policy')})"
+            )
+        return res
+    except Exception as exc:
+        add_log(f"Cloud paper tick warn: {type(exc).__name__}: {exc}")
+        return None
+
+
 def background_agent_loop():
     """Background agent running in an independent thread."""
     add_log("Auto-Scanner Agent thread started.")
     try:
+        _run_cloud_paper_tick(current_source)
         perform_scan()
     except Exception as e:
         add_log(f"Initial scan loop error: {e}")
@@ -885,6 +943,7 @@ def background_agent_loop():
                 time.sleep(1)
 
             if desk_state["is_running"]:
+                _run_cloud_paper_tick(current_source)
                 perform_scan()
         except Exception as e:
             add_log(f"Auto-Scanner loop recovered from error: {e}")
@@ -1151,7 +1210,37 @@ class DeskRequestHandler(SimpleHTTPRequestHandler):
     def do_GET(self):
         parsed = urlparse(self.path)
         if parsed.path == "/api/healthz":
-            self._json(200, {"ok": True, "production_config": pp.get_production_config(), "real_money_disabled": not bool(getattr(cfg, "AUTO_EXEC_ALLOW_REAL_ACCOUNT", False))})
+            try:
+                import alerts_email
+                em_cfg = bool(alerts_email.is_configured())
+            except Exception:
+                em_cfg = False
+            try:
+                import alerts_whatsapp
+                wa_prov = alerts_whatsapp.active_provider()
+            except Exception:
+                wa_prov = None
+            try:
+                import cloud_scan_and_paper as csp
+                exit_pol = csp.get_exit_policy()["tp_mode"]
+            except Exception:
+                exit_pol = "PARTIAL_BE_V4"
+            with state_lock:
+                tot_scans = int(desk_state.get("total_scans") or 0)
+                hb_utc = desk_state.get("scanner_heartbeat_utc")
+                cp_stats = dict((desk_state.get("cloud_paper") or {}).get("stats") or {}) or None
+            self._json(200, {
+                "ok": True,
+                "production_config": pp.get_production_config(),
+                "real_money_disabled": not bool(getattr(cfg, "AUTO_EXEC_ALLOW_REAL_ACCOUNT", False)),
+                "email_configured": em_cfg,
+                "whatsapp_provider": wa_prov,
+                "cloud_paper_enabled": (os.environ.get("GOLD_DESK_CLOUD_PAPER") == "1"),
+                "exit_policy": exit_pol,
+                "total_scans": tot_scans,
+                "scanner_heartbeat_utc": hb_utc,
+                "paper_stats": cp_stats,
+            })
             return
         if not self._require_auth_if_configured():
             return
@@ -1511,6 +1600,31 @@ class DeskRequestHandler(SimpleHTTPRequestHandler):
             self._cors_headers()
             self.end_headers()
             self.wfile.write(json.dumps({"status": "cleared"}).encode("utf-8"))
+            return
+
+        elif parsed.path == "/api/test_email":
+            try:
+                import alerts_email
+                import time_utils as tu
+                if not alerts_email.is_configured():
+                    self._json(400, {"ok": False, "error": "Email not configured (set SMTP_USER, SMTP_APP_PASSWORD, EMAIL_TO)"})
+                    return
+                dual = tu.format_dual_time()
+                sent = bool(alerts_email.send_alert(
+                    "[GOLD DESK TEST] Cloud Server Email Verified",
+                    (
+                        "[GOLD DESK TEST] Live Server Email Alert Verified\n"
+                        f"Time   : {dual['pkt']} | {dual['ny']}\n"
+                        "Config : SCALPER_ONLY v4.1 (REAL MONEY DISABLED)\n"
+                        "Status : 24/7 Continuous Scanner Active\n"
+                    ),
+                ))
+                if sent:
+                    self._json(200, {"ok": True, "sent": True, "recipients_count": len(alerts_email.recipients())})
+                else:
+                    self._json(502, {"ok": False, "sent": False, "error": "SMTP send failed"})
+            except Exception as e:
+                self._json(500, {"ok": False, "sent": False, "error": str(e)})
             return
 
         elif parsed.path == "/api/emergency_stop":

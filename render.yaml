@@ -14,15 +14,31 @@ services:
         value: biquote
       - key: GOLD_DESK_HOST
         value: 0.0.0.0
+      - key: GOLD_DESK_CLOUD_PAPER
+        value: "1"
+      - key: CLOUD_EXIT_POLICY
+        value: PARTIAL_BE_V4
       - key: GOLD_DESK_AUTH_USER
         sync: false
       - key: GOLD_DESK_AUTH_PASS
         sync: false
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "465"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_APP_PASSWORD
+        sync: false
+      - key: EMAIL_TO
+        sync: false
+      - key: EMAIL_NOTIFY_SCENARIOS
+        value: "0"
       - key: WHATSAPP_PROVIDER
         value: auto
       - key: WHATSAPP_CALLMEBOT_PHONE
-        sync: false
+        value: ""
       - key: WHATSAPP_CALLMEBOT_APIKEY
-        sync: false
+        value: ""
       - key: WHATSAPP_NOTIFY_SCENARIOS
         value: "0"

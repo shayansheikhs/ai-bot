@@ -208,6 +208,78 @@ class TestSecurityAndWhatsApp(unittest.TestCase):
                 self.assertEqual(len(sent_msgs), 2)
                 self.assertIn("TP1_HIT", sent_msgs[1]["Subject"])
 
+    def test_healthz_unauthenticated_safe_and_post_test_email_protected(self):
+        secret_pw = "super_secret_app_pw"
+        with mock.patch.dict(os.environ, {
+            "GOLD_DESK_AUTH_USER": "shayan",
+            "GOLD_DESK_AUTH_PASS": "StrongPass#2026",
+            "SMTP_USER": "private_sender@example.com",
+            "SMTP_APP_PASSWORD": secret_pw,
+            "EMAIL_TO": "private_dest@example.com",
+            "GOLD_DESK_CLOUD_PAPER": "1",
+            "CLOUD_EXIT_POLICY": "PARTIAL_BE_V4",
+        }, clear=False):
+            # 1. GET /api/healthz succeeds WITHOUT auth and leaks zero credentials
+            h_hz = _make_fake_handler(method="GET", path="/api/healthz", headers={}, client_ip="203.0.113.55")
+            h_hz.do_GET()
+            self.assertEqual(h_hz._sent_code, 200)
+            raw_body = h_hz.wfile.getvalue().decode("utf-8")
+            self.assertNotIn("private_sender@example.com", raw_body)
+            self.assertNotIn("private_dest@example.com", raw_body)
+            self.assertNotIn(secret_pw, raw_body)
+            payload = json.loads(raw_body)
+            self.assertTrue(payload["ok"])
+            self.assertTrue(payload["real_money_disabled"])
+            self.assertTrue(payload["email_configured"])
+            self.assertTrue(payload["cloud_paper_enabled"])
+            self.assertEqual(payload["exit_policy"], "PARTIAL_BE_V4")
+
+            # 2. POST /api/test_email without auth is blocked (401)
+            h_unauth = _make_fake_handler(method="POST", path="/api/test_email", headers={}, client_ip="198.51.100.77")
+            h_unauth.do_POST()
+            self.assertEqual(h_unauth._sent_code, 401)
+
+            # 3. POST /api/test_email with valid Basic Auth succeeds when SMTP mocked
+            tok = base64.b64encode(b"shayan:StrongPass#2026").decode("ascii")
+            h_ok = _make_fake_handler(
+                method="POST",
+                path="/api/test_email",
+                headers={"Authorization": f"Basic {tok}", "Host": "gold.example.com"},
+                client_ip="198.51.100.77",
+            )
+            with mock.patch("alerts_email.send_alert", return_value=True) as m_em:
+                h_ok.do_POST()
+                m_em.assert_called_once()
+            self.assertEqual(h_ok._sent_code, 200)
+            resp_ok = json.loads(h_ok.wfile.getvalue().decode("utf-8"))
+            self.assertTrue(resp_ok["ok"])
+            self.assertTrue(resp_ok["sent"])
+            self.assertEqual(resp_ok["recipients_count"], 1)
+
+    def test_run_cloud_paper_tick_gating_and_state(self):
+        fake_src = object()
+        with mock.patch.dict(os.environ, {"GOLD_DESK_CLOUD_PAPER": "0"}, clear=False):
+            with mock.patch("cloud_scan_and_paper.run_once") as m_run:
+                self.assertIsNone(srv._run_cloud_paper_tick(fake_src))
+                m_run.assert_not_called()
+
+        mock_res = {
+            "ok": True,
+            "exit_policy": "PARTIAL_BE_V4",
+            "reason": "NO_S1_TRIGGER",
+            "trade_events": [],
+            "new_signal": None,
+            "active_trade": None,
+            "stats": {"total_runs": 1, "closed_count": 0, "net_r": 0.0},
+        }
+        with mock.patch.dict(os.environ, {"GOLD_DESK_CLOUD_PAPER": "1"}, clear=False):
+            with mock.patch("cloud_scan_and_paper.run_once", return_value=mock_res) as m_run:
+                out = srv._run_cloud_paper_tick(fake_src)
+                m_run.assert_called_once_with(src=fake_src, dry_run=False)
+                self.assertEqual(out["exit_policy"], "PARTIAL_BE_V4")
+                self.assertEqual(srv.desk_state["cloud_paper"]["exit_policy"], "PARTIAL_BE_V4")
+                self.assertEqual(srv.desk_state["cloud_paper"]["stats"]["total_runs"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()
