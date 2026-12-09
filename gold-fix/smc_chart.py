@@ -234,7 +234,20 @@ def build_conditional_scenarios(source, m15_candles=None, fvgs_m15=None, tk=None
     if (sw_hi12 - last_m15_close >= atr_m15) and (last_m15_close < last_m15_open):
         confirm_close = round(max(confirm_close, last_m15_close + 0.55 * atr_m15), 2)
 
-    m15_confirmed_bull = (last_m15_close > confirm_close) and (last_m15_close > last_m15_open) and (mid > confirm_close - 1.0)
+    m5_red_dump = False
+    if last_m5_ohlc is not None:
+        m5_o, m5_h, m5_l, m5_c = last_m5_ohlc["o"], last_m5_ohlc["h"], last_m5_ohlc["l"], last_m5_ohlc["c"]
+        m5_body_drop = max(0.0, m5_o - m5_c)
+        m5_rng = max(0.01, m5_h - m5_l)
+        m5_hi2 = max(m5_hi[-2:]) if len(m5_hi) >= 2 else m5_h
+        if (
+            (m5_body_drop >= max(5.0, 0.75 * atr_m5) and (m5_body_drop / m5_rng) >= 0.50)
+            or ((m5_o - mid) >= max(6.0, 0.85 * atr_m5))
+            or (m5_c < m5_o and (m5_hi2 - mid) >= max(14.0, 1.8 * atr_m5))
+        ):
+            m5_red_dump = True
+
+    m15_confirmed_bull = (not m5_red_dump) and (last_m15_close > confirm_close) and (last_m15_close > last_m15_open) and (mid > confirm_close - 1.0)
     anchor_buy = max(m15_e20, m5_e50 or m15_e20)
     if m15_confirmed_bull:
         anchor_buy = min(anchor_buy, mid - 1.20)
@@ -277,6 +290,9 @@ def build_conditional_scenarios(source, m15_candles=None, fvgs_m15=None, tk=None
     elif m15_confirmed_bull:
         buy_status = "CONFIRMED_WAIT_PULLBACK"
         buy_verdict = f"M15 CONFIRMED > ${confirm_close:.2f} — Wait pullback to ${buy_low:.2f}–${buy_high:.2f}"
+    elif m5_red_dump:
+        buy_status = "WATCHING"
+        buy_verdict = f"WAIT (M5 RED DUMP GUARD) — Sharp M5 selloff active; wait new base & M15 close > ${confirm_close:.2f}"
     else:
         buy_status = "WATCHING"
         buy_verdict = f"WAIT — Need hold ${demand_low:.2f} & M15 close > ${confirm_close:.2f} (${dist_to_confirm:.2f} away)"
@@ -309,6 +325,7 @@ def build_conditional_scenarios(source, m15_candles=None, fvgs_m15=None, tk=None
         "rvol_ok": rvol_ok,
         "rvol_strong": rvol_strong,
         "m5_confirm_ok": m15_confirmed_bull and bull_reject,
+        "m5_red_dump_guard": m5_red_dump,
         "verdict": buy_verdict,
         "live_mid": mid,
         "spread": spread,

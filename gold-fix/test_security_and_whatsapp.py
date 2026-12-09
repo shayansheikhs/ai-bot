@@ -14,6 +14,7 @@ import alerts_email as em
 import alerts_telegram as tg
 import alerts_whatsapp as wa
 import gold_ui_server as srv
+import smc_chart
 
 
 class _FakeResp:
@@ -279,6 +280,64 @@ class TestSecurityAndWhatsApp(unittest.TestCase):
                 self.assertEqual(out["exit_policy"], "PARTIAL_BE_V4")
                 self.assertEqual(srv.desk_state["cloud_paper"]["exit_policy"], "PARTIAL_BE_V4")
                 self.assertEqual(srv.desk_state["cloud_paper"]["stats"]["total_runs"], 1)
+
+    def test_scenario_b_m5_red_dump_knife_guard(self):
+        class _FakeChartSrc:
+            def __init__(self, mid_px, m5_bars, m15_bars, h1_bars):
+                self._mid = mid_px
+                self._m5 = m5_bars
+                self._m15 = m15_bars
+                self._h1 = h1_bars
+
+            def get_tick(self):
+                return {"bid": self._mid - 0.07, "ask": self._mid + 0.07}
+
+            def get_rates(self, tf, count):
+                if tf == "M5":
+                    return self._m5
+                if tf == "M15":
+                    return self._m15
+                if tf == "H1":
+                    return self._h1
+                return {}
+
+        def _bars(rows):
+            return {
+                "time": [1796740000 + i * 300 for i in range(len(rows))],
+                "open": [r[0] for r in rows],
+                "high": [r[1] for r in rows],
+                "low": [r[2] for r in rows],
+                "close": [r[3] for r in rows],
+                "vol": [1500.0 for _ in rows],
+            }
+
+        # Uptrend M15 closing green @ 3790.92 above EMA20/50 (~3760-3770) and H1 uptrend
+        m15_rows = [(3750.0 + i * 1.0, 3752.0 + i * 1.0, 3748.0 + i * 1.0, 3751.0 + i * 1.0) for i in range(59)]
+        m15_rows.append((3770.93, 3797.03, 3756.74, 3790.92))
+        m15_bars = _bars(m15_rows)
+        h1_bars = _bars([(3740.0 + i * 0.5, 3743.0 + i * 0.5, 3738.0 + i * 0.5, 3741.0 + i * 0.5) for i in range(60)])
+
+        # Case 1: FOMC 01:05 crash pattern — -$19.46 sharp red M5 dump
+        m5_base = [(3772.0 + (i % 4), 3775.0 + (i % 4), 3770.0 + (i % 4), 3773.0 + (i % 4)) for i in range(58)]
+        m5_crash = _bars(m5_base + [
+            (3790.70, 3806.94, 3779.76, 3801.16),
+            (3800.77, 3804.14, 3779.69, 3781.31),
+        ])
+        scens_crash = smc_chart.build_conditional_scenarios(_FakeChartSrc(3783.90, m5_crash, m15_bars, h1_bars), fvgs_m15=[])
+        scen_b_crash = next(s for s in scens_crash if s["id"] == "SCENARIO_B_CONFIRMATION_BUY")
+        self.assertTrue(scen_b_crash["m5_red_dump_guard"])
+        self.assertEqual(scen_b_crash["status"], "WATCHING")
+        self.assertIn("M5 RED DUMP GUARD", scen_b_crash["verdict"])
+
+        # Case 2: Healthy gentle pullback (small -$1.50 body, live mid holds cleanly above confirm_close)
+        m5_healthy = _bars(m5_base + [
+            (3786.00, 3792.00, 3785.00, 3791.00),
+            (3791.00, 3792.00, 3788.00, 3789.50),
+        ])
+        scens_ok = smc_chart.build_conditional_scenarios(_FakeChartSrc(3789.80, m5_healthy, m15_bars, h1_bars), fvgs_m15=[])
+        scen_b_ok = next(s for s in scens_ok if s["id"] == "SCENARIO_B_CONFIRMATION_BUY")
+        self.assertFalse(scen_b_ok["m5_red_dump_guard"])
+        self.assertIn(scen_b_ok["status"], ("CONFIRMED_WAIT_PULLBACK", "TRIGGER_READY"))
 
 
 if __name__ == "__main__":
